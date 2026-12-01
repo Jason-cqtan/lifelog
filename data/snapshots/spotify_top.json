@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T05:00:22Z",
+ "updated_at": "2026-12-01T14:00:22Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -1246,11 +1246,6 @@
      "image": "https://i.scdn.co/image/ab6761610000f1789f4a0cbfcc9b274344681ccb"
     },
     {
-     "id": "0X2BH1fck6amBIoJhDVmmJ",
-     "name": "Ellie Goulding",
-     "image": "https://i.scdn.co/image/ab6761610000f1785c461001b3489a0a523f63ee"
-    },
-    {
      "id": "7CajNmpbOovFoOoasH2HaY",
      "name": "Calvin Harris",
      "image": "https://i.scdn.co/image/ab6761610000f1788ebba5e60113b48de8c11f6b"
@@ -1266,9 +1261,9 @@
      "image": "https://i.scdn.co/image/ab6761610000f178ab47d8dae2b24f5afe7f9d38"
     },
     {
-     "id": "69GGBxA162lTqCwzJG5jLp",
-     "name": "The Chainsmokers",
-     "image": "https://i.scdn.co/image/ab6761610000f1784567279fac84a0375c3d819b"
+     "id": "0X2BH1fck6amBIoJhDVmmJ",
+     "name": "Ellie Goulding",
+     "image": "https://i.scdn.co/image/ab6761610000f1785c461001b3489a0a523f63ee"
     },
     {
      "id": "2elBjNSdBE2Y3f0j1mjrql",
@@ -1276,19 +1271,24 @@
      "image": "https://i.scdn.co/image/ab6761610000f17887fbbe9ed03fbb500595e720"
     },
     {
-     "id": "3t5xRXzsuZmMDkQzgOX35S",
-     "name": "Robin Schulz",
-     "image": "https://i.scdn.co/image/ab6761610000f178869ddcc058c5ff2a459ad8d5"
-    },
-    {
      "id": "4gzpq5DPGxSnKTe4SA8HAU",
      "name": "Coldplay",
      "image": "https://i.scdn.co/image/ab6761610000f1781ba8fc5f5c73e7e9313cc6eb"
     },
     {
+     "id": "69GGBxA162lTqCwzJG5jLp",
+     "name": "The Chainsmokers",
+     "image": "https://i.scdn.co/image/ab6761610000f1784567279fac84a0375c3d819b"
+    },
+    {
      "id": "1feoGrmmD8QmNqtK2Gdwy8",
      "name": "Tobu",
      "image": "https://i.scdn.co/image/ab6761610000f17830eb9bf041aecb5295605632"
+    },
+    {
+     "id": "3t5xRXzsuZmMDkQzgOX35S",
+     "name": "Robin Schulz",
+     "image": "https://i.scdn.co/image/ab6761610000f178869ddcc058c5ff2a459ad8d5"
     },
     {
      "id": "6M2wZ9GZgrQXHCFfjv46we",
@@ -1448,6 +1448,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02d08209944468440145f01524"
     },
     {
+     "id": "0euyZh7zSUmpNXVpVBdcN2",
+     "name": "Candyland",
+     "artist": "Tobu",
+     "album": "Candyland",
+     "image": "https://i.scdn.co/image/ab67616d00001e029feceff471ea209ab793ce6b"
+    },
+    {
      "id": "3eOeuofLjOgjOCs7eWuvZ0",
      "name": "Cool Kids",
      "artist": "Echosmith",
@@ -1476,20 +1483,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02d08209944468440145f01524"
     },
     {
-     "id": "7gUpO6td4OOnu0Lf9vhcIV",
-     "name": "Lights - Single Version",
-     "artist": "Ellie Goulding",
-     "album": "Lights",
-     "image": "https://i.scdn.co/image/ab67616d00001e02a992179a520d2eb38fa41e64"
-    },
-    {
-     "id": "0euyZh7zSUmpNXVpVBdcN2",
-     "name": "Candyland",
-     "artist": "Tobu",
-     "album": "Candyland",
-     "image": "https://i.scdn.co/image/ab67616d00001e029feceff471ea209ab793ce6b"
-    },
-    {
      "id": "7qiZfU4dY1lWllzX7mPBI3",
      "name": "Shape of You",
      "artist": "Ed Sheeran",
@@ -1509,6 +1502,13 @@
      "artist": "Sheppard",
      "album": "Bombs Away",
      "image": "https://i.scdn.co/image/ab67616d00001e028a99868b5a57469de83fb9ba"
+    },
+    {
+     "id": "7gUpO6td4OOnu0Lf9vhcIV",
+     "name": "Lights - Single Version",
+     "artist": "Ellie Goulding",
+     "album": "Lights",
+     "image": "https://i.scdn.co/image/ab67616d00001e02a992179a520d2eb38fa41e64"
     },
     {
      "id": "1eOJAiCKFuMda0fPRvjcuc",
@@ -1560,18 +1560,18 @@
      "image": "https://i.scdn.co/image/ab67616d00001e027247979b8bc6027bf97043ef"
     },
     {
-     "id": "2FiSTH0GYpIioUgjfzMIja",
-     "name": "Stay (feat. Maty Noyes)",
-     "artist": "Kygo, Maty Noyes",
-     "album": "Cloud Nine",
-     "image": "https://i.scdn.co/image/ab67616d00001e027247979b8bc6027bf97043ef"
-    },
-    {
      "id": "0gjA6a2SaJjC4dsNQlU8gK",
      "name": "Good Life - 2026 Remastered",
      "artist": "OneRepublic",
      "album": "Waking Up (2026 Remastered)",
      "image": "https://i.scdn.co/image/ab67616d00001e026823e3a4f0a685140701fcf2"
+    },
+    {
+     "id": "2FiSTH0GYpIioUgjfzMIja",
+     "name": "Stay (feat. Maty Noyes)",
+     "artist": "Kygo, Maty Noyes",
+     "album": "Cloud Nine",
+     "image": "https://i.scdn.co/image/ab67616d00001e027247979b8bc6027bf97043ef"
     },
     {
      "id": "3eR23VReFzcdmS7TYCrhCe",
@@ -1658,13 +1658,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e029713f1939e377cf85a2a5b16"
     },
     {
-     "id": "1LeItUMezKA1HdCHxYICed",
-     "name": "Say My Name",
-     "artist": "ODESZA, Zyra",
-     "album": "In Return",
-     "image": "https://i.scdn.co/image/ab67616d00001e02dbd801e562b7a9474ce8bae2"
-    },
-    {
      "id": "4zLBcDtvYNVtF9fnG6lme3",
      "name": "Sun Goes Down (feat. Jasmine Thompson) - Radio Mix",
      "artist": "Robin Schulz, Jasmine Thompson",
@@ -1728,6 +1721,20 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02af72d0856c5527dc97f3ea08"
     },
     {
+     "id": "1LeItUMezKA1HdCHxYICed",
+     "name": "Say My Name",
+     "artist": "ODESZA, Zyra",
+     "album": "In Return",
+     "image": "https://i.scdn.co/image/ab67616d00001e02dbd801e562b7a9474ce8bae2"
+    },
+    {
+     "id": "2pLl68yFK89fcAk7uxF51R",
+     "name": "Unforgivable Sinner",
+     "artist": "Lene Marlin",
+     "album": "Playing My Game",
+     "image": "https://i.scdn.co/image/ab67616d00001e0261a3e78466aa946e46284e93"
+    },
+    {
      "id": "2uTPHrN8zqYnHUb6Wuz1FC",
      "name": "Salzburg",
      "artist": "Worakls",
@@ -1754,13 +1761,6 @@
      "artist": "Klangkarussell",
      "album": "Netzwerk",
      "image": "https://i.scdn.co/image/ab67616d00001e02e37608ac9405cd4163c20207"
-    },
-    {
-     "id": "4uW3bKlzD4PpvSkl0vyQRv",
-     "name": "Riva - Restart the Game",
-     "artist": "Klingande, Broken Back",
-     "album": "Riva (Restart the Game)",
-     "image": "https://i.scdn.co/image/ab67616d00001e029d43d2d7e6f79c8b2e6b1e5f"
     }
    ]
   }
