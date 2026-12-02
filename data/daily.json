@@ -5081,5 +5081,11 @@
 {"date":"2026-12-01","source":"duolingo","metric":"course_xp:OTHER","value":24},
 {"date":"2026-12-01","source":"duolingo","metric":"minutes","value":1.6666666666666667},
 {"date":"2026-12-01","source":"duolingo","metric":"sessions","value":1},
-{"date":"2026-12-01","source":"duolingo","metric":"xp","value":24}
+{"date":"2026-12-01","source":"duolingo","metric":"xp","value":24},
+{"date":"2026-12-02","source":"duolingo","metric":"course_xp:OTHER","value":40},
+{"date":"2026-12-02","source":"duolingo","metric":"minutes","value":2.55},
+{"date":"2026-12-02","source":"duolingo","metric":"sessions","value":1},
+{"date":"2026-12-02","source":"duolingo","metric":"xp","value":40},
+{"date":"2026-12-02","source":"garmin","metric":"step_goal","value":9410},
+{"date":"2026-12-02","source":"garmin","metric":"steps","value":141}
 ]

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T05:00:23Z",
+ "updated_at": "2026-12-02T14:00:25Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -1420,13 +1420,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02b07c28bb3192bdfb585fb438"
     },
     {
-     "id": "2CPqh63wRVscbceKcPxwvv",
-     "name": "The Ocean (feat. Shy Martin)",
-     "artist": "Mike Perry, shy martin",
-     "album": "The Ocean (feat. Shy Martin)",
-     "image": "https://i.scdn.co/image/ab67616d00001e027f401862bfe87b552a75308d"
-    },
-    {
      "id": "4HadYIhNfy7evMUI5W6wEc",
      "name": "Reykjavik",
      "artist": "Joachim Pastor",
@@ -1448,13 +1441,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02d08209944468440145f01524"
     },
     {
-     "id": "3eOeuofLjOgjOCs7eWuvZ0",
-     "name": "Cool Kids",
-     "artist": "Echosmith",
-     "album": "Talking Dreams",
-     "image": "https://i.scdn.co/image/ab67616d00001e02b098cbfb14e8cc251451ca19"
-    },
-    {
      "id": "1KMv5lt9b8vGtO408QM8tr",
      "name": "Adventure of a Lifetime",
      "artist": "Coldplay",
@@ -1467,6 +1453,13 @@
      "artist": "Avicii",
      "album": "True",
      "image": "https://i.scdn.co/image/ab67616d00001e02162c5d6dbf1dc3965d1a391a"
+    },
+    {
+     "id": "2CPqh63wRVscbceKcPxwvv",
+     "name": "The Ocean (feat. Shy Martin)",
+     "artist": "Mike Perry, shy martin",
+     "album": "The Ocean (feat. Shy Martin)",
+     "image": "https://i.scdn.co/image/ab67616d00001e027f401862bfe87b552a75308d"
     },
     {
      "id": "6u0oHknFYrnUd42A6rvFly",
@@ -1502,6 +1495,13 @@
      "artist": "Sheppard",
      "album": "Bombs Away",
      "image": "https://i.scdn.co/image/ab67616d00001e028a99868b5a57469de83fb9ba"
+    },
+    {
+     "id": "3eOeuofLjOgjOCs7eWuvZ0",
+     "name": "Cool Kids",
+     "artist": "Echosmith",
+     "album": "Talking Dreams",
+     "image": "https://i.scdn.co/image/ab67616d00001e02b098cbfb14e8cc251451ca19"
     },
     {
      "id": "7gUpO6td4OOnu0Lf9vhcIV",
@@ -1551,13 +1551,6 @@
      "artist": "Tez Cadey",
      "album": "Seve (Radio Edit)",
      "image": "https://i.scdn.co/image/ab67616d00001e02da0751d4a35b6af93fb3e01d"
-    },
-    {
-     "id": "1I8tHoNBFTuoJAlh4hfVVE",
-     "name": "Firestone",
-     "artist": "Kygo, Conrad Sewell",
-     "album": "Cloud Nine",
-     "image": "https://i.scdn.co/image/ab67616d00001e027247979b8bc6027bf97043ef"
     },
     {
      "id": "0gjA6a2SaJjC4dsNQlU8gK",
@@ -1644,6 +1637,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02ca9961814136d4bd7acfd811"
     },
     {
+     "id": "1I8tHoNBFTuoJAlh4hfVVE",
+     "name": "Firestone",
+     "artist": "Kygo, Conrad Sewell",
+     "album": "Cloud Nine",
+     "image": "https://i.scdn.co/image/ab67616d00001e027247979b8bc6027bf97043ef"
+    },
+    {
      "id": "0YPDp1KIxVLTdh3vnvk6wd",
      "name": "C'mon C'mon",
      "artist": "The Von Bondies",
@@ -1656,20 +1656,6 @@
      "artist": "felix jaehn, Jasmine Thompson",
      "album": "I",
      "image": "https://i.scdn.co/image/ab67616d00001e029713f1939e377cf85a2a5b16"
-    },
-    {
-     "id": "4zLBcDtvYNVtF9fnG6lme3",
-     "name": "Sun Goes Down (feat. Jasmine Thompson) - Radio Mix",
-     "artist": "Robin Schulz, Jasmine Thompson",
-     "album": "Prayer",
-     "image": "https://i.scdn.co/image/ab67616d00001e02ec67f6776573462a1ad9ee2d"
-    },
-    {
-     "id": "1SN1vSPsr4V4tIUTR3s8YW",
-     "name": "Fast Car",
-     "artist": "Jonas Blue, Dakota",
-     "album": "Blue",
-     "image": "https://i.scdn.co/image/ab67616d00001e025b6bcc59c3562a6f362344c6"
     },
     {
      "id": "1kKYjjfNYxE0YYgLa7vgVY",
@@ -1761,6 +1747,20 @@
      "artist": "Klangkarussell",
      "album": "Netzwerk",
      "image": "https://i.scdn.co/image/ab67616d00001e02e37608ac9405cd4163c20207"
+    },
+    {
+     "id": "4uW3bKlzD4PpvSkl0vyQRv",
+     "name": "Riva - Restart the Game",
+     "artist": "Klingande, Broken Back",
+     "album": "Riva (Restart the Game)",
+     "image": "https://i.scdn.co/image/ab67616d00001e029d43d2d7e6f79c8b2e6b1e5f"
+    },
+    {
+     "id": "54RpL1P9FxOzZDE3N2XyMN",
+     "name": "偶然",
+     "artist": "Bibi Zhou",
+     "album": "黑·择·明",
+     "image": "https://i.scdn.co/image/ab67616d00001e0259120a6b8be0a60a4bbf82cd"
     }
    ]
   }
