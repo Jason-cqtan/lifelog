@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T14:00:22Z",
+ "updated_at": "2026-12-02T00:00:23Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -817,7 +817,7 @@
     {
      "id": "4iHNK0tOyZPYnBU7nGAgpQ",
      "name": "Mariah Carey",
-     "image": "https://i.scdn.co/image/ab6761610000f17821453384a10b1f8e18877f63"
+     "image": "https://i.scdn.co/image/ab6761610000f17817037ab32f28bf1e7b092bde"
     },
     {
      "id": "6XpaIBNiVzIetEPCWDvAFP",
@@ -1448,13 +1448,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02d08209944468440145f01524"
     },
     {
-     "id": "0euyZh7zSUmpNXVpVBdcN2",
-     "name": "Candyland",
-     "artist": "Tobu",
-     "album": "Candyland",
-     "image": "https://i.scdn.co/image/ab67616d00001e029feceff471ea209ab793ce6b"
-    },
-    {
      "id": "3eOeuofLjOgjOCs7eWuvZ0",
      "name": "Cool Kids",
      "artist": "Echosmith",
@@ -1481,6 +1474,13 @@
      "artist": "Ed Sheeran",
      "album": "x (Wembley Edition)",
      "image": "https://i.scdn.co/image/ab67616d00001e02d08209944468440145f01524"
+    },
+    {
+     "id": "0euyZh7zSUmpNXVpVBdcN2",
+     "name": "Candyland",
+     "artist": "Tobu",
+     "album": "Candyland",
+     "image": "https://i.scdn.co/image/ab67616d00001e029feceff471ea209ab793ce6b"
     },
     {
      "id": "7qiZfU4dY1lWllzX7mPBI3",
