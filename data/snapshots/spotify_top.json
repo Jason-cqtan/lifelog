@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T00:00:23Z",
+ "updated_at": "2026-12-03T05:00:25Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -735,19 +735,24 @@
      "image": "https://i.scdn.co/image/ab6761610000f178eeb78278ee29fb6bfb9010f7"
     },
     {
-     "id": "1HBjj22wzbscIZ9sEb5dyf",
-     "name": "Jonas Blue",
-     "image": "https://i.scdn.co/image/ab6761610000f178932efe5392a48f64e5bd54d8"
-    },
-    {
      "id": "6MDME20pz9RveH9rEXvrOM",
      "name": "Clean Bandit",
      "image": "https://i.scdn.co/image/ab6761610000f178f995542c4f68f8ae4f05b5f6"
     },
     {
+     "id": "1HBjj22wzbscIZ9sEb5dyf",
+     "name": "Jonas Blue",
+     "image": "https://i.scdn.co/image/ab6761610000f178932efe5392a48f64e5bd54d8"
+    },
+    {
      "id": "4gzpq5DPGxSnKTe4SA8HAU",
      "name": "Coldplay",
      "image": "https://i.scdn.co/image/ab6761610000f1781ba8fc5f5c73e7e9313cc6eb"
+    },
+    {
+     "id": "69GGBxA162lTqCwzJG5jLp",
+     "name": "The Chainsmokers",
+     "image": "https://i.scdn.co/image/ab6761610000f1784567279fac84a0375c3d819b"
     },
     {
      "id": "04gDigrS5kc9YWfZHwBETP",
@@ -770,11 +775,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e020d2bdfb25648a42ba50b9c41"
     },
     {
-     "id": "69GGBxA162lTqCwzJG5jLp",
-     "name": "The Chainsmokers",
-     "image": "https://i.scdn.co/image/ab6761610000f1784567279fac84a0375c3d819b"
-    },
-    {
      "id": "1feoGrmmD8QmNqtK2Gdwy8",
      "name": "Tobu",
      "image": "https://i.scdn.co/image/ab6761610000f17830eb9bf041aecb5295605632"
@@ -785,14 +785,14 @@
      "image": "https://i.scdn.co/image/ab6761610000f178fe81f2540f9fa7564dd5e05c"
     },
     {
-     "id": "7gAppWoH7pcYmphCVTXkzs",
-     "name": "The Vamps",
-     "image": "https://i.scdn.co/image/ab6761610000f17877ef80571a40d9d19cf52208"
-    },
-    {
      "id": "4ScCswdRlyA23odg9thgIO",
      "name": "Jess Glynne",
      "image": "https://i.scdn.co/image/ab6761610000f178954fa7ee5108a613c3f27edc"
+    },
+    {
+     "id": "7gAppWoH7pcYmphCVTXkzs",
+     "name": "The Vamps",
+     "image": "https://i.scdn.co/image/ab6761610000f17877ef80571a40d9d19cf52208"
     },
     {
      "id": "5rSXSAkZ67PYJSvpUpkOr7",
@@ -840,6 +840,11 @@
      "image": "https://i.scdn.co/image/ab6761610000f178572a8eae56feae217f618078"
     },
     {
+     "id": "64KEffDW9EtZ1y2vBYgq8T",
+     "name": "Marshmello",
+     "image": "https://i.scdn.co/image/ab6761610000f178d2b42f0e08238b0acca3381f"
+    },
+    {
      "id": "14bJhryXGk6H6qlGzwj3W5",
      "name": "Hebe Tien",
      "image": "https://i.scdn.co/image/ab6761610000f17809749491c2a434bde6cf40cc"
@@ -853,11 +858,6 @@
      "id": "1IueXOQyABrMOprrzwQJWN",
      "name": "Sigala",
      "image": "https://i.scdn.co/image/ab6761610000f1782287136f17708c9d01fa538c"
-    },
-    {
-     "id": "3AroL2oDPiAnMpTmIQv3KP",
-     "name": "Cyndi Wang",
-     "image": "https://i.scdn.co/image/ab6761610000f1788baa4f890691b73ec50ccb70"
     }
    ],
    "tracks": [
@@ -1163,6 +1163,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e026c51b2bb25269020d1a91d47"
     },
     {
+     "id": "1fu5IQSRgPxJL2OTP7FVLW",
+     "name": "I See Fire",
+     "artist": "Ed Sheeran",
+     "album": "The Hobbit: The Desolation of Smaug (Original Motion Picture Soundtrack)",
+     "image": "https://i.scdn.co/image/ab67616d00001e02b5b40c88bb9cdd8d872ce774"
+    },
+    {
      "id": "2kqAtjOtQPAR0OiYUJR43k",
      "name": "Can We Dance",
      "artist": "The Vamps",
@@ -1203,13 +1210,6 @@
      "artist": "The Chainsmokers, Coldplay",
      "album": "Memories...Do Not Open",
      "image": "https://i.scdn.co/image/ab67616d00001e020c13d3d5a503c84fcc60ae94"
-    },
-    {
-     "id": "0UeYCHOETPfai02uskjJ3x",
-     "name": "Shooting Stars",
-     "artist": "Bag Raiders",
-     "album": "Bag Raiders (Deluxe)",
-     "image": "https://i.scdn.co/image/ab67616d00001e0250b5922bdf87ba4213b25234"
     }
    ]
   },
@@ -1523,20 +1523,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e028a99868b5a57469de83fb9ba"
     },
     {
-     "id": "3eOeuofLjOgjOCs7eWuvZ0",
-     "name": "Cool Kids",
-     "artist": "Echosmith",
-     "album": "Talking Dreams",
-     "image": "https://i.scdn.co/image/ab67616d00001e02b098cbfb14e8cc251451ca19"
-    },
-    {
-     "id": "1eOJAiCKFuMda0fPRvjcuc",
-     "name": "Hold My Hand",
-     "artist": "Jess Glynne",
-     "album": "I Cry When I Laugh",
-     "image": "https://i.scdn.co/image/ab67616d00001e0239588f221861ee72b40b755c"
-    },
-    {
      "id": "1fu5IQSRgPxJL2OTP7FVLW",
      "name": "I See Fire",
      "artist": "Ed Sheeran",
@@ -1600,11 +1586,18 @@
      "image": "https://i.scdn.co/image/ab67616d00001e027247979b8bc6027bf97043ef"
     },
     {
-     "id": "0gjA6a2SaJjC4dsNQlU8gK",
-     "name": "Good Life - 2026 Remastered",
-     "artist": "OneRepublic",
-     "album": "Waking Up (2026 Remastered)",
-     "image": "https://i.scdn.co/image/ab67616d00001e026823e3a4f0a685140701fcf2"
+     "id": "3eOeuofLjOgjOCs7eWuvZ0",
+     "name": "Cool Kids",
+     "artist": "Echosmith",
+     "album": "Talking Dreams",
+     "image": "https://i.scdn.co/image/ab67616d00001e02b098cbfb14e8cc251451ca19"
+    },
+    {
+     "id": "1eOJAiCKFuMda0fPRvjcuc",
+     "name": "Hold My Hand",
+     "artist": "Jess Glynne",
+     "album": "I Cry When I Laugh",
+     "image": "https://i.scdn.co/image/ab67616d00001e0239588f221861ee72b40b755c"
     },
     {
      "id": "2FiSTH0GYpIioUgjfzMIja",
@@ -1621,25 +1614,11 @@
      "image": "https://i.scdn.co/image/ab67616d00001e0241f289940f2e6a0d51988d77"
     },
     {
-     "id": "5JVbvCHX10U2pLa5DEqGav",
-     "name": "Safe and Sound",
-     "artist": "Capital Cities",
-     "album": "In A Tidal Wave of Mystery",
-     "image": "https://i.scdn.co/image/ab67616d00001e02b03e92f4e7dcd9db3a06c869"
-    },
-    {
      "id": "5lF0pHbsJ0QqyIrLweHJPW",
      "name": "Burn",
      "artist": "Ellie Goulding",
      "album": "Halcyon Nights",
      "image": "https://i.scdn.co/image/ab67616d00001e02a8f674745d4e6757a9b35ba0"
-    },
-    {
-     "id": "6VrLYoQKdhu1Jruei06t65",
-     "name": "Somebody To You",
-     "artist": "The Vamps",
-     "album": "Meet The Vamps",
-     "image": "https://i.scdn.co/image/ab67616d00001e029f89b8390933e9ccb3673c89"
     },
     {
      "id": "0DCjHnHogCFxuqrOZr6Bev",
@@ -1712,13 +1691,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e022160c02bc56f192df0f4986b"
     },
     {
-     "id": "4dTVgHZFPlaq9nPbLVVLSG",
-     "name": "Closer",
-     "artist": "Tegan and Sara",
-     "album": "Heartthrob",
-     "image": "https://i.scdn.co/image/ab67616d00001e0217fb5fbacce2b1a0acabce29"
-    },
-    {
      "id": "4rF8NUKPApmyBW9BuMTNng",
      "name": "Numb",
      "artist": "Linkin Park",
@@ -1766,6 +1738,34 @@
      "artist": "Andrew Lang",
      "album": "Sagittarius",
      "image": "https://i.scdn.co/image/ab67616d00001e02af1757c56e9e63d2d8a3f471"
+    },
+    {
+     "id": "0YPDp1KIxVLTdh3vnvk6wd",
+     "name": "C'mon C'mon",
+     "artist": "The Von Bondies",
+     "album": "Pawn Shoppe Heart",
+     "image": "https://i.scdn.co/image/ab67616d00001e02b6e7a71effc5eee34843ec12"
+    },
+    {
+     "id": "3sxVdsEhh5ywHPzhhw20wa",
+     "name": "Body",
+     "artist": "Loud Luxury, Brando",
+     "album": "Body",
+     "image": "https://i.scdn.co/image/ab6742d3000052b756436cb78efa7562cfdcafa3"
+    },
+    {
+     "id": "5L6oF6wViaQkaGI7c6QIv4",
+     "name": "笔记",
+     "artist": "Bibi Zhou",
+     "album": "2005超级女声终极PK",
+     "image": "https://i.scdn.co/image/ab67616d00001e028d365c88c9bdaec3720bda12"
+    },
+    {
+     "id": "3c8iiZGfEammKJuWTErE5x",
+     "name": "Ain't Nobody (Loves Me Better) (feat. Jasmine Thompson)",
+     "artist": "felix jaehn, Jasmine Thompson",
+     "album": "I",
+     "image": "https://i.scdn.co/image/ab67616d00001e029713f1939e377cf85a2a5b16"
     }
    ]
   }
