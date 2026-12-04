@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T14:00:25Z",
+ "updated_at": "2026-12-04T00:00:24Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -236,7 +236,7 @@
     {
      "id": "6jlz5QSUqbKE4vnzo2qfP1",
      "name": "Karen Mok",
-     "image": "https://i.scdn.co/image/ab6761610000f1789a48f2e7dd96f09c723c887c"
+     "image": "https://i.scdn.co/image/ab6761610000f1781f4b6b8f715f440a2a8a1572"
     },
     {
      "id": "4gzpq5DPGxSnKTe4SA8HAU",
@@ -890,18 +890,18 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02a992179a520d2eb38fa41e64"
     },
     {
-     "id": "2CPqh63wRVscbceKcPxwvv",
-     "name": "The Ocean (feat. Shy Martin)",
-     "artist": "Mike Perry, shy martin",
-     "album": "The Ocean (feat. Shy Martin)",
-     "image": "https://i.scdn.co/image/ab67616d00001e027f401862bfe87b552a75308d"
-    },
-    {
      "id": "6fNhZRFEkBfgW39W3wKARJ",
      "name": "Pompeii",
      "artist": "Bastille",
      "album": "Bad Blood",
      "image": "https://i.scdn.co/image/ab67616d00001e02b89cf022db28fa31376e0ed8"
+    },
+    {
+     "id": "2CPqh63wRVscbceKcPxwvv",
+     "name": "The Ocean (feat. Shy Martin)",
+     "artist": "Mike Perry, shy martin",
+     "album": "The Ocean (feat. Shy Martin)",
+     "image": "https://i.scdn.co/image/ab67616d00001e027f401862bfe87b552a75308d"
     },
     {
      "id": "4HadYIhNfy7evMUI5W6wEc",
@@ -951,6 +951,13 @@
      "artist": "D33pSoul",
      "album": "Nostalgia",
      "image": "https://i.scdn.co/image/ab67616d00001e0244fd7df5558aa1f6cbed17a2"
+    },
+    {
+     "id": "6UqRGwjwYL0stXbaodTxwo",
+     "name": "Seve - Radio Edit",
+     "artist": "Tez Cadey",
+     "album": "Seve (Radio Edit)",
+     "image": "https://i.scdn.co/image/ab67616d00001e02da0751d4a35b6af93fb3e01d"
     },
     {
      "id": "6fxVffaTuwjgEk5h9QyRjy",
@@ -1021,13 +1028,6 @@
      "artist": "Doja Cat, SZA",
      "album": "Planet Her",
      "image": "https://i.scdn.co/image/ab67616d00001e0214b7b2a920a41166d53ddd49"
-    },
-    {
-     "id": "6UqRGwjwYL0stXbaodTxwo",
-     "name": "Seve - Radio Edit",
-     "artist": "Tez Cadey",
-     "album": "Seve (Radio Edit)",
-     "image": "https://i.scdn.co/image/ab67616d00001e02da0751d4a35b6af93fb3e01d"
     },
     {
      "id": "6u0oHknFYrnUd42A6rvFly",
@@ -1121,11 +1121,25 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02d2398a64e4801a8feab7643a"
     },
     {
+     "id": "7EQGXaVSyEDsCWKmUcfpLk",
+     "name": "Die Young",
+     "artist": "Kesha",
+     "album": "Warrior (Expanded Edition)",
+     "image": "https://i.scdn.co/image/ab67616d00001e02edcab0fe7cf29d17751dad18"
+    },
+    {
      "id": "0YPDp1KIxVLTdh3vnvk6wd",
      "name": "C'mon C'mon",
      "artist": "The Von Bondies",
      "album": "Pawn Shoppe Heart",
      "image": "https://i.scdn.co/image/ab67616d00001e02b6e7a71effc5eee34843ec12"
+    },
+    {
+     "id": "44wtMjxhSguxgWSggFMyMJ",
+     "name": "Yet So Close",
+     "artist": "Vexento",
+     "album": "Yet So Close",
+     "image": "https://i.scdn.co/image/ab67616d00001e02f9e94cdcd43abe52e9e1c4c3"
     },
     {
      "id": "7nDQMtLxu94xtlTR8bEqjU",
@@ -1196,20 +1210,6 @@
      "artist": "Ronald Jenkees",
      "album": "Disorganized Fun",
      "image": "https://i.scdn.co/image/ab67616d00001e02a2fa9a86596483fb4b9ee2fa"
-    },
-    {
-     "id": "4rF8NUKPApmyBW9BuMTNng",
-     "name": "Numb",
-     "artist": "Linkin Park",
-     "album": "Meteora (Deluxe Edition)",
-     "image": "https://i.scdn.co/image/ab67616d00001e02afe26a9f71c774e87f9f6a38"
-    },
-    {
-     "id": "6RUKPb4LETWmmr3iAEQktW",
-     "name": "Something Just Like This",
-     "artist": "The Chainsmokers, Coldplay",
-     "album": "Memories...Do Not Open",
-     "image": "https://i.scdn.co/image/ab67616d00001e020c13d3d5a503c84fcc60ae94"
     }
    ]
   },
