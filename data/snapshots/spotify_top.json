@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T00:00:21Z",
+ "updated_at": "2026-12-06T05:00:23Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -1246,6 +1246,11 @@
      "image": "https://i.scdn.co/image/ab6761610000f1788ebba5e60113b48de8c11f6b"
     },
     {
+     "id": "6PNEi9i2MxUgRufqYr76Xt",
+     "name": "Zhang Zhen Yue",
+     "image": "https://i.scdn.co/image/ab6761610000f17866a909756400366c24bf1568"
+    },
+    {
      "id": "53XhwfbYqKCa1cC15pYq2q",
      "name": "Imagine Dragons",
      "image": "https://i.scdn.co/image/ab6761610000f178ab47d8dae2b24f5afe7f9d38"
@@ -1301,19 +1306,9 @@
      "image": "https://i.scdn.co/image/ab6761610000f178c1719ac9e6a75c1c25835018"
     },
     {
-     "id": "6PNEi9i2MxUgRufqYr76Xt",
-     "name": "Zhang Zhen Yue",
-     "image": "https://i.scdn.co/image/ab6761610000f17866a909756400366c24bf1568"
-    },
-    {
      "id": "04gDigrS5kc9YWfZHwBETP",
      "name": "Maroon 5",
      "image": "https://i.scdn.co/image/ab6761610000f178f8349dfb619a7f842242de77"
-    },
-    {
-     "id": "0SIXZXJCAhNU8sxK0qm7hn",
-     "name": "Stefanie Sun",
-     "image": "https://i.scdn.co/image/ab6761610000f178744989ed737112f4edbd2cc3"
     },
     {
      "id": "0jnsk9HBra6NMjO2oANoPY",
@@ -1339,6 +1334,11 @@
      "id": "7vk5e3vY1uw9plTHJAMwjN",
      "name": "Alan Walker",
      "image": "https://i.scdn.co/image/ab6761610000f178a122432d9108491dcc9e127a"
+    },
+    {
+     "id": "0SIXZXJCAhNU8sxK0qm7hn",
+     "name": "Stefanie Sun",
+     "image": "https://i.scdn.co/image/ab6761610000f178744989ed737112f4edbd2cc3"
     },
     {
      "id": "4npEfmQ6YuiwW1GpUmaq3F",
@@ -1488,13 +1488,6 @@
      "artist": "Echosmith",
      "album": "Talking Dreams",
      "image": "https://i.scdn.co/image/ab67616d00001e02b098cbfb14e8cc251451ca19"
-    },
-    {
-     "id": "3B0irDyS69y5eAz15xV2Ee",
-     "name": "Wake Me Up",
-     "artist": "Avicii",
-     "album": "True",
-     "image": "https://i.scdn.co/image/ab67616d00001e02162c5d6dbf1dc3965d1a391a"
     },
     {
      "id": "1VdZ0vKfR5jneCmWIUAMxK",
@@ -1651,6 +1644,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e0220ad8aa561006ba6a3d7f7bd"
     },
     {
+     "id": "3B0irDyS69y5eAz15xV2Ee",
+     "name": "Wake Me Up",
+     "artist": "Avicii",
+     "album": "True",
+     "image": "https://i.scdn.co/image/ab67616d00001e02162c5d6dbf1dc3965d1a391a"
+    },
+    {
      "id": "4zLBcDtvYNVtF9fnG6lme3",
      "name": "Sun Goes Down (feat. Jasmine Thompson) - Radio Mix",
      "artist": "Robin Schulz, Jasmine Thompson",
@@ -1756,11 +1756,11 @@
      "image": "https://i.scdn.co/image/ab67616d00001e0244c0a9843fac69db4d56d14e"
     },
     {
-     "id": "36ijlvGvOx8iOJSlwn7mcf",
-     "name": "Tongue Tied",
-     "artist": "GROUPLOVE",
-     "album": "Never Trust a Happy Song",
-     "image": "https://i.scdn.co/image/ab67616d00001e02373857bc42fa2719cde34881"
+     "id": "2wxSjPX7frBeeTaoqvhU10",
+     "name": "小宇",
+     "artist": "Zhang Zhen Yue",
+     "album": "OK",
+     "image": "https://i.scdn.co/image/ab67616d00001e02f06f6d1dc27b1be121e5ae7e"
     }
    ]
   }
