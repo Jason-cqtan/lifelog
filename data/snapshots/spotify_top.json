@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T14:00:25Z",
+ "updated_at": "2026-12-06T00:00:21Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -883,6 +883,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02f1b39a9ad04b471a169a73fa"
     },
     {
+     "id": "2CPqh63wRVscbceKcPxwvv",
+     "name": "The Ocean (feat. Shy Martin)",
+     "artist": "Mike Perry, shy martin",
+     "album": "The Ocean (feat. Shy Martin)",
+     "image": "https://i.scdn.co/image/ab67616d00001e027f401862bfe87b552a75308d"
+    },
+    {
      "id": "7gUpO6td4OOnu0Lf9vhcIV",
      "name": "Lights - Single Version",
      "artist": "Ellie Goulding",
@@ -895,13 +902,6 @@
      "artist": "Bastille",
      "album": "Bad Blood",
      "image": "https://i.scdn.co/image/ab67616d00001e02b89cf022db28fa31376e0ed8"
-    },
-    {
-     "id": "2CPqh63wRVscbceKcPxwvv",
-     "name": "The Ocean (feat. Shy Martin)",
-     "artist": "Mike Perry, shy martin",
-     "album": "The Ocean (feat. Shy Martin)",
-     "image": "https://i.scdn.co/image/ab67616d00001e027f401862bfe87b552a75308d"
     },
     {
      "id": "4HadYIhNfy7evMUI5W6wEc",
@@ -946,6 +946,34 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02373857bc42fa2719cde34881"
     },
     {
+     "id": "7ti4qMC7xYQeh1uRzj5XuM",
+     "name": "Pumpin Blood",
+     "artist": "NONONO",
+     "album": "We Are Only What We Feel",
+     "image": "https://i.scdn.co/image/ab67616d00001e02ca9961814136d4bd7acfd811"
+    },
+    {
+     "id": "1I8tHoNBFTuoJAlh4hfVVE",
+     "name": "Firestone",
+     "artist": "Kygo, Conrad Sewell",
+     "album": "Cloud Nine",
+     "image": "https://i.scdn.co/image/ab67616d00001e027247979b8bc6027bf97043ef"
+    },
+    {
+     "id": "2tpWsVSb9UEmDRxAl1zhX1",
+     "name": "Counting Stars",
+     "artist": "OneRepublic",
+     "album": "Native",
+     "image": "https://i.scdn.co/image/ab67616d00001e029e2f95ae77cf436017ada9cb"
+    },
+    {
+     "id": "1eOJAiCKFuMda0fPRvjcuc",
+     "name": "Hold My Hand",
+     "artist": "Jess Glynne",
+     "album": "I Cry When I Laugh",
+     "image": "https://i.scdn.co/image/ab67616d00001e0239588f221861ee72b40b755c"
+    },
+    {
      "id": "5s8QrZRHt4gZclSaCds4GY",
      "name": "Nostalgia",
      "artist": "D33pSoul",
@@ -967,13 +995,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02d08209944468440145f01524"
     },
     {
-     "id": "7ti4qMC7xYQeh1uRzj5XuM",
-     "name": "Pumpin Blood",
-     "artist": "NONONO",
-     "album": "We Are Only What We Feel",
-     "image": "https://i.scdn.co/image/ab67616d00001e02ca9961814136d4bd7acfd811"
-    },
-    {
      "id": "0euyZh7zSUmpNXVpVBdcN2",
      "name": "Candyland",
      "artist": "Tobu",
@@ -981,18 +1002,11 @@
      "image": "https://i.scdn.co/image/ab67616d00001e029feceff471ea209ab793ce6b"
     },
     {
-     "id": "1I8tHoNBFTuoJAlh4hfVVE",
-     "name": "Firestone",
-     "artist": "Kygo, Conrad Sewell",
-     "album": "Cloud Nine",
-     "image": "https://i.scdn.co/image/ab67616d00001e027247979b8bc6027bf97043ef"
-    },
-    {
-     "id": "2tpWsVSb9UEmDRxAl1zhX1",
-     "name": "Counting Stars",
-     "artist": "OneRepublic",
-     "album": "Native",
-     "image": "https://i.scdn.co/image/ab67616d00001e029e2f95ae77cf436017ada9cb"
+     "id": "1SN1vSPsr4V4tIUTR3s8YW",
+     "name": "Fast Car",
+     "artist": "Jonas Blue, Dakota",
+     "album": "Blue",
+     "image": "https://i.scdn.co/image/ab67616d00001e025b6bcc59c3562a6f362344c6"
     },
     {
      "id": "6nNLW8UCaIMxH9HzIbs63N",
@@ -1002,13 +1016,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02190d0f6366aee5bace080984"
     },
     {
-     "id": "1eOJAiCKFuMda0fPRvjcuc",
-     "name": "Hold My Hand",
-     "artist": "Jess Glynne",
-     "album": "I Cry When I Laugh",
-     "image": "https://i.scdn.co/image/ab67616d00001e0239588f221861ee72b40b755c"
-    },
-    {
      "id": "3B0irDyS69y5eAz15xV2Ee",
      "name": "Wake Me Up",
      "artist": "Avicii",
@@ -1016,11 +1023,32 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02162c5d6dbf1dc3965d1a391a"
     },
     {
+     "id": "0gjA6a2SaJjC4dsNQlU8gK",
+     "name": "Good Life - 2026 Remastered",
+     "artist": "OneRepublic",
+     "album": "Waking Up (2026 Remastered)",
+     "image": "https://i.scdn.co/image/ab67616d00001e026823e3a4f0a685140701fcf2"
+    },
+    {
+     "id": "5JVbvCHX10U2pLa5DEqGav",
+     "name": "Safe and Sound",
+     "artist": "Capital Cities",
+     "album": "In A Tidal Wave of Mystery",
+     "image": "https://i.scdn.co/image/ab67616d00001e02b03e92f4e7dcd9db3a06c869"
+    },
+    {
      "id": "698ItKASDavgwZ3WjaWjtz",
      "name": "Faded",
      "artist": "Alan Walker",
      "album": "Different World",
      "image": "https://i.scdn.co/image/ab67616d00001e02a108e07c661f9fc54de9c43a"
+    },
+    {
+     "id": "6VrLYoQKdhu1Jruei06t65",
+     "name": "Somebody To You",
+     "artist": "The Vamps",
+     "album": "Meet The Vamps",
+     "image": "https://i.scdn.co/image/ab67616d00001e029f89b8390933e9ccb3673c89"
     },
     {
      "id": "2FpEXjGqe2dJJ9oB8c8Io2",
@@ -1037,6 +1065,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e0214b7b2a920a41166d53ddd49"
     },
     {
+     "id": "4dTVgHZFPlaq9nPbLVVLSG",
+     "name": "Closer",
+     "artist": "Tegan and Sara",
+     "album": "Heartthrob",
+     "image": "https://i.scdn.co/image/ab67616d00001e0217fb5fbacce2b1a0acabce29"
+    },
+    {
      "id": "6cQay9EHT7Rc2iLxBrOhIh",
      "name": "Le bonheur",
      "artist": "Joyce Jonathan",
@@ -1049,13 +1084,6 @@
      "artist": "Ed Sheeran",
      "album": "x (Wembley Edition)",
      "image": "https://i.scdn.co/image/ab67616d00001e02d08209944468440145f01524"
-    },
-    {
-     "id": "1SN1vSPsr4V4tIUTR3s8YW",
-     "name": "Fast Car",
-     "artist": "Jonas Blue, Dakota",
-     "album": "Blue",
-     "image": "https://i.scdn.co/image/ab67616d00001e025b6bcc59c3562a6f362344c6"
     },
     {
      "id": "6ex1Pz3pntgy4NPtxHXN2V",
@@ -1072,18 +1100,25 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02ba5db46f4b838ef6027e6f96"
     },
     {
+     "id": "0YPDp1KIxVLTdh3vnvk6wd",
+     "name": "C'mon C'mon",
+     "artist": "The Von Bondies",
+     "album": "Pawn Shoppe Heart",
+     "image": "https://i.scdn.co/image/ab67616d00001e02b6e7a71effc5eee34843ec12"
+    },
+    {
+     "id": "4zLBcDtvYNVtF9fnG6lme3",
+     "name": "Sun Goes Down (feat. Jasmine Thompson) - Radio Mix",
+     "artist": "Robin Schulz, Jasmine Thompson",
+     "album": "Prayer",
+     "image": "https://i.scdn.co/image/ab67616d00001e02ec67f6776573462a1ad9ee2d"
+    },
+    {
      "id": "0DCjHnHogCFxuqrOZr6Bev",
      "name": "Save Tonight",
      "artist": "Campsite Dream",
      "album": "Save Tonight",
      "image": "https://i.scdn.co/image/ab67616d00001e026c51b2bb25269020d1a91d47"
-    },
-    {
-     "id": "0gjA6a2SaJjC4dsNQlU8gK",
-     "name": "Good Life - 2026 Remastered",
-     "artist": "OneRepublic",
-     "album": "Waking Up (2026 Remastered)",
-     "image": "https://i.scdn.co/image/ab67616d00001e026823e3a4f0a685140701fcf2"
     },
     {
      "id": "213x4gsFDm04hSqIUkg88w",
@@ -1107,6 +1142,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02a27ad7bd1ca04c8fb3c728ec"
     },
     {
+     "id": "37sINbJZcFdHFAsVNsPq1i",
+     "name": "Superheroes",
+     "artist": "The Script",
+     "album": "No Sound Without Silence",
+     "image": "https://i.scdn.co/image/ab67616d00001e0259d2079e141301ab89b6cbc5"
+    },
+    {
      "id": "3EYYv3zFCpA195On1McQ9c",
      "name": "Guitar Sound",
      "artist": "Ronald Jenkees",
@@ -1121,25 +1163,11 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02afe26a9f71c774e87f9f6a38"
     },
     {
-     "id": "5JVbvCHX10U2pLa5DEqGav",
-     "name": "Safe and Sound",
-     "artist": "Capital Cities",
-     "album": "In A Tidal Wave of Mystery",
-     "image": "https://i.scdn.co/image/ab67616d00001e02b03e92f4e7dcd9db3a06c869"
-    },
-    {
      "id": "5lF0pHbsJ0QqyIrLweHJPW",
      "name": "Burn",
      "artist": "Ellie Goulding",
      "album": "Halcyon Nights",
      "image": "https://i.scdn.co/image/ab67616d00001e02a8f674745d4e6757a9b35ba0"
-    },
-    {
-     "id": "6VrLYoQKdhu1Jruei06t65",
-     "name": "Somebody To You",
-     "artist": "The Vamps",
-     "album": "Meet The Vamps",
-     "image": "https://i.scdn.co/image/ab67616d00001e029f89b8390933e9ccb3673c89"
     },
     {
      "id": "1VdZ0vKfR5jneCmWIUAMxK",
@@ -1163,13 +1191,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e022160c02bc56f192df0f4986b"
     },
     {
-     "id": "4dTVgHZFPlaq9nPbLVVLSG",
-     "name": "Closer",
-     "artist": "Tegan and Sara",
-     "album": "Heartthrob",
-     "image": "https://i.scdn.co/image/ab67616d00001e0217fb5fbacce2b1a0acabce29"
-    },
-    {
      "id": "6anGosAX39TdpJGNQH3H9n",
      "name": "Xenogenesis",
      "artist": "TheFatRat",
@@ -1177,39 +1198,18 @@
      "image": "https://i.scdn.co/image/ab67616d00001e022b6426976b98690b35b21ded"
     },
     {
+     "id": "7jMHa752w5Wvpe3PzC1zJD",
+     "name": "Secrets - 2026 Remastered",
+     "artist": "OneRepublic",
+     "album": "Waking Up (2026 Remastered)",
+     "image": "https://i.scdn.co/image/ab67616d00001e026823e3a4f0a685140701fcf2"
+    },
+    {
      "id": "7EQGXaVSyEDsCWKmUcfpLk",
      "name": "Die Young",
      "artist": "Kesha",
      "album": "Warrior (Expanded Edition)",
      "image": "https://i.scdn.co/image/ab67616d00001e02edcab0fe7cf29d17751dad18"
-    },
-    {
-     "id": "0YPDp1KIxVLTdh3vnvk6wd",
-     "name": "C'mon C'mon",
-     "artist": "The Von Bondies",
-     "album": "Pawn Shoppe Heart",
-     "image": "https://i.scdn.co/image/ab67616d00001e02b6e7a71effc5eee34843ec12"
-    },
-    {
-     "id": "44wtMjxhSguxgWSggFMyMJ",
-     "name": "Yet So Close",
-     "artist": "Vexento",
-     "album": "Yet So Close",
-     "image": "https://i.scdn.co/image/ab67616d00001e02f9e94cdcd43abe52e9e1c4c3"
-    },
-    {
-     "id": "7nDQMtLxu94xtlTR8bEqjU",
-     "name": "Faded",
-     "artist": "ZHU",
-     "album": "Faded",
-     "image": "https://i.scdn.co/image/ab67616d00001e027b730a450d048646b7472425"
-    },
-    {
-     "id": "2FiSTH0GYpIioUgjfzMIja",
-     "name": "Stay (feat. Maty Noyes)",
-     "artist": "Kygo, Maty Noyes",
-     "album": "Cloud Nine",
-     "image": "https://i.scdn.co/image/ab67616d00001e027247979b8bc6027bf97043ef"
     }
    ]
   },
