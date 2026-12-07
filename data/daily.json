@@ -5111,5 +5111,7 @@
 {"date":"2026-12-06","source":"duolingo","metric":"sessions","value":1},
 {"date":"2026-12-06","source":"duolingo","metric":"xp","value":20},
 {"date":"2026-12-06","source":"garmin","metric":"step_goal","value":10080},
-{"date":"2026-12-06","source":"garmin","metric":"steps","value":10502}
+{"date":"2026-12-06","source":"garmin","metric":"steps","value":10502},
+{"date":"2026-12-07","source":"garmin","metric":"step_goal","value":10170},
+{"date":"2026-12-07","source":"garmin","metric":"steps","value":7377}
 ]
