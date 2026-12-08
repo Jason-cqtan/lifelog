@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T14:00:38Z",
+ "updated_at": "2026-12-08T00:00:34Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -883,13 +883,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02f1b39a9ad04b471a169a73fa"
     },
     {
-     "id": "2CPqh63wRVscbceKcPxwvv",
-     "name": "The Ocean (feat. Shy Martin)",
-     "artist": "Mike Perry, shy martin",
-     "album": "The Ocean (feat. Shy Martin)",
-     "image": "https://i.scdn.co/image/ab67616d00001e027f401862bfe87b552a75308d"
-    },
-    {
      "id": "6fNhZRFEkBfgW39W3wKARJ",
      "name": "Pompeii",
      "artist": "Bastille",
@@ -902,6 +895,13 @@
      "artist": "Ellie Goulding",
      "album": "Lights",
      "image": "https://i.scdn.co/image/ab67616d00001e02a992179a520d2eb38fa41e64"
+    },
+    {
+     "id": "2CPqh63wRVscbceKcPxwvv",
+     "name": "The Ocean (feat. Shy Martin)",
+     "artist": "Mike Perry, shy martin",
+     "album": "The Ocean (feat. Shy Martin)",
+     "image": "https://i.scdn.co/image/ab67616d00001e027f401862bfe87b552a75308d"
     },
     {
      "id": "41NzE22njxaczRSqCjoN55",
@@ -946,6 +946,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02373857bc42fa2719cde34881"
     },
     {
+     "id": "6UqRGwjwYL0stXbaodTxwo",
+     "name": "Seve - Radio Edit",
+     "artist": "Tez Cadey",
+     "album": "Seve (Radio Edit)",
+     "image": "https://i.scdn.co/image/ab67616d00001e02da0751d4a35b6af93fb3e01d"
+    },
+    {
      "id": "7ti4qMC7xYQeh1uRzj5XuM",
      "name": "Pumpin Blood",
      "artist": "NONONO",
@@ -986,13 +993,6 @@
      "artist": "D33pSoul",
      "album": "Nostalgia",
      "image": "https://i.scdn.co/image/ab67616d00001e0244fd7df5558aa1f6cbed17a2"
-    },
-    {
-     "id": "6UqRGwjwYL0stXbaodTxwo",
-     "name": "Seve - Radio Edit",
-     "artist": "Tez Cadey",
-     "album": "Seve (Radio Edit)",
-     "image": "https://i.scdn.co/image/ab67616d00001e02da0751d4a35b6af93fb3e01d"
     },
     {
      "id": "6cQay9EHT7Rc2iLxBrOhIh",
@@ -1114,6 +1114,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e023b3b24d7997db331a6e841d3"
     },
     {
+     "id": "2pLl68yFK89fcAk7uxF51R",
+     "name": "Unforgivable Sinner",
+     "artist": "Lene Marlin",
+     "album": "Playing My Game",
+     "image": "https://i.scdn.co/image/ab67616d00001e0261a3e78466aa946e46284e93"
+    },
+    {
      "id": "3DarAbFujv6eYNliUTyqtz",
      "name": "Kiss Me More (feat. SZA)",
      "artist": "Doja Cat, SZA",
@@ -1163,11 +1170,25 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02ba5db46f4b838ef6027e6f96"
     },
     {
+     "id": "7EQGXaVSyEDsCWKmUcfpLk",
+     "name": "Die Young",
+     "artist": "Kesha",
+     "album": "Warrior (Expanded Edition)",
+     "image": "https://i.scdn.co/image/ab67616d00001e02edcab0fe7cf29d17751dad18"
+    },
+    {
      "id": "0YPDp1KIxVLTdh3vnvk6wd",
      "name": "C'mon C'mon",
      "artist": "The Von Bondies",
      "album": "Pawn Shoppe Heart",
      "image": "https://i.scdn.co/image/ab67616d00001e02b6e7a71effc5eee34843ec12"
+    },
+    {
+     "id": "44wtMjxhSguxgWSggFMyMJ",
+     "name": "Yet So Close",
+     "artist": "Vexento",
+     "album": "Yet So Close",
+     "image": "https://i.scdn.co/image/ab67616d00001e02f9e94cdcd43abe52e9e1c4c3"
     },
     {
      "id": "4zLBcDtvYNVtF9fnG6lme3",
@@ -1189,27 +1210,6 @@
      "artist": "Imagine Dragons",
      "album": "Night Visions",
      "image": "https://i.scdn.co/image/ab67616d00001e02407bd04707c463bbb3410737"
-    },
-    {
-     "id": "37sINbJZcFdHFAsVNsPq1i",
-     "name": "Superheroes",
-     "artist": "The Script",
-     "album": "No Sound Without Silence",
-     "image": "https://i.scdn.co/image/ab67616d00001e0259d2079e141301ab89b6cbc5"
-    },
-    {
-     "id": "5lF0pHbsJ0QqyIrLweHJPW",
-     "name": "Burn",
-     "artist": "Ellie Goulding",
-     "album": "Halcyon Nights",
-     "image": "https://i.scdn.co/image/ab67616d00001e02a8f674745d4e6757a9b35ba0"
-    },
-    {
-     "id": "1VdZ0vKfR5jneCmWIUAMxK",
-     "name": "The A Team",
-     "artist": "Ed Sheeran",
-     "album": "+",
-     "image": "https://i.scdn.co/image/ab67616d00001e02e6d489d359c546fea254f440"
     }
    ]
   },
@@ -1251,11 +1251,6 @@
      "image": "https://i.scdn.co/image/ab6761610000f1788ebba5e60113b48de8c11f6b"
     },
     {
-     "id": "53XhwfbYqKCa1cC15pYq2q",
-     "name": "Imagine Dragons",
-     "image": "https://i.scdn.co/image/ab6761610000f178ab47d8dae2b24f5afe7f9d38"
-    },
-    {
      "id": "0X2BH1fck6amBIoJhDVmmJ",
      "name": "Ellie Goulding",
      "image": "https://i.scdn.co/image/ab6761610000f1785c461001b3489a0a523f63ee"
@@ -1266,9 +1261,9 @@
      "image": "https://i.scdn.co/image/ab6761610000f17887fbbe9ed03fbb500595e720"
     },
     {
-     "id": "4gzpq5DPGxSnKTe4SA8HAU",
-     "name": "Coldplay",
-     "image": "https://i.scdn.co/image/ab6761610000f1781ba8fc5f5c73e7e9313cc6eb"
+     "id": "53XhwfbYqKCa1cC15pYq2q",
+     "name": "Imagine Dragons",
+     "image": "https://i.scdn.co/image/ab6761610000f178ab47d8dae2b24f5afe7f9d38"
     },
     {
      "id": "69GGBxA162lTqCwzJG5jLp",
@@ -1294,11 +1289,6 @@
      "id": "7gAppWoH7pcYmphCVTXkzs",
      "name": "The Vamps",
      "image": "https://i.scdn.co/image/ab6761610000f17877ef80571a40d9d19cf52208"
-    },
-    {
-     "id": "1Xyo4u8uXC1ZmMpatF05PJ",
-     "name": "The Weeknd",
-     "image": "https://i.scdn.co/image/ab6761610000f178c1719ac9e6a75c1c25835018"
     },
     {
      "id": "6M2wZ9GZgrQXHCFfjv46we",
@@ -1329,6 +1319,11 @@
      "id": "0SIXZXJCAhNU8sxK0qm7hn",
      "name": "Stefanie Sun",
      "image": "https://i.scdn.co/image/ab6761610000f178744989ed737112f4edbd2cc3"
+    },
+    {
+     "id": "4gzpq5DPGxSnKTe4SA8HAU",
+     "name": "Coldplay",
+     "image": "https://i.scdn.co/image/ab6761610000f1781ba8fc5f5c73e7e9313cc6eb"
     },
     {
      "id": "4npEfmQ6YuiwW1GpUmaq3F",
@@ -1379,6 +1374,11 @@
      "id": "14bJhryXGk6H6qlGzwj3W5",
      "name": "Hebe Tien",
      "image": "https://i.scdn.co/image/ab6761610000f17809749491c2a434bde6cf40cc"
+    },
+    {
+     "id": "1Xyo4u8uXC1ZmMpatF05PJ",
+     "name": "The Weeknd",
+     "image": "https://i.scdn.co/image/ab6761610000f178c1719ac9e6a75c1c25835018"
     },
     {
      "id": "2hfZs6m89sNBt2zKcsBRj9",
@@ -1709,6 +1709,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e0239588f221861ee72b40b755c"
     },
     {
+     "id": "3wo7kaVPCe4HjYqKdKIzql",
+     "name": "Walk Away",
+     "artist": "Dia Frampton",
+     "album": "Red",
+     "image": "https://i.scdn.co/image/ab67616d00001e028588252409ed634e072fd657"
+    },
+    {
      "id": "6HpchlfDUQzjRYYQCvTWUH",
      "name": "New Years End",
      "artist": "God Is An Astronaut",
@@ -1742,13 +1749,6 @@
      "artist": "Loud Luxury, Brando",
      "album": "Body",
      "image": "https://i.scdn.co/image/ab6742d3000052b756436cb78efa7562cfdcafa3"
-    },
-    {
-     "id": "0fsEFwLSJTSHSawhe864Cp",
-     "name": "Shots - Broiler Remix",
-     "artist": "Imagine Dragons, Broiler",
-     "album": "Smoke + Mirrors (Deluxe)",
-     "image": "https://i.scdn.co/image/ab67616d00001e02fc4fd5caca9f1dc4a3b0460a"
     },
     {
      "id": "1KMv5lt9b8vGtO408QM8tr",
