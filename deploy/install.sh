@@ -113,6 +113,7 @@ ufw allow OpenSSH >/dev/null
 ufw allow 80/tcp >/dev/null
 ufw allow 443/tcp >/dev/null
 ufw allow 443/udp >/dev/null # HTTP/3
+# once the sites are behind Cloudflare, `deploy.sh cloudflare` narrows 80/443 to its ranges
 ufw --force enable >/dev/null
 
 echo "done. Next: run deploy/deploy.sh from your machine."

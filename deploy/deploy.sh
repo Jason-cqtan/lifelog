@@ -4,6 +4,7 @@
 #   deploy/deploy.sh setup   <ssh-host> <domain> [email]   # once: Caddy, HTTPS, PostgreSQL, user, service, firewall
 #   deploy/deploy.sh release <ssh-host> [--with-env] [--import-data]
 #   deploy/deploy.sh caddy   <ssh-host> <domain> [email]   # rewrite the Caddyfile from deploy/Caddyfile
+#   deploy/deploy.sh cloudflare <ssh-host>                 # 80/443 from Cloudflare only, refreshed weekly
 #
 # release cross-compiles the Go binary for the server's CPU, builds the site and
 # the admin page for the domain root, uploads both and restarts `lifelog serve`.
@@ -102,8 +103,17 @@ caddy)
   ssh "$HOST" "$SUDO bash /opt/lifelog/deploy/caddy.sh '$DOMAIN' '$EMAIL'"
   ;;
 
+cloudflare)
+  # only once every site on the server is proxied by Cloudflare
+  ssh "$HOST" "$SUDO install -d /opt/lifelog/deploy"
+  rsync -az --rsync-path="$RSYNC_PATH" deploy/cloudflare-ufw.sh "$HOST":/opt/lifelog/deploy/
+  rsync -az --rsync-path="$RSYNC_PATH" deploy/cloudflare-ufw.service deploy/cloudflare-ufw.timer "$HOST":/etc/systemd/system/
+  # macOS rsync has no --chmod
+  ssh "$HOST" "$SUDO chmod 755 /opt/lifelog/deploy/cloudflare-ufw.sh && $SUDO chmod 644 /etc/systemd/system/cloudflare-ufw.{service,timer} && $SUDO systemctl daemon-reload && $SUDO systemctl enable --now cloudflare-ufw.timer && $SUDO systemctl start cloudflare-ufw.service; $SUDO journalctl -u cloudflare-ufw -n 3 --no-pager -o cat"
+  ;;
+
 *)
-  echo "usage: deploy.sh setup <ssh-host> <domain> [email] | release <ssh-host> [--with-env] [--import-data] | caddy <ssh-host> <domain> [email]" >&2
+  echo "usage: deploy.sh setup <ssh-host> <domain> [email] | release <ssh-host> [--with-env] [--import-data] | caddy <ssh-host> <domain> [email] | cloudflare <ssh-host>" >&2
   exit 2
   ;;
 esac

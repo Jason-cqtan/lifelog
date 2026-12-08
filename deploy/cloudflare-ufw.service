@@ -1,0 +1,8 @@
+[Unit]
+Description=Open 80/443 to Cloudflare's current IP ranges only
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/opt/lifelog/deploy/cloudflare-ufw.sh
