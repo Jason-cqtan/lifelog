@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T14:00:34Z",
+ "updated_at": "2026-12-09T00:00:33Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -897,18 +897,18 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02a992179a520d2eb38fa41e64"
     },
     {
-     "id": "2CPqh63wRVscbceKcPxwvv",
-     "name": "The Ocean (feat. Shy Martin)",
-     "artist": "Mike Perry, shy martin",
-     "album": "The Ocean (feat. Shy Martin)",
-     "image": "https://i.scdn.co/image/ab67616d00001e027f401862bfe87b552a75308d"
-    },
-    {
      "id": "41NzE22njxaczRSqCjoN55",
      "name": "Young, Wild \u0026 Free",
      "artist": "Axero",
      "album": "Young, Wild \u0026 Free",
      "image": "https://i.scdn.co/image/ab67616d00001e024076a1825a2f23dbef82303a"
+    },
+    {
+     "id": "2CPqh63wRVscbceKcPxwvv",
+     "name": "The Ocean (feat. Shy Martin)",
+     "artist": "Mike Perry, shy martin",
+     "album": "The Ocean (feat. Shy Martin)",
+     "image": "https://i.scdn.co/image/ab67616d00001e027f401862bfe87b552a75308d"
     },
     {
      "id": "4HadYIhNfy7evMUI5W6wEc",
@@ -939,6 +939,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e0220ad8aa561006ba6a3d7f7bd"
     },
     {
+     "id": "698ItKASDavgwZ3WjaWjtz",
+     "name": "Faded",
+     "artist": "Alan Walker",
+     "album": "Different World",
+     "image": "https://i.scdn.co/image/ab67616d00001e02a108e07c661f9fc54de9c43a"
+    },
+    {
      "id": "36ijlvGvOx8iOJSlwn7mcf",
      "name": "Tongue Tied",
      "artist": "GROUPLOVE",
@@ -951,6 +958,13 @@
      "artist": "Tez Cadey",
      "album": "Seve (Radio Edit)",
      "image": "https://i.scdn.co/image/ab67616d00001e02da0751d4a35b6af93fb3e01d"
+    },
+    {
+     "id": "6cQay9EHT7Rc2iLxBrOhIh",
+     "name": "Le bonheur",
+     "artist": "Joyce Jonathan",
+     "album": "Une place pour moi",
+     "image": "https://i.scdn.co/image/ab67616d00001e02d2398a64e4801a8feab7643a"
     },
     {
      "id": "7ti4qMC7xYQeh1uRzj5XuM",
@@ -981,11 +995,60 @@
      "image": "https://i.scdn.co/image/ab67616d00001e0239588f221861ee72b40b755c"
     },
     {
-     "id": "698ItKASDavgwZ3WjaWjtz",
-     "name": "Faded",
-     "artist": "Alan Walker",
-     "album": "Different World",
-     "image": "https://i.scdn.co/image/ab67616d00001e02a108e07c661f9fc54de9c43a"
+     "id": "0DCjHnHogCFxuqrOZr6Bev",
+     "name": "Save Tonight",
+     "artist": "Campsite Dream",
+     "album": "Save Tonight",
+     "image": "https://i.scdn.co/image/ab67616d00001e026c51b2bb25269020d1a91d47"
+    },
+    {
+     "id": "2kqAtjOtQPAR0OiYUJR43k",
+     "name": "Can We Dance",
+     "artist": "The Vamps",
+     "album": "Meet The Vamps",
+     "image": "https://i.scdn.co/image/ab67616d00001e029f89b8390933e9ccb3673c89"
+    },
+    {
+     "id": "2pHsLGKTqMii4oBr9RD8WK",
+     "name": "These Years",
+     "artist": "Lainey Lou",
+     "album": "Melody Lane",
+     "image": "https://i.scdn.co/image/ab67616d00001e02a27ad7bd1ca04c8fb3c728ec"
+    },
+    {
+     "id": "3EYYv3zFCpA195On1McQ9c",
+     "name": "Guitar Sound",
+     "artist": "Ronald Jenkees",
+     "album": "Disorganized Fun",
+     "image": "https://i.scdn.co/image/ab67616d00001e02a2fa9a86596483fb4b9ee2fa"
+    },
+    {
+     "id": "4rF8NUKPApmyBW9BuMTNng",
+     "name": "Numb",
+     "artist": "Linkin Park",
+     "album": "Meteora (Deluxe Edition)",
+     "image": "https://i.scdn.co/image/ab67616d00001e02afe26a9f71c774e87f9f6a38"
+    },
+    {
+     "id": "1X9Ls8KwnujxdPwqNuq7Sf",
+     "name": "With Me",
+     "artist": "Capo Productions",
+     "album": "Escape",
+     "image": "https://i.scdn.co/image/ab67616d00001e020d2bdfb25648a42ba50b9c41"
+    },
+    {
+     "id": "2pLl68yFK89fcAk7uxF51R",
+     "name": "Unforgivable Sinner",
+     "artist": "Lene Marlin",
+     "album": "Playing My Game",
+     "image": "https://i.scdn.co/image/ab67616d00001e0261a3e78466aa946e46284e93"
+    },
+    {
+     "id": "47BBI51FKFwOMlIiX6m8ya",
+     "name": "I Want It That Way",
+     "artist": "Backstreet Boys",
+     "album": "Millennium",
+     "image": "https://i.scdn.co/image/ab67616d00001e022160c02bc56f192df0f4986b"
     },
     {
      "id": "5s8QrZRHt4gZclSaCds4GY",
@@ -995,11 +1058,11 @@
      "image": "https://i.scdn.co/image/ab67616d00001e0244fd7df5558aa1f6cbed17a2"
     },
     {
-     "id": "6cQay9EHT7Rc2iLxBrOhIh",
-     "name": "Le bonheur",
-     "artist": "Joyce Jonathan",
-     "album": "Une place pour moi",
-     "image": "https://i.scdn.co/image/ab67616d00001e02d2398a64e4801a8feab7643a"
+     "id": "6anGosAX39TdpJGNQH3H9n",
+     "name": "Xenogenesis",
+     "artist": "TheFatRat",
+     "album": "Xenogenesis",
+     "image": "https://i.scdn.co/image/ab67616d00001e022b6426976b98690b35b21ded"
     },
     {
      "id": "6fxVffaTuwjgEk5h9QyRjy",
@@ -1037,13 +1100,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02162c5d6dbf1dc3965d1a391a"
     },
     {
-     "id": "0DCjHnHogCFxuqrOZr6Bev",
-     "name": "Save Tonight",
-     "artist": "Campsite Dream",
-     "album": "Save Tonight",
-     "image": "https://i.scdn.co/image/ab67616d00001e026c51b2bb25269020d1a91d47"
-    },
-    {
      "id": "0gjA6a2SaJjC4dsNQlU8gK",
      "name": "Good Life - 2026 Remastered",
      "artist": "OneRepublic",
@@ -1051,18 +1107,11 @@
      "image": "https://i.scdn.co/image/ab67616d00001e026823e3a4f0a685140701fcf2"
     },
     {
-     "id": "2kqAtjOtQPAR0OiYUJR43k",
-     "name": "Can We Dance",
-     "artist": "The Vamps",
-     "album": "Meet The Vamps",
-     "image": "https://i.scdn.co/image/ab67616d00001e029f89b8390933e9ccb3673c89"
-    },
-    {
-     "id": "2pHsLGKTqMii4oBr9RD8WK",
-     "name": "These Years",
-     "artist": "Lainey Lou",
-     "album": "Melody Lane",
-     "image": "https://i.scdn.co/image/ab67616d00001e02a27ad7bd1ca04c8fb3c728ec"
+     "id": "11EX5yhxr9Ihl3IN1asrfK",
+     "name": "Need You Now",
+     "artist": "Lady A",
+     "album": "Need You Now",
+     "image": "https://i.scdn.co/image/ab67616d00001e023a2cc6c5cdd9f07a95efa51b"
     },
     {
      "id": "2wxSjPX7frBeeTaoqvhU10",
@@ -1070,20 +1119,6 @@
      "artist": "Zhang Zhen Yue",
      "album": "OK",
      "image": "https://i.scdn.co/image/ab67616d00001e02f06f6d1dc27b1be121e5ae7e"
-    },
-    {
-     "id": "3EYYv3zFCpA195On1McQ9c",
-     "name": "Guitar Sound",
-     "artist": "Ronald Jenkees",
-     "album": "Disorganized Fun",
-     "image": "https://i.scdn.co/image/ab67616d00001e02a2fa9a86596483fb4b9ee2fa"
-    },
-    {
-     "id": "4rF8NUKPApmyBW9BuMTNng",
-     "name": "Numb",
-     "artist": "Linkin Park",
-     "album": "Meteora (Deluxe Edition)",
-     "image": "https://i.scdn.co/image/ab67616d00001e02afe26a9f71c774e87f9f6a38"
     },
     {
      "id": "5JVbvCHX10U2pLa5DEqGav",
@@ -1100,25 +1135,11 @@
      "image": "https://i.scdn.co/image/ab67616d00001e029f89b8390933e9ccb3673c89"
     },
     {
-     "id": "1X9Ls8KwnujxdPwqNuq7Sf",
-     "name": "With Me",
-     "artist": "Capo Productions",
-     "album": "Escape",
-     "image": "https://i.scdn.co/image/ab67616d00001e020d2bdfb25648a42ba50b9c41"
-    },
-    {
      "id": "2FpEXjGqe2dJJ9oB8c8Io2",
      "name": "Unity",
      "artist": "TheFatRat",
      "album": "Unity - 10th Anniversary Compilation",
      "image": "https://i.scdn.co/image/ab67616d00001e023b3b24d7997db331a6e841d3"
-    },
-    {
-     "id": "2pLl68yFK89fcAk7uxF51R",
-     "name": "Unforgivable Sinner",
-     "artist": "Lene Marlin",
-     "album": "Playing My Game",
-     "image": "https://i.scdn.co/image/ab67616d00001e0261a3e78466aa946e46284e93"
     },
     {
      "id": "3DarAbFujv6eYNliUTyqtz",
@@ -1128,13 +1149,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e0214b7b2a920a41166d53ddd49"
     },
     {
-     "id": "47BBI51FKFwOMlIiX6m8ya",
-     "name": "I Want It That Way",
-     "artist": "Backstreet Boys",
-     "album": "Millennium",
-     "image": "https://i.scdn.co/image/ab67616d00001e022160c02bc56f192df0f4986b"
-    },
-    {
      "id": "4dTVgHZFPlaq9nPbLVVLSG",
      "name": "Closer",
      "artist": "Tegan and Sara",
@@ -1142,18 +1156,18 @@
      "image": "https://i.scdn.co/image/ab67616d00001e0217fb5fbacce2b1a0acabce29"
     },
     {
-     "id": "6anGosAX39TdpJGNQH3H9n",
-     "name": "Xenogenesis",
-     "artist": "TheFatRat",
-     "album": "Xenogenesis",
-     "image": "https://i.scdn.co/image/ab67616d00001e022b6426976b98690b35b21ded"
-    },
-    {
      "id": "6u0oHknFYrnUd42A6rvFly",
      "name": "Sing",
      "artist": "Ed Sheeran",
      "album": "x (Wembley Edition)",
      "image": "https://i.scdn.co/image/ab67616d00001e02d08209944468440145f01524"
+    },
+    {
+     "id": "7vX0fhfEtOvvpY0yzF8Kkv",
+     "name": "Gemini - Original Mix",
+     "artist": "Andrew Lang",
+     "album": "Sagittarius",
+     "image": "https://i.scdn.co/image/ab67616d00001e02af1757c56e9e63d2d8a3f471"
     },
     {
      "id": "6ex1Pz3pntgy4NPtxHXN2V",
@@ -1196,20 +1210,6 @@
      "artist": "Robin Schulz, Jasmine Thompson",
      "album": "Prayer",
      "image": "https://i.scdn.co/image/ab67616d00001e02ec67f6776573462a1ad9ee2d"
-    },
-    {
-     "id": "11EX5yhxr9Ihl3IN1asrfK",
-     "name": "Need You Now",
-     "artist": "Lady A",
-     "album": "Need You Now",
-     "image": "https://i.scdn.co/image/ab67616d00001e023a2cc6c5cdd9f07a95efa51b"
-    },
-    {
-     "id": "213x4gsFDm04hSqIUkg88w",
-     "name": "On Top Of The World",
-     "artist": "Imagine Dragons",
-     "album": "Night Visions",
-     "image": "https://i.scdn.co/image/ab67616d00001e02407bd04707c463bbb3410737"
     }
    ]
   },
@@ -1550,6 +1550,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02d08209944468440145f01524"
     },
     {
+     "id": "7vX0fhfEtOvvpY0yzF8Kkv",
+     "name": "Gemini - Original Mix",
+     "artist": "Andrew Lang",
+     "album": "Sagittarius",
+     "image": "https://i.scdn.co/image/ab67616d00001e02af1757c56e9e63d2d8a3f471"
+    },
+    {
      "id": "7qiZfU4dY1lWllzX7mPBI3",
      "name": "Shape of You",
      "artist": "Ed Sheeran",
@@ -1576,13 +1583,6 @@
      "artist": "Ed Sheeran",
      "album": "+",
      "image": "https://i.scdn.co/image/ab67616d00001e02e6d489d359c546fea254f440"
-    },
-    {
-     "id": "7vX0fhfEtOvvpY0yzF8Kkv",
-     "name": "Gemini - Original Mix",
-     "artist": "Andrew Lang",
-     "album": "Sagittarius",
-     "image": "https://i.scdn.co/image/ab67616d00001e02af1757c56e9e63d2d8a3f471"
     },
     {
      "id": "1fu5IQSRgPxJL2OTP7FVLW",
