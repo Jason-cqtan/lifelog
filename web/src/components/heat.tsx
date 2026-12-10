@@ -142,13 +142,18 @@ export async function downloadHeatmapPng(svg: SVGSVGElement, title: string, subt
   const muted = getComputedStyle(svg.querySelector('.axis-label') ?? svg).fill || ink
 
   const clone = svg.cloneNode(true) as SVGSVGElement
-  const src = svg.querySelectorAll('rect, text')
-  clone.querySelectorAll('rect, text').forEach((el, i) => {
+  const src = svg.querySelectorAll('rect, text, path')
+  clone.querySelectorAll('rect, text, path').forEach((el, i) => {
     const cs = getComputedStyle(src[i])
     el.setAttribute('fill', cs.fill)
     el.removeAttribute('class')
     if (el.tagName === 'rect') el.setAttribute('stroke', 'none')
-    else el.setAttribute('style', `font: ${cs.fontSize} system-ui, -apple-system, sans-serif`)
+    else if (el.tagName === 'path') {
+      el.setAttribute('stroke', cs.stroke)
+      el.setAttribute('stroke-width', cs.strokeWidth)
+      el.setAttribute('opacity', cs.opacity)
+      el.setAttribute('stroke-linejoin', 'round')
+    } else el.setAttribute('style', `font: ${cs.fontSize} system-ui, -apple-system, sans-serif`)
   })
   const w = Number(svg.getAttribute('width'))
   const h = Number(svg.getAttribute('height'))

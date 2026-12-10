@@ -69,6 +69,33 @@ export function Heatmap({ year, category, daily, onDrill, activities, onOpen, ex
     return m
   }, [cells])
 
+  // The year's longest run(s) of consecutive active days (2+), as a line through
+  // every day's cell center in date order: down each week's column, then up to the
+  // top of the next. Cells are one per day.
+  const streaks = useMemo(() => {
+    if (!category.sport) return []
+    const runs: Cell[][] = []
+    let run: Cell[] = []
+    for (const c of [...cells, null]) {
+      if (c && c.value > 0) {
+        run.push(c)
+      } else if (run.length) {
+        runs.push(run)
+        run = []
+      }
+    }
+    const max = Math.max(2, ...runs.map((r) => r.length))
+    const center = (c: Cell) => [LEFT + c.week * STEP + CELL / 2, TOP + c.dow * STEP + CELL / 2]
+    return runs
+      .filter((r) => r.length === max)
+      .map((r) => {
+        const [x, y] = center(r[0])
+        const d = r.map((c, i) => `${i ? 'L' : 'M'}${center(c).join(' ')}`).join('')
+        return { x, y, d, key: r[0].date }
+      })
+  }, [cells, category.sport])
+  const arrowId = `streak-arrow-${category.key}-${year}`
+
   // On narrow screens start scrolled to the most recent weeks.
   useEffect(() => {
     const el = scrollRef.current
@@ -196,6 +223,21 @@ export function Heatmap({ year, category, daily, onDrill, activities, onOpen, ex
                 strokeWidth={1.5}
               />
             ))}
+            {streaks.length > 0 && (
+              <g className="streaks" aria-hidden>
+                <defs>
+                  <marker id={arrowId} viewBox="0 0 6 6" refX="4.5" refY="3" markerWidth="6" markerHeight="6" markerUnits="userSpaceOnUse" orient="auto">
+                    <path d="M0 0L6 3L0 6z" className="streak-head" />
+                  </marker>
+                </defs>
+                {streaks.map((s) => (
+                  <g key={s.key}>
+                    <path d={s.d} className="streak" markerEnd={`url(#${arrowId})`} />
+                    <path d={`M${s.x - 2} ${s.y}a2 2 0 1 0 4 0a2 2 0 1 0 -4 0`} className="streak-head" />
+                  </g>
+                ))}
+              </g>
+            )}
           </svg>
           {tip && (
             <Tooltip x={tip.x} y={tip.y} onClose={clearTip}>

@@ -329,6 +329,20 @@ a.icon-btn {
 .heatmap svg {
   display: block;
 }
+.streaks {
+  pointer-events: none;
+}
+.streak {
+  fill: none;
+  stroke: var(--text-primary);
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  opacity: 0.75;
+}
+.streak-head {
+  fill: var(--text-primary);
+}
 .axis-label {
   font-size: 10px;
   fill: var(--text-muted);
