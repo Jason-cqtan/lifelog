@@ -487,7 +487,7 @@ footer { border-top: 1px solid var(--card-border); padding: 28px 0 40px; color: 
       appsTitle: "平台上的应用", appsDesc: "博客、Lifelog、Telegram 机器人都挂在同一个平台下面，以后还会加新应用。",
       pbTitle: "跑步最佳成绩", pbDesc: "每个距离跑得最快的一段，来自手表记录的配速数据",
       pbK1: "1 公里", pbK5: "5 公里", pbK10: "10 公里", pbHalf: "半程马拉松", pbFull: "全程马拉松", pbLongest: "最长一次",
-      pbNone: "还没跑过", perKm: "/公里",
+      pbNone: "还没跑过", perKm: "/公里", pbTimes: (n) => `跑过 ${n} 次`,
       blogTitle: "博客", blogDesc: "Go、Kubernetes、Elasticsearch、网络折腾笔记",
       runTitle: "跑步", runSub: (y, g) => `${y} 年跑量 / 目标 ${g} km`, runCount: (n) => `<b>${n}</b> 次`, runLatest: (km, p) => `最近 <b>${km}</b> km · <b>${p}</b>/km`,
       musicTitle: "最喜欢听", musicSub: (all, y, h) => `累计听了 ${all} 小时 · ${y} 年 ${h} 小时`, favTrack: "听得最久的歌",
@@ -529,7 +529,7 @@ footer { border-top: 1px solid var(--card-border); padding: 28px 0 40px; color: 
       appsTitle: "Apps on the platform", appsDesc: "The blog, Lifelog and the Telegram bots live under one roof, with room for more.",
       pbTitle: "Running personal bests", pbDesc: "The fastest stretch of each distance, from my watch's pace data",
       pbK1: "1 km", pbK5: "5 km", pbK10: "10 km", pbHalf: "Half marathon", pbFull: "Marathon", pbLongest: "Longest run",
-      pbNone: "not yet", perKm: "/km",
+      pbNone: "not yet", perKm: "/km", pbTimes: (n) => `${n} ${n === 1 ? "time" : "times"}`,
       blogTitle: "Blog", blogDesc: "Notes on Go, Kubernetes, Elasticsearch and networking",
       runTitle: "Running", runSub: (y, g) => `${y} distance / goal ${g} km`, runCount: (n) => `<b>${n}</b> runs`, runLatest: (km, p) => `latest <b>${km}</b> km · <b>${p}</b>/km`,
       musicTitle: "Favourites", musicSub: (all, y, h) => `${all} hours in total · ${h} hours in ${y}`, favTrack: "Most-played song",
@@ -984,11 +984,13 @@ footer { border-top: 1px solid var(--card-border); padding: 28px 0 40px; color: 
         type: latest.type, name: latest.name || "", date: latest.date, km: +(latest.distance_m / 1000).toFixed(2),
         minutes: Math.round(latest.moving_time_s / 60), pace_s_per_km: Math.round(latest.moving_time_s / (latest.distance_m / 1000)), avg_hr: latest.avg_hr,
       },
-      // fastest stretch of each standard distance (best_efforts), as in /lifelog/'s personal bests
-      bests: [["pbK1", "1000"], ["pbK5", "5000"], ["pbK10", "10000"], ["pbHalf", "21097.5"], ["pbFull", "42195"]].map(([key, m]) => {
+      // fastest stretch of each standard distance (best_efforts), as in /lifelog/'s personal bests;
+      // for the marathons also how many runs went that far
+      bests: [["pbK1", "1000"], ["pbK5", "5000"], ["pbK10", "10000"], ["pbHalf", "21097.5", true], ["pbFull", "42195", true]].map(([key, m, counted]) => {
         let best = null;
         for (const a of runs) { const sec = a.best_efforts && a.best_efforts[m]; if (sec && (!best || sec < best.sec)) best = { sec, date: a.date }; }
-        return { key, meters: +m, ...(best || {}) };
+        const times = counted ? runs.filter((a) => a.distance_m >= +m).length : 0;
+        return { key, meters: +m, times, ...(best || {}) };
       }),
       longest: runs.reduce((b, a) => (!b || a.distance_m > b.distance_m ? a : b), null),
       music_top_track: (mall.top_tracks || []).find((x) => !unknown(x.artist)) || null,
@@ -1038,7 +1040,7 @@ footer { border-top: 1px solid var(--card-border); padding: 28px 0 40px; color: 
     // 跑步最佳成绩
     const clock = (sec) => { sec = Math.round(sec); const h = Math.floor(sec / 3600), m = Math.floor(sec % 3600 / 60), ss = String(sec % 60).padStart(2, "0"); return h ? `${h}:${String(m).padStart(2, "0")}:${ss}` : `${m}:${ss}`; };
     const pbs = D.bests.map((b) => b.sec
-      ? `<div class="pb-item"><div class="k">${t(b.key)}</div><div class="v mono">${clock(b.sec)}</div><div class="m">${pace(Math.round(b.sec / (b.meters / 1000)))}${t("perKm")}<br>${b.date}</div></div>`
+      ? `<div class="pb-item"><div class="k">${t(b.key)}</div><div class="v mono">${clock(b.sec)}</div><div class="m">${pace(Math.round(b.sec / (b.meters / 1000)))}${t("perKm")}<br>${b.date}${b.times ? `<br>${t("pbTimes")(b.times)}` : ""}</div></div>`
       : `<div class="pb-item none"><div class="k">${t(b.key)}</div><div class="v mono">—</div><div class="m">${t("pbNone")}</div></div>`);
     const lg = D.longest;
     if (lg) pbs.push(`<div class="pb-item top"><div class="k">${t("pbLongest")}</div><div class="v mono">${(lg.distance_m / 1000).toFixed(2)}<small style="font-size:.5em"> km</small></div><div class="m">${clock(lg.moving_time_s)}<br>${lg.date}</div></div>`);
