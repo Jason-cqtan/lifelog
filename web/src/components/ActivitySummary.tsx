@@ -143,7 +143,7 @@ export function ActivitySummary({
         <Stat label={t.cols.pace} value={speed(list, all)} />
         <Stat label={t.avgHr} value={all.hr ? `♥ ${all.hr}` : '—'} />
         <Stat label={t.longestDist} value={all.longest ? `${fmtNum(all.longest / 1000, 2)} km` : '—'} />
-        <Stat label={t.fastestPace} value={fastest(list)} />
+        <Stat label={single(list) === 'ride' ? t.fastestAvgSpeed : t.fastestPace} value={fastest(list)} />
         <Stat label={t.avgDist} value={all.count ? `${fmtNum(all.meters / 1000 / all.count, 2)} km` : '—'} />
         <Stat label={t.totalElev} value={all.elev ? `${fmtNum(all.elev, 0)} m` : '—'} />
         <Stat
