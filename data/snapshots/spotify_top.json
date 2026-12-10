@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T05:00:32Z",
+ "updated_at": "2026-12-10T14:00:40Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -14,9 +14,9 @@
      "image": "https://i.scdn.co/image/ab6761610000f178744989ed737112f4edbd2cc3"
     },
     {
-     "id": "2elBjNSdBE2Y3f0j1mjrql",
-     "name": "Jay Chou",
-     "image": "https://i.scdn.co/image/ab6761610000f17887fbbe9ed03fbb500595e720"
+     "id": "1f3NYrlm9GpXxMz8XZGEP5",
+     "name": "Axero",
+     "image": "https://i.scdn.co/image/ab6761610000f178c3f0ab5f9cba94862e72542a"
     },
     {
      "id": "6PNEi9i2MxUgRufqYr76Xt",
@@ -24,9 +24,9 @@
      "image": "https://i.scdn.co/image/ab6761610000f17866a909756400366c24bf1568"
     },
     {
-     "id": "1f3NYrlm9GpXxMz8XZGEP5",
-     "name": "Axero",
-     "image": "https://i.scdn.co/image/ab6761610000f178c3f0ab5f9cba94862e72542a"
+     "id": "2elBjNSdBE2Y3f0j1mjrql",
+     "name": "Jay Chou",
+     "image": "https://i.scdn.co/image/ab6761610000f17887fbbe9ed03fbb500595e720"
     },
     {
      "id": "3WHsy1Rq4vPEdRyo9P3a48",
@@ -715,6 +715,11 @@
      "image": "https://i.scdn.co/image/ab6761610000f1780887284d923c88a92835e427"
     },
     {
+     "id": "0X2BH1fck6amBIoJhDVmmJ",
+     "name": "Ellie Goulding",
+     "image": "https://i.scdn.co/image/ab6761610000f1785c461001b3489a0a523f63ee"
+    },
+    {
      "id": "6nB0iY1cjSY1KyhYyuIIKH",
      "name": "FKA twigs",
      "image": "https://i.scdn.co/image/ab6761610000f1783f6b8973be0344896d8680ab"
@@ -725,14 +730,14 @@
      "image": "https://i.scdn.co/image/ab6761610000f1782b1c6db6ed003d0e72c160e6"
     },
     {
-     "id": "0X2BH1fck6amBIoJhDVmmJ",
-     "name": "Ellie Goulding",
-     "image": "https://i.scdn.co/image/ab6761610000f1785c461001b3489a0a523f63ee"
-    },
-    {
      "id": "4npEfmQ6YuiwW1GpUmaq3F",
      "name": "Ava Max",
      "image": "https://i.scdn.co/image/ab6761610000f178eeb78278ee29fb6bfb9010f7"
+    },
+    {
+     "id": "69GGBxA162lTqCwzJG5jLp",
+     "name": "The Chainsmokers",
+     "image": "https://i.scdn.co/image/ab6761610000f1784567279fac84a0375c3d819b"
     },
     {
      "id": "6MDME20pz9RveH9rEXvrOM",
@@ -745,19 +750,14 @@
      "image": "https://i.scdn.co/image/ab6761610000f178932efe5392a48f64e5bd54d8"
     },
     {
-     "id": "4gzpq5DPGxSnKTe4SA8HAU",
-     "name": "Coldplay",
-     "image": "https://i.scdn.co/image/ab6761610000f1781ba8fc5f5c73e7e9313cc6eb"
-    },
-    {
-     "id": "69GGBxA162lTqCwzJG5jLp",
-     "name": "The Chainsmokers",
-     "image": "https://i.scdn.co/image/ab6761610000f1784567279fac84a0375c3d819b"
-    },
-    {
      "id": "04gDigrS5kc9YWfZHwBETP",
      "name": "Maroon 5",
      "image": "https://i.scdn.co/image/ab6761610000f178f8349dfb619a7f842242de77"
+    },
+    {
+     "id": "4gzpq5DPGxSnKTe4SA8HAU",
+     "name": "Coldplay",
+     "image": "https://i.scdn.co/image/ab6761610000f1781ba8fc5f5c73e7e9313cc6eb"
     },
     {
      "id": "53XhwfbYqKCa1cC15pYq2q",
@@ -1128,6 +1128,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02f06f6d1dc27b1be121e5ae7e"
     },
     {
+     "id": "3DarAbFujv6eYNliUTyqtz",
+     "name": "Kiss Me More (feat. SZA)",
+     "artist": "Doja Cat, SZA",
+     "album": "Planet Her",
+     "image": "https://i.scdn.co/image/ab67616d00001e0214b7b2a920a41166d53ddd49"
+    },
+    {
      "id": "5JVbvCHX10U2pLa5DEqGav",
      "name": "Safe and Sound",
      "artist": "Capital Cities",
@@ -1147,13 +1154,6 @@
      "artist": "TheFatRat",
      "album": "Unity - 10th Anniversary Compilation",
      "image": "https://i.scdn.co/image/ab67616d00001e023b3b24d7997db331a6e841d3"
-    },
-    {
-     "id": "3DarAbFujv6eYNliUTyqtz",
-     "name": "Kiss Me More (feat. SZA)",
-     "artist": "Doja Cat, SZA",
-     "album": "Planet Her",
-     "image": "https://i.scdn.co/image/ab67616d00001e0214b7b2a920a41166d53ddd49"
     },
     {
      "id": "4dTVgHZFPlaq9nPbLVVLSG",
@@ -1226,14 +1226,14 @@
      "image": "https://i.scdn.co/image/ab6761610000f17866a909756400366c24bf1568"
     },
     {
-     "id": "23fqKkggKUBHNkbKtXEls4",
-     "name": "Kygo",
-     "image": "https://i.scdn.co/image/ab6761610000f178e5ea1aa1404629c12ad86658"
-    },
-    {
      "id": "5Pwc4xIPtQLFEnJriah9YJ",
      "name": "OneRepublic",
      "image": "https://i.scdn.co/image/ab6761610000f1783202f1bcacc6d8f581f32ffd"
+    },
+    {
+     "id": "23fqKkggKUBHNkbKtXEls4",
+     "name": "Kygo",
+     "image": "https://i.scdn.co/image/ab6761610000f178e5ea1aa1404629c12ad86658"
     },
     {
      "id": "1vCWHaC5f2uS3yhpwWbIA6",
@@ -1341,6 +1341,11 @@
      "image": "https://i.scdn.co/image/ab6761610000f178a122432d9108491dcc9e127a"
     },
     {
+     "id": "1Xyo4u8uXC1ZmMpatF05PJ",
+     "name": "The Weeknd",
+     "image": "https://i.scdn.co/image/ab6761610000f178c1719ac9e6a75c1c25835018"
+    },
+    {
      "id": "3AroL2oDPiAnMpTmIQv3KP",
      "name": "Cyndi Wang",
      "image": "https://i.scdn.co/image/ab6761610000f1788baa4f890691b73ec50ccb70"
@@ -1374,11 +1379,6 @@
      "id": "1IueXOQyABrMOprrzwQJWN",
      "name": "Sigala",
      "image": "https://i.scdn.co/image/ab6761610000f1782287136f17708c9d01fa538c"
-    },
-    {
-     "id": "1Xyo4u8uXC1ZmMpatF05PJ",
-     "name": "The Weeknd",
-     "image": "https://i.scdn.co/image/ab6761610000f178c1719ac9e6a75c1c25835018"
     },
     {
      "id": "2hfZs6m89sNBt2zKcsBRj9",
@@ -1737,6 +1737,13 @@
      "image": "https://i.scdn.co/image/ab6742d3000052b756436cb78efa7562cfdcafa3"
     },
     {
+     "id": "5YTtTbqxUzJHD3CpbNHerP",
+     "name": "Brighter Than The Sun",
+     "artist": "Colbie Caillat",
+     "album": "All Of You",
+     "image": "https://i.scdn.co/image/ab67616d00001e023baae0836a5b6ee9d649ed14"
+    },
+    {
      "id": "4zLBcDtvYNVtF9fnG6lme3",
      "name": "Sun Goes Down (feat. Jasmine Thompson) - Radio Mix",
      "artist": "Robin Schulz, Jasmine Thompson",
@@ -1749,13 +1756,6 @@
      "artist": "Imagine Dragons, Broiler",
      "album": "Smoke + Mirrors (Deluxe)",
      "image": "https://i.scdn.co/image/ab67616d00001e02fc4fd5caca9f1dc4a3b0460a"
-    },
-    {
-     "id": "1SN1vSPsr4V4tIUTR3s8YW",
-     "name": "Fast Car",
-     "artist": "Jonas Blue, Dakota",
-     "album": "Blue",
-     "image": "https://i.scdn.co/image/ab67616d00001e025b6bcc59c3562a6f362344c6"
     }
    ]
   }
