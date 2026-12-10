@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T00:00:33Z",
+ "updated_at": "2026-12-10T05:00:32Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -1291,14 +1291,14 @@
      "image": "https://i.scdn.co/image/ab6761610000f17877ef80571a40d9d19cf52208"
     },
     {
-     "id": "6M2wZ9GZgrQXHCFfjv46we",
-     "name": "Dua Lipa",
-     "image": "https://i.scdn.co/image/ab6761610000f1780c68f6c95232e716f0abee8d"
-    },
-    {
      "id": "04gDigrS5kc9YWfZHwBETP",
      "name": "Maroon 5",
      "image": "https://i.scdn.co/image/ab6761610000f178f8349dfb619a7f842242de77"
+    },
+    {
+     "id": "6M2wZ9GZgrQXHCFfjv46we",
+     "name": "Dua Lipa",
+     "image": "https://i.scdn.co/image/ab6761610000f1780c68f6c95232e716f0abee8d"
     },
     {
      "id": "0jnsk9HBra6NMjO2oANoPY",
@@ -1314,6 +1314,11 @@
      "id": "3t5xRXzsuZmMDkQzgOX35S",
      "name": "Robin Schulz",
      "image": "https://i.scdn.co/image/ab6761610000f178869ddcc058c5ff2a459ad8d5"
+    },
+    {
+     "id": "5cj0lLjcoR7YOSnhnX0Po5",
+     "name": "Doja Cat",
+     "image": "https://i.scdn.co/image/ab6761610000f1788a0644455ebfa7d3976f5101"
     },
     {
      "id": "4gzpq5DPGxSnKTe4SA8HAU",
@@ -1557,18 +1562,18 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02af1757c56e9e63d2d8a3f471"
     },
     {
-     "id": "7qiZfU4dY1lWllzX7mPBI3",
-     "name": "Shape of You",
-     "artist": "Ed Sheeran",
-     "album": "÷ (Deluxe)",
-     "image": "https://i.scdn.co/image/ab67616d00001e02ba5db46f4b838ef6027e6f96"
-    },
-    {
      "id": "6ex1Pz3pntgy4NPtxHXN2V",
      "name": "Bad Habits",
      "artist": "Ed Sheeran",
      "album": "= (Tour Edition)",
      "image": "https://i.scdn.co/image/ab67616d00001e02452eab95b1147fd8376f2006"
+    },
+    {
+     "id": "7qiZfU4dY1lWllzX7mPBI3",
+     "name": "Shape of You",
+     "artist": "Ed Sheeran",
+     "album": "÷ (Deluxe)",
+     "image": "https://i.scdn.co/image/ab67616d00001e02ba5db46f4b838ef6027e6f96"
     },
     {
      "id": "3eOeuofLjOgjOCs7eWuvZ0",
@@ -1648,13 +1653,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e0244c0a9843fac69db4d56d14e"
     },
     {
-     "id": "3wo7kaVPCe4HjYqKdKIzql",
-     "name": "Walk Away",
-     "artist": "Dia Frampton",
-     "album": "Red",
-     "image": "https://i.scdn.co/image/ab67616d00001e028588252409ed634e072fd657"
-    },
-    {
      "id": "44wtMjxhSguxgWSggFMyMJ",
      "name": "Yet So Close",
      "artist": "Vexento",
@@ -1702,6 +1700,13 @@
      "artist": "Passenger",
      "album": "All the Little Lights",
      "image": "https://i.scdn.co/image/ab67616d00001e022753d9786604e09ebdbf0244"
+    },
+    {
+     "id": "3wo7kaVPCe4HjYqKdKIzql",
+     "name": "Walk Away",
+     "artist": "Dia Frampton",
+     "album": "Red",
+     "image": "https://i.scdn.co/image/ab67616d00001e028588252409ed634e072fd657"
     },
     {
      "id": "6HpchlfDUQzjRYYQCvTWUH",
