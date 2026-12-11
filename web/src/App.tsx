@@ -1,4 +1,5 @@
 import { Suspense, lazy, useEffect, useMemo, useState } from 'react'
+import { flushSync } from 'react-dom'
 import { CATEGORIES, type Data, type Drill, type SportType } from './types'
 import { HeatmapPanel } from './components/HeatmapPanel'
 import { HeatmapSkeleton, NavigationSkeleton } from './components/Loading'
@@ -180,8 +181,13 @@ export function App() {
   }
   const switchTheme = () => {
     const next = theme === 'dark' ? 'light' : 'dark'
-    setTheme(next)
     save('theme', next)
+    // cross-fade the whole page instead of snapping (a white flash at night hurts)
+    if (!document.startViewTransition) return setTheme(next)
+    document.startViewTransition(() => {
+      flushSync(() => setTheme(next))
+      document.documentElement.dataset.theme = next
+    })
   }
 
   const yearActivities = !data ? [] : year === 'all' ? data.activities : data.activities.filter((a) => a.date.startsWith(String(year)))

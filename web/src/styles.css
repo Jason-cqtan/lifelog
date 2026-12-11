@@ -1651,3 +1651,10 @@ button.cal-day {
 .site-nav a { padding: 3px 10px; border-radius: 999px; color: var(--text-secondary); text-decoration: none; }
 .site-nav a:first-child { font-weight: 700; color: var(--text-primary); }
 .site-nav a:hover, .site-nav a[aria-current='page'] { background: var(--cell-empty); color: var(--text-primary); }
+
+/* theme switch cross-fades (see switchTheme) */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.5s;
+  animation-timing-function: ease;
+}

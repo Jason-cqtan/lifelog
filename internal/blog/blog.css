@@ -217,3 +217,10 @@ code, pre, kbd { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
   .pager { grid-template-columns: 1fr; }
   .pager .next { grid-column: 1; }
 }
+
+/* theme switch cross-fades (site.html) */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.5s;
+  animation-timing-function: ease;
+}

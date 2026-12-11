@@ -25,6 +25,8 @@
   --shadow: 0 30px 80px -30px rgba(0,0,0,.8);
   color-scheme: dark;
 }
+/* the ◐ button cross-fades the page (startViewTransition) */
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .5s; animation-timing-function: ease; }
 :root[data-theme="light"] {
   --bg: #f6f5f1;
   --bg-2: #ecebe5;
@@ -623,7 +625,10 @@ footer { border-top: 1px solid var(--card-border); padding: 28px 0 40px; color: 
   applyTheme();
   $("#theme").onclick = () => {
     const next = document.documentElement.dataset.theme === "light" ? "dark" : "light";
-    session.set("home-theme", next); applyTheme(); paintHeat(); paintSky();
+    session.set("home-theme", next);
+    const apply = () => { applyTheme(); paintHeat(); paintSky(); };
+    // cross-fade instead of snapping: a white flash at night hurts
+    if (document.startViewTransition) document.startViewTransition(apply); else apply();
   };
   // WMO weather codes → what the sky shows
   function kind(code) {
