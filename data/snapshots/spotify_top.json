@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T14:00:40Z",
+ "updated_at": "2026-12-11T00:00:26Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -795,6 +795,11 @@
      "image": "https://i.scdn.co/image/ab6761610000f17877ef80571a40d9d19cf52208"
     },
     {
+     "id": "3AroL2oDPiAnMpTmIQv3KP",
+     "name": "Cyndi Wang",
+     "image": "https://i.scdn.co/image/ab6761610000f1788baa4f890691b73ec50ccb70"
+    },
+    {
      "id": "5rSXSAkZ67PYJSvpUpkOr7",
      "name": "Backstreet Boys",
      "image": "https://i.scdn.co/image/ab6761610000f1787b3634864a78ab6bd1d77c36"
@@ -845,19 +850,14 @@
      "image": "https://i.scdn.co/image/ab6761610000f178d2b42f0e08238b0acca3381f"
     },
     {
+     "id": "0qmPs7q4bykvrS8NMZk7ud",
+     "name": "Penny Tai",
+     "image": "https://i.scdn.co/image/ab6761610000f178436ac1bb13ccbb62598d9dda"
+    },
+    {
      "id": "14bJhryXGk6H6qlGzwj3W5",
      "name": "Hebe Tien",
      "image": "https://i.scdn.co/image/ab6761610000f17809749491c2a434bde6cf40cc"
-    },
-    {
-     "id": "1Cs0zKBU1kc0i8ypK3B9ai",
-     "name": "David Guetta",
-     "image": "https://i.scdn.co/image/ab6761610000f178f150017ca69c8793503c2d4f"
-    },
-    {
-     "id": "1IueXOQyABrMOprrzwQJWN",
-     "name": "Sigala",
-     "image": "https://i.scdn.co/image/ab6761610000f1782287136f17708c9d01fa538c"
     }
    ],
    "tracks": [
@@ -1321,6 +1321,11 @@
      "image": "https://i.scdn.co/image/ab6761610000f1788a0644455ebfa7d3976f5101"
     },
     {
+     "id": "0SIXZXJCAhNU8sxK0qm7hn",
+     "name": "Stefanie Sun",
+     "image": "https://i.scdn.co/image/ab6761610000f178744989ed737112f4edbd2cc3"
+    },
+    {
      "id": "4gzpq5DPGxSnKTe4SA8HAU",
      "name": "Coldplay",
      "image": "https://i.scdn.co/image/ab6761610000f1781ba8fc5f5c73e7e9313cc6eb"
@@ -1339,6 +1344,11 @@
      "id": "7vk5e3vY1uw9plTHJAMwjN",
      "name": "Alan Walker",
      "image": "https://i.scdn.co/image/ab6761610000f178a122432d9108491dcc9e127a"
+    },
+    {
+     "id": "0qmPs7q4bykvrS8NMZk7ud",
+     "name": "Penny Tai",
+     "image": "https://i.scdn.co/image/ab6761610000f178436ac1bb13ccbb62598d9dda"
     },
     {
      "id": "1Xyo4u8uXC1ZmMpatF05PJ",
@@ -1364,16 +1374,6 @@
      "id": "7qgorhDacy1FRz5HkAhDtu",
      "name": "Elektronomia",
      "image": "https://i.scdn.co/image/ab6761610000f178bd83cf91e7780f4b0a4f0687"
-    },
-    {
-     "id": "0SIXZXJCAhNU8sxK0qm7hn",
-     "name": "Stefanie Sun",
-     "image": "https://i.scdn.co/image/ab6761610000f178744989ed737112f4edbd2cc3"
-    },
-    {
-     "id": "0qmPs7q4bykvrS8NMZk7ud",
-     "name": "Penny Tai",
-     "image": "https://i.scdn.co/image/ab6761610000f178436ac1bb13ccbb62598d9dda"
     },
     {
      "id": "1IueXOQyABrMOprrzwQJWN",
@@ -1744,18 +1744,18 @@
      "image": "https://i.scdn.co/image/ab67616d00001e023baae0836a5b6ee9d649ed14"
     },
     {
+     "id": "3QxWTqyIT4O9bokIZlNDpo",
+     "name": "小半",
+     "artist": "陳粒",
+     "album": "小梦大半",
+     "image": "https://i.scdn.co/image/ab67616d00001e025108846a5856e34da7892064"
+    },
+    {
      "id": "4zLBcDtvYNVtF9fnG6lme3",
      "name": "Sun Goes Down (feat. Jasmine Thompson) - Radio Mix",
      "artist": "Robin Schulz, Jasmine Thompson",
      "album": "Prayer",
      "image": "https://i.scdn.co/image/ab67616d00001e02ec67f6776573462a1ad9ee2d"
-    },
-    {
-     "id": "0fsEFwLSJTSHSawhe864Cp",
-     "name": "Shots - Broiler Remix",
-     "artist": "Imagine Dragons, Broiler",
-     "album": "Smoke + Mirrors (Deluxe)",
-     "image": "https://i.scdn.co/image/ab67616d00001e02fc4fd5caca9f1dc4a3b0460a"
     }
    ]
   }
