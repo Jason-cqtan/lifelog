@@ -511,7 +511,7 @@ footer { border-top: 1px solid var(--card-border); padding: 28px 0 40px; color: 
       contactDesc: "想聊技术、跑步，或者一起做点什么，都可以找我。", madeIn: "Made in 重庆",
       today: "今天", yesterday: "昨天", daysAgo: (n) => `${n} 天前`, month: (m) => `${m}月`,
       sumAll: (km, gh, h) => `${km} km · ${gh} 次提交 · ${h} 小时音乐`,
-      sumRun: (n, km) => `${n} 天有运动 · ${km} km`, sumLearn: (n, h) => `${n} 天在学习 · ${h} 小时`,
+      sumRun: (y, n, km) => `${y} 年 ${n} 天跑步 · ${km} km`, sumLearn: (n, h) => `${n} 天在学习 · ${h} 小时`,
       sumCode: (n) => `${n} 次贡献`, sumMusic: (h) => `${h} 小时音乐`,
       tipRun: "跑步", tipLearn: "多邻国", tipCode: "GitHub", tipMusic: "听歌", tipAll: "综合",
       tipMin: "分钟", tipCommits: "次提交", rest: "休息日",
@@ -553,7 +553,7 @@ footer { border-top: 1px solid var(--card-border); padding: 28px 0 40px; color: 
       contactDesc: "Up for a chat about code or running, or building something together? Get in touch.", madeIn: "Made in Chongqing",
       today: "today", yesterday: "yesterday", daysAgo: (n) => `${n} days ago`, month: (m) => ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][m - 1],
       sumAll: (km, gh, h) => `${km} km · ${gh} commits · ${h} h of music`,
-      sumRun: (n, km) => `${n} active days · ${km} km`, sumLearn: (n, h) => `${n} days learning · ${h} h`,
+      sumRun: (y, n, km) => `${n} running days in ${y} · ${km} km`, sumLearn: (n, h) => `${n} days learning · ${h} h`,
       sumCode: (n) => `${n} contributions`, sumMusic: (h) => `${h} h of music`,
       tipRun: "Running", tipLearn: "Duolingo", tipCode: "GitHub", tipMusic: "Music", tipAll: "All",
       tipMin: "min", tipCommits: "commits", rest: "Rest day",
@@ -954,13 +954,13 @@ footer { border-top: 1px solid var(--card-border); padding: 28px 0 40px; color: 
     const daily = life.daily || {}, music = life.music || {};
     const acts = [...(life.activities || [])].sort((a, b) => (b.start_local || b.date).localeCompare(a.start_local || a.date));
     const gen = new Date(life.generated_at), year = String(gen.getFullYear());
-    // the last 53 weeks from a Monday; per day: [run+ride km, sport min, duolingo min, github, music min]
+    // the last 53 weeks from a Monday; per day: [run km, sport min, duolingo min, github, music min]
     const today = new Date(gen.getFullYear(), gen.getMonth(), gen.getDate());
     const start = new Date(today); start.setDate(start.getDate() - ((today.getDay() + 6) % 7) - 52 * 7);
     const days = [];
     for (const d = new Date(start); d <= today; d.setDate(d.getDate() + 1)) {
       const v = daily[isoDay(d)] || {};
-      days.push([+((v.run_km || 0) + (v.ride_km || 0)).toFixed(2), Math.round(v.sport_min || 0), +(v.duolingo_minutes || 0).toFixed(1), v.github_contributions || 0, Math.round(v.spotify_minutes || 0)]);
+      days.push([+(v.run_km || 0).toFixed(2), Math.round(v.sport_min || 0), +(v.duolingo_minutes || 0).toFixed(1), v.github_contributions || 0, Math.round(v.spotify_minutes || 0)]);
     }
     const runs = acts.filter((a) => a.type === "run"), runsYear = runs.filter((a) => a.date.startsWith(year));
     const sumKm = (xs) => Math.round(xs.reduce((n, a) => n + a.distance_m, 0) / 1000);
@@ -972,7 +972,7 @@ footer { border-top: 1px solid var(--card-border); padding: 28px 0 40px; color: 
     return {
       generated_at: life.generated_at,
       year,
-      heatmap: { start: isoDay(start), days },
+      heatmap: { start: isoDay(start), days, yearFrom: Math.max(0, Math.round((new Date(+year, 0, 1) - start) / 864e5)) },
       stats: {
         run_km_year: sumKm(runsYear), runs_year: runsYear.length, run_km_all: sumKm(runs), runs_all: runs.length,
         ride_km_all: sumKm(acts.filter((a) => a.type === "ride")),
@@ -1076,7 +1076,7 @@ footer { border-top: 1px solid var(--card-border); padding: 28px 0 40px; color: 
   /* ---------- 热力图 ---------- */
   const MODES = {
     all:   { color: "--accent",   score: (d) => Math.min(1, d[0] / 8) * .35 + Math.min(1, d[2] / 10) * .2 + Math.min(1, d[3] / 4) * .2 + Math.min(1, d[4] / 90) * .25, steps: [.08, .3, .5, .7], sum: () => t("sumAll")(D.stats.run_km_year, D.stats.github_year, D.stats.music_hours_year) },
-    run:   { color: "--accent",   score: (d) => d[0], steps: [.1, 3, 6, 10], sum: (days) => t("sumRun")(days.filter((d) => d[0] > 0).length, Math.round(days.reduce((a, d) => a + d[0], 0))) },
+    run:   { color: "--accent",   score: (d) => d[0], steps: [.1, 3, 6, 10], sum: (days) => t("sumRun")(D.year, days.slice(D.heatmap.yearFrom).filter((d) => d[0] > 0).length, D.stats.run_km_year) },
     learn: { color: "--accent-2", score: (d) => d[2], steps: [.1, 5, 10, 20], sum: (days) => t("sumLearn")(days.filter((d) => d[2] > 0).length, Math.round(days.reduce((a, d) => a + d[2], 0) / 60)) },
     code:  { color: "--accent-2", score: (d) => d[3], steps: [1, 3, 6, 10], sum: (days) => t("sumCode")(days.reduce((a, d) => a + d[3], 0)) },
     music: { color: "--accent-3", score: (d) => d[4], steps: [1, 30, 60, 120], sum: (days) => t("sumMusic")(Math.round(days.reduce((a, d) => a + d[4], 0) / 60)) },
