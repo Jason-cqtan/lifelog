@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T00:00:15Z",
+ "updated_at": "2026-12-13T05:00:10Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -845,6 +845,11 @@
      "image": "https://i.scdn.co/image/ab6761610000f178983c9d4a7428701043498acd"
     },
     {
+     "id": "5pKCCKE2ajJHZ9KAiaK11H",
+     "name": "Rihanna",
+     "image": "https://i.scdn.co/image/ab6761610000f178cb565a8e684e3be458d329ac"
+    },
+    {
      "id": "64KEffDW9EtZ1y2vBYgq8T",
      "name": "Marshmello",
      "image": "https://i.scdn.co/image/ab6761610000f178d2b42f0e08238b0acca3381f"
@@ -853,11 +858,6 @@
      "id": "0qmPs7q4bykvrS8NMZk7ud",
      "name": "Penny Tai",
      "image": "https://i.scdn.co/image/ab6761610000f178436ac1bb13ccbb62598d9dda"
-    },
-    {
-     "id": "14bJhryXGk6H6qlGzwj3W5",
-     "name": "Hebe Tien",
-     "image": "https://i.scdn.co/image/ab6761610000f17809749491c2a434bde6cf40cc"
     }
    ],
    "tracks": [
@@ -1291,11 +1291,6 @@
      "image": "https://i.scdn.co/image/ab6761610000f178f8349dfb619a7f842242de77"
     },
     {
-     "id": "6M2wZ9GZgrQXHCFfjv46we",
-     "name": "Dua Lipa",
-     "image": "https://i.scdn.co/image/ab6761610000f1780c68f6c95232e716f0abee8d"
-    },
-    {
      "id": "0jnsk9HBra6NMjO2oANoPY",
      "name": "Flo Rida",
      "image": "https://i.scdn.co/image/ab6761610000f178655ca8f3196953554b479452"
@@ -1316,6 +1311,11 @@
      "image": "https://i.scdn.co/image/ab6761610000f1781ba8fc5f5c73e7e9313cc6eb"
     },
     {
+     "id": "6M2wZ9GZgrQXHCFfjv46we",
+     "name": "Dua Lipa",
+     "image": "https://i.scdn.co/image/ab6761610000f1780c68f6c95232e716f0abee8d"
+    },
+    {
      "id": "7gAppWoH7pcYmphCVTXkzs",
      "name": "The Vamps",
      "image": "https://i.scdn.co/image/ab6761610000f17877ef80571a40d9d19cf52208"
@@ -1324,11 +1324,6 @@
      "id": "0SIXZXJCAhNU8sxK0qm7hn",
      "name": "Stefanie Sun",
      "image": "https://i.scdn.co/image/ab6761610000f178744989ed737112f4edbd2cc3"
-    },
-    {
-     "id": "6MDME20pz9RveH9rEXvrOM",
-     "name": "Clean Bandit",
-     "image": "https://i.scdn.co/image/ab6761610000f178f995542c4f68f8ae4f05b5f6"
     },
     {
      "id": "7vk5e3vY1uw9plTHJAMwjN",
@@ -1361,6 +1356,11 @@
      "image": "https://i.scdn.co/image/ab6761610000f178d2b42f0e08238b0acca3381f"
     },
     {
+     "id": "6MDME20pz9RveH9rEXvrOM",
+     "name": "Clean Bandit",
+     "image": "https://i.scdn.co/image/ab6761610000f178f995542c4f68f8ae4f05b5f6"
+    },
+    {
      "id": "7f5Zgnp2spUuuzKplmRkt7",
      "name": "Lost Frequencies",
      "image": "https://i.scdn.co/image/ab6761610000f178983c9d4a7428701043498acd"
@@ -1374,11 +1374,6 @@
      "id": "1IueXOQyABrMOprrzwQJWN",
      "name": "Sigala",
      "image": "https://i.scdn.co/image/ab6761610000f1782287136f17708c9d01fa538c"
-    },
-    {
-     "id": "1Xyo4u8uXC1ZmMpatF05PJ",
-     "name": "The Weeknd",
-     "image": "https://i.scdn.co/image/ab6761610000f17889d3ba07127dd8c954bcb70f"
     },
     {
      "id": "1f3NYrlm9GpXxMz8XZGEP5",
@@ -1419,6 +1414,11 @@
      "id": "7keGfmQR4X5w0two1xKZ7d",
      "name": "Kungs",
      "image": "https://i.scdn.co/image/ab6761610000f1782fc63c1a3d7304c0cac2b2dd"
+    },
+    {
+     "id": "4NHQUGzhtTLFvgF5SZesLK",
+     "name": "Tove Lo",
+     "image": "https://i.scdn.co/image/ab6761610000f178052316e437e3525c9f9b473b"
     }
    ],
    "tracks": [
