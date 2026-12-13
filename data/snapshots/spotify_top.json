@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T05:00:10Z",
+ "updated_at": "2026-12-13T14:00:11Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -154,14 +154,14 @@
      "image": "https://i.scdn.co/image/ab67616d00001e020d2bdfb25648a42ba50b9c41"
     },
     {
-     "id": "53XhwfbYqKCa1cC15pYq2q",
-     "name": "Imagine Dragons",
-     "image": "https://i.scdn.co/image/ab6761610000f1780563df43397d9f3dbbbf7fe9"
-    },
-    {
      "id": "7Dx7RhX0mFuXhCOUgB01uM",
      "name": "JJ Lin",
      "image": "https://i.scdn.co/image/ab6761610000f1789a19e565072b13130386fa7c"
+    },
+    {
+     "id": "53XhwfbYqKCa1cC15pYq2q",
+     "name": "Imagine Dragons",
+     "image": "https://i.scdn.co/image/ab6761610000f1780563df43397d9f3dbbbf7fe9"
     },
     {
      "id": "7tYKF4w9nC0nq9CsPZTHyP",
@@ -263,18 +263,18 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02512cd44d21eacbfeda4affe2"
     },
     {
-     "id": "7xqCJCrlpRSIHDDJsLeT0U",
-     "name": "A Little More",
-     "artist": "Ed Sheeran",
-     "album": "Play",
-     "image": "https://i.scdn.co/image/ab67616d00001e02b07c28bb3192bdfb585fb438"
-    },
-    {
      "id": "6fNhZRFEkBfgW39W3wKARJ",
      "name": "Pompeii",
      "artist": "Bastille",
      "album": "Bad Blood",
      "image": "https://i.scdn.co/image/ab67616d00001e02b89cf022db28fa31376e0ed8"
+    },
+    {
+     "id": "7xqCJCrlpRSIHDDJsLeT0U",
+     "name": "A Little More",
+     "artist": "Ed Sheeran",
+     "album": "Play",
+     "image": "https://i.scdn.co/image/ab67616d00001e02b07c28bb3192bdfb585fb438"
     },
     {
      "id": "13P5rwmk2EsoFRIz9UCeh9",
@@ -305,13 +305,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02da0751d4a35b6af93fb3e01d"
     },
     {
-     "id": "5s8QrZRHt4gZclSaCds4GY",
-     "name": "Nostalgia",
-     "artist": "D33pSoul",
-     "album": "Nostalgia",
-     "image": "https://i.scdn.co/image/ab67616d00001e0244fd7df5558aa1f6cbed17a2"
-    },
-    {
      "id": "1EOWf8bsePF6QtiDUAclrJ",
      "name": "Catch a Grenade - The Hooligans Remix",
      "artist": "Bruno Mars",
@@ -331,6 +324,13 @@
      "artist": "Vexento",
      "album": "Yet So Close",
      "image": "https://i.scdn.co/image/ab67616d00001e02f9e94cdcd43abe52e9e1c4c3"
+    },
+    {
+     "id": "5s8QrZRHt4gZclSaCds4GY",
+     "name": "Nostalgia",
+     "artist": "D33pSoul",
+     "album": "Nostalgia",
+     "image": "https://i.scdn.co/image/ab67616d00001e0244fd7df5558aa1f6cbed17a2"
     },
     {
      "id": "3h37WcRx8FXWHZK6f7L6F1",
@@ -431,6 +431,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e0214b7b2a920a41166d53ddd49"
     },
     {
+     "id": "7bNACqrVn2mAs6YzYlx262",
+     "name": "Equality7-2521",
+     "artist": "7and5",
+     "album": "Oceans",
+     "image": "https://i.scdn.co/image/ab67616d00001e025042f193df4d70f08a7ba30a"
+    },
+    {
      "id": "7om9AA7nbASF0vzS2u5cDz",
      "name": "Turnin'",
      "artist": "Young Rising Sons",
@@ -457,13 +464,6 @@
      "artist": "Ed Sheeran",
      "album": "x (Deluxe Edition)",
      "image": "https://i.scdn.co/image/ab67616d00001e0213b3e37318a0c247b550bccd"
-    },
-    {
-     "id": "7bNACqrVn2mAs6YzYlx262",
-     "name": "Equality7-2521",
-     "artist": "7and5",
-     "album": "Oceans",
-     "image": "https://i.scdn.co/image/ab67616d00001e025042f193df4d70f08a7ba30a"
     },
     {
      "id": "0OAfv038kxh9xLGjJ7fRLi",
@@ -810,9 +810,19 @@
      "image": "https://i.scdn.co/image/ab6761610000f1787b3634864a78ab6bd1d77c36"
     },
     {
+     "id": "6XpaIBNiVzIetEPCWDvAFP",
+     "name": "Whitney Houston",
+     "image": "https://i.scdn.co/image/ab6761610000f178cd9f60ab57585bf3b77ecc51"
+    },
+    {
      "id": "0jnsk9HBra6NMjO2oANoPY",
      "name": "Flo Rida",
      "image": "https://i.scdn.co/image/ab6761610000f178655ca8f3196953554b479452"
+    },
+    {
+     "id": "1HY2Jd0NmPuamShAr6KMms",
+     "name": "Lady Gaga",
+     "image": "https://i.scdn.co/image/ab6761610000f178aadc18cac8d48124357c38e6"
     },
     {
      "id": "2OC4lXfGEKZkbmRCcf2vTq",
@@ -828,11 +838,6 @@
      "id": "4iHNK0tOyZPYnBU7nGAgpQ",
      "name": "Mariah Carey",
      "image": "https://i.scdn.co/image/ab6761610000f17817037ab32f28bf1e7b092bde"
-    },
-    {
-     "id": "6XpaIBNiVzIetEPCWDvAFP",
-     "name": "Whitney Houston",
-     "image": "https://i.scdn.co/image/ab6761610000f178cd9f60ab57585bf3b77ecc51"
     },
     {
      "id": "7BqRcZsHYYQeqMAOp7e532",
@@ -853,11 +858,6 @@
      "id": "64KEffDW9EtZ1y2vBYgq8T",
      "name": "Marshmello",
      "image": "https://i.scdn.co/image/ab6761610000f178d2b42f0e08238b0acca3381f"
-    },
-    {
-     "id": "0qmPs7q4bykvrS8NMZk7ud",
-     "name": "Penny Tai",
-     "image": "https://i.scdn.co/image/ab6761610000f178436ac1bb13ccbb62598d9dda"
     }
    ],
    "tracks": [
@@ -1271,6 +1271,11 @@
      "image": "https://i.scdn.co/image/ab6761610000f1784567279fac84a0375c3d819b"
     },
     {
+     "id": "04gDigrS5kc9YWfZHwBETP",
+     "name": "Maroon 5",
+     "image": "https://i.scdn.co/image/ab6761610000f178f8349dfb619a7f842242de77"
+    },
+    {
      "id": "1HBjj22wzbscIZ9sEb5dyf",
      "name": "Jonas Blue",
      "image": "https://i.scdn.co/image/ab6761610000f178932efe5392a48f64e5bd54d8"
@@ -1284,11 +1289,6 @@
      "id": "4ScCswdRlyA23odg9thgIO",
      "name": "Jess Glynne",
      "image": "https://i.scdn.co/image/ab6761610000f178954fa7ee5108a613c3f27edc"
-    },
-    {
-     "id": "04gDigrS5kc9YWfZHwBETP",
-     "name": "Maroon 5",
-     "image": "https://i.scdn.co/image/ab6761610000f178f8349dfb619a7f842242de77"
     },
     {
      "id": "0jnsk9HBra6NMjO2oANoPY",
@@ -1306,11 +1306,6 @@
      "image": "https://i.scdn.co/image/ab6761610000f178869ddcc058c5ff2a459ad8d5"
     },
     {
-     "id": "4gzpq5DPGxSnKTe4SA8HAU",
-     "name": "Coldplay",
-     "image": "https://i.scdn.co/image/ab6761610000f1781ba8fc5f5c73e7e9313cc6eb"
-    },
-    {
      "id": "6M2wZ9GZgrQXHCFfjv46we",
      "name": "Dua Lipa",
      "image": "https://i.scdn.co/image/ab6761610000f1780c68f6c95232e716f0abee8d"
@@ -1326,6 +1321,11 @@
      "image": "https://i.scdn.co/image/ab6761610000f178744989ed737112f4edbd2cc3"
     },
     {
+     "id": "4gzpq5DPGxSnKTe4SA8HAU",
+     "name": "Coldplay",
+     "image": "https://i.scdn.co/image/ab6761610000f1781ba8fc5f5c73e7e9313cc6eb"
+    },
+    {
      "id": "7vk5e3vY1uw9plTHJAMwjN",
      "name": "Alan Walker",
      "image": "https://i.scdn.co/image/ab6761610000f178a122432d9108491dcc9e127a"
@@ -1339,11 +1339,6 @@
      "id": "3AroL2oDPiAnMpTmIQv3KP",
      "name": "Cyndi Wang",
      "image": "https://i.scdn.co/image/ab6761610000f1788baa4f890691b73ec50ccb70"
-    },
-    {
-     "id": "4npEfmQ6YuiwW1GpUmaq3F",
-     "name": "Ava Max",
-     "image": "https://i.scdn.co/image/ab6761610000f178eeb78278ee29fb6bfb9010f7"
     },
     {
      "id": "5pKCCKE2ajJHZ9KAiaK11H",
@@ -1369,6 +1364,11 @@
      "id": "7qgorhDacy1FRz5HkAhDtu",
      "name": "Elektronomia",
      "image": "https://i.scdn.co/image/ab6761610000f178bd83cf91e7780f4b0a4f0687"
+    },
+    {
+     "id": "1HY2Jd0NmPuamShAr6KMms",
+     "name": "Lady Gaga",
+     "image": "https://i.scdn.co/image/ab6761610000f178aadc18cac8d48124357c38e6"
     },
     {
      "id": "1IueXOQyABrMOprrzwQJWN",
@@ -1451,34 +1451,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e0261a3e78466aa946e46284e93"
     },
     {
-     "id": "4HadYIhNfy7evMUI5W6wEc",
-     "name": "Reykjavik",
-     "artist": "Joachim Pastor",
-     "album": "Reykjavik",
-     "image": "https://i.scdn.co/image/ab67616d00001e022e4389a130d66f1f968384b8"
-    },
-    {
-     "id": "698ItKASDavgwZ3WjaWjtz",
-     "name": "Faded",
-     "artist": "Alan Walker",
-     "album": "Different World",
-     "image": "https://i.scdn.co/image/ab67616d00001e02a108e07c661f9fc54de9c43a"
-    },
-    {
-     "id": "6cQay9EHT7Rc2iLxBrOhIh",
-     "name": "Le bonheur",
-     "artist": "Joyce Jonathan",
-     "album": "Une place pour moi",
-     "image": "https://i.scdn.co/image/ab67616d00001e02d2398a64e4801a8feab7643a"
-    },
-    {
-     "id": "0DCjHnHogCFxuqrOZr6Bev",
-     "name": "Save Tonight",
-     "artist": "Campsite Dream",
-     "album": "Save Tonight",
-     "image": "https://i.scdn.co/image/ab67616d00001e026c51b2bb25269020d1a91d47"
-    },
-    {
      "id": "11EX5yhxr9Ihl3IN1asrfK",
      "name": "Need You Now",
      "artist": "Lady A",
@@ -1486,32 +1458,11 @@
      "image": "https://i.scdn.co/image/ab67616d00001e023a2cc6c5cdd9f07a95efa51b"
     },
     {
-     "id": "1X9Ls8KwnujxdPwqNuq7Sf",
-     "name": "With Me",
-     "artist": "Capo Productions",
-     "album": "Escape",
-     "image": "https://i.scdn.co/image/ab67616d00001e020d2bdfb25648a42ba50b9c41"
-    },
-    {
-     "id": "2kqAtjOtQPAR0OiYUJR43k",
-     "name": "Can We Dance",
-     "artist": "The Vamps",
-     "album": "Meet The Vamps",
-     "image": "https://i.scdn.co/image/ab67616d00001e029f89b8390933e9ccb3673c89"
-    },
-    {
-     "id": "2pHsLGKTqMii4oBr9RD8WK",
-     "name": "These Years",
-     "artist": "Lainey Lou",
-     "album": "Melody Lane",
-     "image": "https://i.scdn.co/image/ab67616d00001e02a27ad7bd1ca04c8fb3c728ec"
-    },
-    {
-     "id": "3EYYv3zFCpA195On1McQ9c",
-     "name": "Guitar Sound",
-     "artist": "Ronald Jenkees",
-     "album": "Disorganized Fun",
-     "image": "https://i.scdn.co/image/ab67616d00001e02a2fa9a86596483fb4b9ee2fa"
+     "id": "2NQHd85LwDL14UEQe7vr47",
+     "name": "Tango Bello",
+     "artist": "Céline Roscheck",
+     "album": "Electro String",
+     "image": "https://i.scdn.co/image/ab67616d00001e02f465cd18aba259cc330504f7"
     },
     {
      "id": "47BBI51FKFwOMlIiX6m8ya",
@@ -1521,18 +1472,18 @@
      "image": "https://i.scdn.co/image/ab67616d00001e022160c02bc56f192df0f4986b"
     },
     {
-     "id": "4rF8NUKPApmyBW9BuMTNng",
-     "name": "Numb",
-     "artist": "Linkin Park",
-     "album": "Meteora (Deluxe Edition)",
-     "image": "https://i.scdn.co/image/ab67616d00001e02afe26a9f71c774e87f9f6a38"
+     "id": "4HadYIhNfy7evMUI5W6wEc",
+     "name": "Reykjavik",
+     "artist": "Joachim Pastor",
+     "album": "Reykjavik",
+     "image": "https://i.scdn.co/image/ab67616d00001e022e4389a130d66f1f968384b8"
     },
     {
-     "id": "6anGosAX39TdpJGNQH3H9n",
-     "name": "Xenogenesis",
-     "artist": "TheFatRat",
-     "album": "Xenogenesis",
-     "image": "https://i.scdn.co/image/ab67616d00001e022b6426976b98690b35b21ded"
+     "id": "6cQay9EHT7Rc2iLxBrOhIh",
+     "name": "Le bonheur",
+     "artist": "Joyce Jonathan",
+     "album": "Une place pour moi",
+     "image": "https://i.scdn.co/image/ab67616d00001e02d2398a64e4801a8feab7643a"
     },
     {
      "id": "6fxVffaTuwjgEk5h9QyRjy",
@@ -1556,11 +1507,32 @@
      "image": "https://i.scdn.co/image/ab67616d00001e027f401862bfe87b552a75308d"
     },
     {
-     "id": "2NQHd85LwDL14UEQe7vr47",
-     "name": "Tango Bello",
-     "artist": "Céline Roscheck",
-     "album": "Electro String",
-     "image": "https://i.scdn.co/image/ab67616d00001e02f465cd18aba259cc330504f7"
+     "id": "0DCjHnHogCFxuqrOZr6Bev",
+     "name": "Save Tonight",
+     "artist": "Campsite Dream",
+     "album": "Save Tonight",
+     "image": "https://i.scdn.co/image/ab67616d00001e026c51b2bb25269020d1a91d47"
+    },
+    {
+     "id": "1X9Ls8KwnujxdPwqNuq7Sf",
+     "name": "With Me",
+     "artist": "Capo Productions",
+     "album": "Escape",
+     "image": "https://i.scdn.co/image/ab67616d00001e020d2bdfb25648a42ba50b9c41"
+    },
+    {
+     "id": "2kqAtjOtQPAR0OiYUJR43k",
+     "name": "Can We Dance",
+     "artist": "The Vamps",
+     "album": "Meet The Vamps",
+     "image": "https://i.scdn.co/image/ab67616d00001e029f89b8390933e9ccb3673c89"
+    },
+    {
+     "id": "2pHsLGKTqMii4oBr9RD8WK",
+     "name": "These Years",
+     "artist": "Lainey Lou",
+     "album": "Melody Lane",
+     "image": "https://i.scdn.co/image/ab67616d00001e02a27ad7bd1ca04c8fb3c728ec"
     },
     {
      "id": "2wxSjPX7frBeeTaoqvhU10",
@@ -1568,6 +1540,34 @@
      "artist": "Zhang Zhen Yue",
      "album": "OK",
      "image": "https://i.scdn.co/image/ab67616d00001e02f06f6d1dc27b1be121e5ae7e"
+    },
+    {
+     "id": "3EYYv3zFCpA195On1McQ9c",
+     "name": "Guitar Sound",
+     "artist": "Ronald Jenkees",
+     "album": "Disorganized Fun",
+     "image": "https://i.scdn.co/image/ab67616d00001e02a2fa9a86596483fb4b9ee2fa"
+    },
+    {
+     "id": "4rF8NUKPApmyBW9BuMTNng",
+     "name": "Numb",
+     "artist": "Linkin Park",
+     "album": "Meteora (Deluxe Edition)",
+     "image": "https://i.scdn.co/image/ab67616d00001e02afe26a9f71c774e87f9f6a38"
+    },
+    {
+     "id": "698ItKASDavgwZ3WjaWjtz",
+     "name": "Faded",
+     "artist": "Alan Walker",
+     "album": "Different World",
+     "image": "https://i.scdn.co/image/ab67616d00001e02a108e07c661f9fc54de9c43a"
+    },
+    {
+     "id": "6anGosAX39TdpJGNQH3H9n",
+     "name": "Xenogenesis",
+     "artist": "TheFatRat",
+     "album": "Xenogenesis",
+     "image": "https://i.scdn.co/image/ab67616d00001e022b6426976b98690b35b21ded"
     },
     {
      "id": "6fNhZRFEkBfgW39W3wKARJ",
@@ -1584,18 +1584,18 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02d08209944468440145f01524"
     },
     {
-     "id": "6ex1Pz3pntgy4NPtxHXN2V",
-     "name": "Bad Habits",
-     "artist": "Ed Sheeran",
-     "album": "= (Tour Edition)",
-     "image": "https://i.scdn.co/image/ab67616d00001e02452eab95b1147fd8376f2006"
-    },
-    {
      "id": "7qiZfU4dY1lWllzX7mPBI3",
      "name": "Shape of You",
      "artist": "Ed Sheeran",
      "album": "÷ (Deluxe)",
      "image": "https://i.scdn.co/image/ab67616d00001e02ba5db46f4b838ef6027e6f96"
+    },
+    {
+     "id": "6ex1Pz3pntgy4NPtxHXN2V",
+     "name": "Bad Habits",
+     "artist": "Ed Sheeran",
+     "album": "= (Tour Edition)",
+     "image": "https://i.scdn.co/image/ab67616d00001e02452eab95b1147fd8376f2006"
     },
     {
      "id": "3eOeuofLjOgjOCs7eWuvZ0",
@@ -1717,6 +1717,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e027247979b8bc6027bf97043ef"
     },
     {
+     "id": "2rbDhOo9Fh61Bbu23T2qCk",
+     "name": "Always Remember Us This Way",
+     "artist": "Lady Gaga",
+     "album": "A Star Is Born Soundtrack (Without Dialogue)",
+     "image": "https://i.scdn.co/image/ab67616d00001e02b5d4b4ed17ec86c4b3944af2"
+    },
+    {
      "id": "3wo7kaVPCe4HjYqKdKIzql",
      "name": "Walk Away",
      "artist": "Dia Frampton",
@@ -1764,13 +1771,6 @@
      "artist": "Colbie Caillat",
      "album": "All Of You",
      "image": "https://i.scdn.co/image/ab67616d00001e023baae0836a5b6ee9d649ed14"
-    },
-    {
-     "id": "3QxWTqyIT4O9bokIZlNDpo",
-     "name": "小半",
-     "artist": "陳粒",
-     "album": "小梦大半",
-     "image": "https://i.scdn.co/image/ab67616d00001e025108846a5856e34da7892064"
     }
    ]
   }
