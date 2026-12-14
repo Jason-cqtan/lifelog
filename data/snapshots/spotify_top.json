@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T14:00:11Z",
+ "updated_at": "2026-12-14T00:00:11Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -815,6 +815,11 @@
      "image": "https://i.scdn.co/image/ab6761610000f178cd9f60ab57585bf3b77ecc51"
     },
     {
+     "id": "4iHNK0tOyZPYnBU7nGAgpQ",
+     "name": "Mariah Carey",
+     "image": "https://i.scdn.co/image/ab6761610000f17817037ab32f28bf1e7b092bde"
+    },
+    {
      "id": "0jnsk9HBra6NMjO2oANoPY",
      "name": "Flo Rida",
      "image": "https://i.scdn.co/image/ab6761610000f178655ca8f3196953554b479452"
@@ -825,6 +830,11 @@
      "image": "https://i.scdn.co/image/ab6761610000f178aadc18cac8d48124357c38e6"
     },
     {
+     "id": "1L9i6qZYIGQedgM9QLSyzb",
+     "name": "Klingande",
+     "image": "https://i.scdn.co/image/ab6761610000f17873c449aba718961b100e170d"
+    },
+    {
      "id": "2OC4lXfGEKZkbmRCcf2vTq",
      "name": "Wanting",
      "image": "https://i.scdn.co/image/ab6761610000f17862cf72356b92b98efd61f63c"
@@ -833,11 +843,6 @@
      "id": "2wY79sveU1sp5g7SokKOiI",
      "name": "Sam Smith",
      "image": "https://i.scdn.co/image/ab6761610000f1780e64fb94acbb752960c823e9"
-    },
-    {
-     "id": "4iHNK0tOyZPYnBU7nGAgpQ",
-     "name": "Mariah Carey",
-     "image": "https://i.scdn.co/image/ab6761610000f17817037ab32f28bf1e7b092bde"
     },
     {
      "id": "7BqRcZsHYYQeqMAOp7e532",
@@ -853,11 +858,6 @@
      "id": "5pKCCKE2ajJHZ9KAiaK11H",
      "name": "Rihanna",
      "image": "https://i.scdn.co/image/ab6761610000f178cb565a8e684e3be458d329ac"
-    },
-    {
-     "id": "64KEffDW9EtZ1y2vBYgq8T",
-     "name": "Marshmello",
-     "image": "https://i.scdn.co/image/ab6761610000f178d2b42f0e08238b0acca3381f"
     }
    ],
    "tracks": [
@@ -1065,6 +1065,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e023a2cc6c5cdd9f07a95efa51b"
     },
     {
+     "id": "2NQHd85LwDL14UEQe7vr47",
+     "name": "Tango Bello",
+     "artist": "Céline Roscheck",
+     "album": "Electro String",
+     "image": "https://i.scdn.co/image/ab67616d00001e02f465cd18aba259cc330504f7"
+    },
+    {
      "id": "5s8QrZRHt4gZclSaCds4GY",
      "name": "Nostalgia",
      "artist": "D33pSoul",
@@ -1182,13 +1189,6 @@
      "artist": "TheFatRat",
      "album": "Unity - 10th Anniversary Compilation",
      "image": "https://i.scdn.co/image/ab67616d00001e023b3b24d7997db331a6e841d3"
-    },
-    {
-     "id": "2NQHd85LwDL14UEQe7vr47",
-     "name": "Tango Bello",
-     "artist": "Céline Roscheck",
-     "album": "Electro String",
-     "image": "https://i.scdn.co/image/ab67616d00001e02f465cd18aba259cc330504f7"
     },
     {
      "id": "2ePAdzQlLhUbj6uJ9M3Yo2",
