@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T14:00:12Z",
+ "updated_at": "2026-12-16T00:00:11Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -750,14 +750,14 @@
      "image": "https://i.scdn.co/image/ab6761610000f178f995542c4f68f8ae4f05b5f6"
     },
     {
-     "id": "4gzpq5DPGxSnKTe4SA8HAU",
-     "name": "Coldplay",
-     "image": "https://i.scdn.co/image/ab6761610000f1781ba8fc5f5c73e7e9313cc6eb"
-    },
-    {
      "id": "04gDigrS5kc9YWfZHwBETP",
      "name": "Maroon 5",
      "image": "https://i.scdn.co/image/ab6761610000f178f8349dfb619a7f842242de77"
+    },
+    {
+     "id": "4gzpq5DPGxSnKTe4SA8HAU",
+     "name": "Coldplay",
+     "image": "https://i.scdn.co/image/ab6761610000f1781ba8fc5f5c73e7e9313cc6eb"
     },
     {
      "id": "1HBjj22wzbscIZ9sEb5dyf",
@@ -890,13 +890,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02a992179a520d2eb38fa41e64"
     },
     {
-     "id": "6fNhZRFEkBfgW39W3wKARJ",
-     "name": "Pompeii",
-     "artist": "Bastille",
-     "album": "Bad Blood",
-     "image": "https://i.scdn.co/image/ab67616d00001e02b89cf022db28fa31376e0ed8"
-    },
-    {
      "id": "4Tg47JDi502dD0eh4gajWf",
      "name": "昨夜书",
      "artist": "许嵩",
@@ -909,6 +902,13 @@
      "artist": "Joachim Pastor",
      "album": "Reykjavik",
      "image": "https://i.scdn.co/image/ab67616d00001e022e4389a130d66f1f968384b8"
+    },
+    {
+     "id": "6fNhZRFEkBfgW39W3wKARJ",
+     "name": "Pompeii",
+     "artist": "Bastille",
+     "album": "Bad Blood",
+     "image": "https://i.scdn.co/image/ab67616d00001e02b89cf022db28fa31376e0ed8"
     },
     {
      "id": "2CPqh63wRVscbceKcPxwvv",
@@ -930,13 +930,6 @@
      "artist": "Alan Walker",
      "album": "Different World",
      "image": "https://i.scdn.co/image/ab67616d00001e02a108e07c661f9fc54de9c43a"
-    },
-    {
-     "id": "2pLl68yFK89fcAk7uxF51R",
-     "name": "Unforgivable Sinner",
-     "artist": "Lene Marlin",
-     "album": "Playing My Game",
-     "image": "https://i.scdn.co/image/ab67616d00001e0261a3e78466aa946e46284e93"
     },
     {
      "id": "6cQay9EHT7Rc2iLxBrOhIh",
@@ -988,6 +981,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e020d2bdfb25648a42ba50b9c41"
     },
     {
+     "id": "2pLl68yFK89fcAk7uxF51R",
+     "name": "Unforgivable Sinner",
+     "artist": "Lene Marlin",
+     "album": "Playing My Game",
+     "image": "https://i.scdn.co/image/ab67616d00001e0261a3e78466aa946e46284e93"
+    },
+    {
      "id": "47BBI51FKFwOMlIiX6m8ya",
      "name": "I Want It That Way",
      "artist": "Backstreet Boys",
@@ -995,18 +995,25 @@
      "image": "https://i.scdn.co/image/ab67616d00001e022160c02bc56f192df0f4986b"
     },
     {
-     "id": "6UqRGwjwYL0stXbaodTxwo",
-     "name": "Seve - Radio Edit",
-     "artist": "Tez Cadey",
-     "album": "Seve (Radio Edit)",
-     "image": "https://i.scdn.co/image/ab67616d00001e02da0751d4a35b6af93fb3e01d"
-    },
-    {
      "id": "6anGosAX39TdpJGNQH3H9n",
      "name": "Xenogenesis",
      "artist": "TheFatRat",
      "album": "Xenogenesis",
      "image": "https://i.scdn.co/image/ab67616d00001e022b6426976b98690b35b21ded"
+    },
+    {
+     "id": "11EX5yhxr9Ihl3IN1asrfK",
+     "name": "Need You Now",
+     "artist": "Lady A",
+     "album": "Need You Now",
+     "image": "https://i.scdn.co/image/ab67616d00001e023a2cc6c5cdd9f07a95efa51b"
+    },
+    {
+     "id": "6UqRGwjwYL0stXbaodTxwo",
+     "name": "Seve - Radio Edit",
+     "artist": "Tez Cadey",
+     "album": "Seve (Radio Edit)",
+     "image": "https://i.scdn.co/image/ab67616d00001e02da0751d4a35b6af93fb3e01d"
     },
     {
      "id": "0qt5f5EL92o8Snzopsv0en",
@@ -1021,13 +1028,6 @@
      "artist": "Coldplay",
      "album": "A Head Full of Dreams Tour Edition",
      "image": "https://i.scdn.co/image/ab67616d00001e0220ad8aa561006ba6a3d7f7bd"
-    },
-    {
-     "id": "11EX5yhxr9Ihl3IN1asrfK",
-     "name": "Need You Now",
-     "artist": "Lady A",
-     "album": "Need You Now",
-     "image": "https://i.scdn.co/image/ab67616d00001e023a2cc6c5cdd9f07a95efa51b"
     },
     {
      "id": "36ijlvGvOx8iOJSlwn7mcf",
