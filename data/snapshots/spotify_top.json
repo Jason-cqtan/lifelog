@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T00:00:11Z",
+ "updated_at": "2026-12-16T05:00:12Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -1296,14 +1296,14 @@
      "image": "https://i.scdn.co/image/ab6761610000f178954fa7ee5108a613c3f27edc"
     },
     {
-     "id": "0jnsk9HBra6NMjO2oANoPY",
-     "name": "Flo Rida",
-     "image": "https://i.scdn.co/image/ab6761610000f178655ca8f3196953554b479452"
-    },
-    {
      "id": "3AQRLZ9PuTAozP28Skbq8V",
      "name": "The Script",
      "image": "https://i.scdn.co/image/ab6761610000f17839cf57b090fcaefe756c91c3"
+    },
+    {
+     "id": "0jnsk9HBra6NMjO2oANoPY",
+     "name": "Flo Rida",
+     "image": "https://i.scdn.co/image/ab6761610000f178655ca8f3196953554b479452"
     },
     {
      "id": "3t5xRXzsuZmMDkQzgOX35S",
@@ -1690,13 +1690,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02b58eca99da746a9a4dd019db"
     },
     {
-     "id": "6fxVffaTuwjgEk5h9QyRjy",
-     "name": "Photograph",
-     "artist": "Ed Sheeran",
-     "album": "x (Wembley Edition)",
-     "image": "https://i.scdn.co/image/ab67616d00001e02d08209944468440145f01524"
-    },
-    {
      "id": "7bNACqrVn2mAs6YzYlx262",
      "name": "Equality7-2521",
      "artist": "7and5",
@@ -1746,32 +1739,18 @@
      "image": "https://i.scdn.co/image/ab67616d00001e025b6bcc59c3562a6f362344c6"
     },
     {
-     "id": "1fu5IQSRgPxJL2OTP7FVLW",
-     "name": "I See Fire",
-     "artist": "Ed Sheeran",
-     "album": "The Hobbit: The Desolation of Smaug (Original Motion Picture Soundtrack)",
-     "image": "https://i.scdn.co/image/ab67616d00001e02b5b40c88bb9cdd8d872ce774"
-    },
-    {
-     "id": "1Slwb6dOYkBlWal1PGtnNg",
-     "name": "Thinking out Loud",
-     "artist": "Ed Sheeran",
-     "album": "x (Wembley Edition)",
-     "image": "https://i.scdn.co/image/ab67616d00001e02d08209944468440145f01524"
-    },
-    {
-     "id": "1VdZ0vKfR5jneCmWIUAMxK",
-     "name": "The A Team",
-     "artist": "Ed Sheeran",
-     "album": "+",
-     "image": "https://i.scdn.co/image/ab67616d00001e02e6d489d359c546fea254f440"
-    },
-    {
      "id": "2rbDhOo9Fh61Bbu23T2qCk",
      "name": "Always Remember Us This Way",
      "artist": "Lady Gaga",
      "album": "A Star Is Born Soundtrack (Without Dialogue)",
      "image": "https://i.scdn.co/image/ab67616d00001e02b5d4b4ed17ec86c4b3944af2"
+    },
+    {
+     "id": "6fxVffaTuwjgEk5h9QyRjy",
+     "name": "Photograph",
+     "artist": "Ed Sheeran",
+     "album": "x (Wembley Edition)",
+     "image": "https://i.scdn.co/image/ab67616d00001e02d08209944468440145f01524"
     },
     {
      "id": "0qt5f5EL92o8Snzopsv0en",
@@ -1786,6 +1765,27 @@
      "artist": "Lika Morgan",
      "album": "Hit Me",
      "image": "https://i.scdn.co/image/ab67616d00001e02c23a55f0acc315ee664d1237"
+    },
+    {
+     "id": "1KMv5lt9b8vGtO408QM8tr",
+     "name": "Adventure of a Lifetime",
+     "artist": "Coldplay",
+     "album": "A Head Full of Dreams Tour Edition",
+     "image": "https://i.scdn.co/image/ab67616d00001e0220ad8aa561006ba6a3d7f7bd"
+    },
+    {
+     "id": "1eOJAiCKFuMda0fPRvjcuc",
+     "name": "Hold My Hand",
+     "artist": "Jess Glynne",
+     "album": "I Cry When I Laugh",
+     "image": "https://i.scdn.co/image/ab67616d00001e0239588f221861ee72b40b755c"
+    },
+    {
+     "id": "3FZEv9JddkjHNFiMVxJYpS",
+     "name": "Carry Me (feat. Julia Michaels)",
+     "artist": "Kygo, Julia Michaels",
+     "album": "Cloud Nine",
+     "image": "https://i.scdn.co/image/ab67616d00001e027247979b8bc6027bf97043ef"
     }
    ]
   }
