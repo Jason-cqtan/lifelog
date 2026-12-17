@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T14:00:12Z",
+ "updated_at": "2026-12-17T00:00:10Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -695,6 +695,11 @@
      "image": "https://i.scdn.co/image/ab6761610000f178fd0a9fb6c252a3ba44079acf"
     },
     {
+     "id": "3OKg7YbOIatODzkRIbLJR4",
+     "name": "TheFatRat",
+     "image": "https://i.scdn.co/image/ab6761610000f178c64c5f001dc3957cf5651460"
+    },
+    {
      "id": "2h93pZq0e7k5yf4dywlkpM",
      "name": "Frank Ocean",
      "image": "https://i.scdn.co/image/ab6761610000f178ee3123e593174208f9754fab"
@@ -713,11 +718,6 @@
      "id": "0X2BH1fck6amBIoJhDVmmJ",
      "name": "Ellie Goulding",
      "image": "https://i.scdn.co/image/ab6761610000f1785c461001b3489a0a523f63ee"
-    },
-    {
-     "id": "3OKg7YbOIatODzkRIbLJR4",
-     "name": "TheFatRat",
-     "image": "https://i.scdn.co/image/ab6761610000f178c64c5f001dc3957cf5651460"
     },
     {
      "id": "0PxqaZXFW167XSUiha9eEi",
@@ -1281,14 +1281,14 @@
      "image": "https://i.scdn.co/image/ab6761610000f178932efe5392a48f64e5bd54d8"
     },
     {
-     "id": "2elBjNSdBE2Y3f0j1mjrql",
-     "name": "Jay Chou",
-     "image": "https://i.scdn.co/image/ab6761610000f17887fbbe9ed03fbb500595e720"
-    },
-    {
      "id": "1feoGrmmD8QmNqtK2Gdwy8",
      "name": "Tobu",
      "image": "https://i.scdn.co/image/ab6761610000f17830eb9bf041aecb5295605632"
+    },
+    {
+     "id": "2elBjNSdBE2Y3f0j1mjrql",
+     "name": "Jay Chou",
+     "image": "https://i.scdn.co/image/ab6761610000f17887fbbe9ed03fbb500595e720"
     },
     {
      "id": "4ScCswdRlyA23odg9thgIO",
@@ -1321,11 +1321,6 @@
      "image": "https://i.scdn.co/image/ab6761610000f17877ef80571a40d9d19cf52208"
     },
     {
-     "id": "0SIXZXJCAhNU8sxK0qm7hn",
-     "name": "Stefanie Sun",
-     "image": "https://i.scdn.co/image/ab6761610000f178744989ed737112f4edbd2cc3"
-    },
-    {
      "id": "4gzpq5DPGxSnKTe4SA8HAU",
      "name": "Coldplay",
      "image": "https://i.scdn.co/image/ab6761610000f1781ba8fc5f5c73e7e9313cc6eb"
@@ -1334,6 +1329,11 @@
      "id": "7vk5e3vY1uw9plTHJAMwjN",
      "name": "Alan Walker",
      "image": "https://i.scdn.co/image/ab6761610000f178a122432d9108491dcc9e127a"
+    },
+    {
+     "id": "0SIXZXJCAhNU8sxK0qm7hn",
+     "name": "Stefanie Sun",
+     "image": "https://i.scdn.co/image/ab6761610000f178744989ed737112f4edbd2cc3"
     },
     {
      "id": "0qmPs7q4bykvrS8NMZk7ud",
@@ -1718,6 +1718,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e023baae0836a5b6ee9d649ed14"
     },
     {
+     "id": "7d8nuFaXw83giDa5ifxjKf",
+     "name": "Let Me Say - Andrey Exx \u0026 Troitski Remix",
+     "artist": "Deepjack, Mr.Nu",
+     "album": "Let Me Say",
+     "image": "https://i.scdn.co/image/ab67616d00001e02dad8f2ad5564de723d8e048c"
+    },
+    {
      "id": "4zLBcDtvYNVtF9fnG6lme3",
      "name": "Sun Goes Down (feat. Jasmine Thompson) - Radio Mix",
      "artist": "Robin Schulz, Jasmine Thompson",
@@ -1779,13 +1786,6 @@
      "artist": "Kygo, Julia Michaels",
      "album": "Cloud Nine",
      "image": "https://i.scdn.co/image/ab67616d00001e027247979b8bc6027bf97043ef"
-    },
-    {
-     "id": "0AmtCO7OGWwOM4bmBcpFWL",
-     "name": "Masked Heroes",
-     "artist": "Vexento",
-     "album": "Masked Heroes",
-     "image": "https://i.scdn.co/image/ab67616d00001e02c8dae32c895b4027e0d2babd"
     }
    ]
   }
