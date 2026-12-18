@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T14:00:15Z",
+ "updated_at": "2026-12-18T00:00:11Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -820,6 +820,11 @@
      "image": "https://i.scdn.co/image/ab6761610000f178cd9f60ab57585bf3b77ecc51"
     },
     {
+     "id": "7f5Zgnp2spUuuzKplmRkt7",
+     "name": "Lost Frequencies",
+     "image": "https://i.scdn.co/image/ab6761610000f178983c9d4a7428701043498acd"
+    },
+    {
      "id": "4iHNK0tOyZPYnBU7nGAgpQ",
      "name": "Mariah Carey",
      "image": "https://i.scdn.co/image/ab6761610000f17817037ab32f28bf1e7b092bde"
@@ -853,11 +858,6 @@
      "id": "7BqRcZsHYYQeqMAOp7e532",
      "name": "落日飛車 Sunset Rollercoaster",
      "image": "https://i.scdn.co/image/ab6761610000f17817dd503b5c1841cd238c9aa7"
-    },
-    {
-     "id": "7f5Zgnp2spUuuzKplmRkt7",
-     "name": "Lost Frequencies",
-     "image": "https://i.scdn.co/image/ab6761610000f178983c9d4a7428701043498acd"
     }
    ],
    "tracks": [
