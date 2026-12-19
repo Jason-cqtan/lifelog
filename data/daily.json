@@ -5191,5 +5191,7 @@
 {"date":"2026-12-19","source":"duolingo","metric":"course_xp:OTHER","value":72},
 {"date":"2026-12-19","source":"duolingo","metric":"minutes","value":1.3333333333333333},
 {"date":"2026-12-19","source":"duolingo","metric":"sessions","value":1},
-{"date":"2026-12-19","source":"duolingo","metric":"xp","value":72}
+{"date":"2026-12-19","source":"duolingo","metric":"xp","value":72},
+{"date":"2026-12-19","source":"garmin","metric":"step_goal","value":11890},
+{"date":"2026-12-19","source":"garmin","metric":"steps","value":233}
 ]
