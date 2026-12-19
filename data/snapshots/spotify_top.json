@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T14:00:12Z",
+ "updated_at": "2026-12-19T00:00:12Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -650,6 +650,11 @@
      "image": "https://i.scdn.co/image/ab6761610000f1788a0644455ebfa7d3976f5101"
     },
     {
+     "id": "2elBjNSdBE2Y3f0j1mjrql",
+     "name": "Jay Chou",
+     "image": "https://i.scdn.co/image/ab6761610000f17887fbbe9ed03fbb500595e720"
+    },
+    {
      "id": "1km0aro5NJuoX5dE0Mub5C",
      "name": "Joanna Wang",
      "image": "https://i.scdn.co/image/ab6761610000f1788c2024e68663f46b2981398d"
@@ -678,11 +683,6 @@
      "id": "21mKp7DqtSNHhCAU2ugvUw",
      "name": "ODESZA",
      "image": "https://i.scdn.co/image/ab6761610000f1789f4a0cbfcc9b274344681ccb"
-    },
-    {
-     "id": "2elBjNSdBE2Y3f0j1mjrql",
-     "name": "Jay Chou",
-     "image": "https://i.scdn.co/image/ab6761610000f17887fbbe9ed03fbb500595e720"
     },
     {
      "id": "5XMnJOQbE6OuOvcV8fn3Wg",
@@ -855,9 +855,9 @@
      "image": "https://i.scdn.co/image/ab6761610000f1780e64fb94acbb752960c823e9"
     },
     {
-     "id": "7BqRcZsHYYQeqMAOp7e532",
-     "name": "落日飛車 Sunset Rollercoaster",
-     "image": "https://i.scdn.co/image/ab6761610000f17817dd503b5c1841cd238c9aa7"
+     "id": "5SLOTZhruJRRGgIRtTSPc5",
+     "name": "Priscilla Chan",
+     "image": "https://i.scdn.co/image/ab6761610000f178742b83fba360c7d329f3b439"
     }
    ],
    "tracks": [
@@ -1216,14 +1216,14 @@
   "short_term": {
    "artists": [
     {
-     "id": "6PNEi9i2MxUgRufqYr76Xt",
-     "name": "Zhang Zhen Yue",
-     "image": "https://i.scdn.co/image/ab6761610000f17866a909756400366c24bf1568"
-    },
-    {
      "id": "5Pwc4xIPtQLFEnJriah9YJ",
      "name": "OneRepublic",
      "image": "https://i.scdn.co/image/ab6761610000f1783202f1bcacc6d8f581f32ffd"
+    },
+    {
+     "id": "6PNEi9i2MxUgRufqYr76Xt",
+     "name": "Zhang Zhen Yue",
+     "image": "https://i.scdn.co/image/ab6761610000f17866a909756400366c24bf1568"
     },
     {
      "id": "2elBjNSdBE2Y3f0j1mjrql",
@@ -1577,11 +1577,25 @@
      "image": "https://i.scdn.co/image/ab67616d00001e027247979b8bc6027bf97043ef"
     },
     {
+     "id": "4mP8LTy3ruTd980YQDBWOc",
+     "name": "我好像在哪见过你",
+     "artist": "Joker Xue",
+     "album": "初学者",
+     "image": "https://i.scdn.co/image/ab67616d00001e02b561e8f785c92e136f37cd08"
+    },
+    {
      "id": "6UqRGwjwYL0stXbaodTxwo",
      "name": "Seve - Radio Edit",
      "artist": "Tez Cadey",
      "album": "Seve (Radio Edit)",
      "image": "https://i.scdn.co/image/ab67616d00001e02da0751d4a35b6af93fb3e01d"
+    },
+    {
+     "id": "1KMv5lt9b8vGtO408QM8tr",
+     "name": "Adventure of a Lifetime",
+     "artist": "Coldplay",
+     "album": "A Head Full of Dreams Tour Edition",
+     "image": "https://i.scdn.co/image/ab67616d00001e0220ad8aa561006ba6a3d7f7bd"
     },
     {
      "id": "4zLBcDtvYNVtF9fnG6lme3",
@@ -1745,32 +1759,18 @@
      "image": "https://i.scdn.co/image/ab67616d00001e026823e3a4f0a685140701fcf2"
     },
     {
+     "id": "2tpWsVSb9UEmDRxAl1zhX1",
+     "name": "Counting Stars",
+     "artist": "OneRepublic",
+     "album": "Native",
+     "image": "https://i.scdn.co/image/ab67616d00001e029e2f95ae77cf436017ada9cb"
+    },
+    {
      "id": "5JVbvCHX10U2pLa5DEqGav",
      "name": "Safe and Sound",
      "artist": "Capital Cities",
      "album": "In A Tidal Wave of Mystery",
      "image": "https://i.scdn.co/image/ab67616d00001e02b03e92f4e7dcd9db3a06c869"
-    },
-    {
-     "id": "6VrLYoQKdhu1Jruei06t65",
-     "name": "Somebody To You",
-     "artist": "The Vamps",
-     "album": "Meet The Vamps",
-     "image": "https://i.scdn.co/image/ab67616d00001e029f89b8390933e9ccb3673c89"
-    },
-    {
-     "id": "0YPDp1KIxVLTdh3vnvk6wd",
-     "name": "C'mon C'mon",
-     "artist": "The Von Bondies",
-     "album": "Pawn Shoppe Heart",
-     "image": "https://i.scdn.co/image/ab67616d00001e02b6e7a71effc5eee34843ec12"
-    },
-    {
-     "id": "0fsEFwLSJTSHSawhe864Cp",
-     "name": "Shots - Broiler Remix",
-     "artist": "Imagine Dragons, Broiler",
-     "album": "Smoke + Mirrors (Deluxe)",
-     "image": "https://i.scdn.co/image/ab67616d00001e02fc4fd5caca9f1dc4a3b0460a"
     }
    ]
   }
