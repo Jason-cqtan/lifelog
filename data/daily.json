@@ -5207,6 +5207,7 @@
 {"date":"2026-12-21","source":"duolingo","metric":"xp","value":474},
 {"date":"2026-12-21","source":"garmin","metric":"step_goal","value":11680},
 {"date":"2026-12-21","source":"garmin","metric":"steps","value":11028},
+{"date":"2026-12-22","source":"duolingo","metric":"streak_protected","value":1},
 {"date":"2026-12-22","source":"garmin","metric":"step_goal","value":11620},
-{"date":"2026-12-22","source":"garmin","metric":"steps","value":350}
+{"date":"2026-12-22","source":"garmin","metric":"steps","value":12123}
 ]
