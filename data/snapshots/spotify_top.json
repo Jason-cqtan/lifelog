@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T05:00:11Z",
+ "updated_at": "2026-12-23T14:00:15Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -69,14 +69,14 @@
      "image": "https://i.scdn.co/image/ab6761610000f1783202f1bcacc6d8f581f32ffd"
     },
     {
-     "id": "30b9WulBM8sFuBo17nNq9c",
-     "name": "G-DRAGON",
-     "image": "https://i.scdn.co/image/ab6761610000f178783a6a578e8eb992bfd74765"
-    },
-    {
      "id": "6M2wZ9GZgrQXHCFfjv46we",
      "name": "Dua Lipa",
      "image": "https://i.scdn.co/image/ab6761610000f1780c68f6c95232e716f0abee8d"
+    },
+    {
+     "id": "30b9WulBM8sFuBo17nNq9c",
+     "name": "G-DRAGON",
+     "image": "https://i.scdn.co/image/ab6761610000f178783a6a578e8eb992bfd74765"
     },
     {
      "id": "0du5cEVh5yTK9QJze8zA0C",
@@ -194,16 +194,6 @@
      "image": "https://i.scdn.co/image/ab6761610000f178ee3123e593174208f9754fab"
     },
     {
-     "id": "378dH6EszOLFShpRzAQkVM",
-     "name": "Lindsey Stirling",
-     "image": "https://i.scdn.co/image/ab6761610000f17836c6fa1b8ff851988de641f8"
-    },
-    {
-     "id": "6RAx8RRxoHeJIqD2d0EjOa",
-     "name": "HVOB",
-     "image": "https://i.scdn.co/image/ab6761610000f1784432398038a3f585dd92165b"
-    },
-    {
      "id": "0X2BH1fck6amBIoJhDVmmJ",
      "name": "Ellie Goulding",
      "image": "https://i.scdn.co/image/ab6761610000f1785c461001b3489a0a523f63ee"
@@ -249,9 +239,19 @@
      "image": "https://i.scdn.co/image/ab6761610000f1786934d8f75b3952459ce63bb5"
     },
     {
+     "id": "378dH6EszOLFShpRzAQkVM",
+     "name": "Lindsey Stirling",
+     "image": "https://i.scdn.co/image/ab6761610000f17836c6fa1b8ff851988de641f8"
+    },
+    {
      "id": "5UmeRtxfJxx9iUnyUP8dFm",
      "name": "Ronald Jenkees",
      "image": "https://i.scdn.co/image/ab6761610000f1781cafdee014cd9d3d711e1692"
+    },
+    {
+     "id": "6RAx8RRxoHeJIqD2d0EjOa",
+     "name": "HVOB",
+     "image": "https://i.scdn.co/image/ab6761610000f1784432398038a3f585dd92165b"
     }
    ],
    "tracks": [
@@ -319,18 +319,18 @@
      "image": "https://i.scdn.co/image/ab67616d00001e026424db824abd14306db0da44"
     },
     {
-     "id": "3tInTDUq8wdIMw5ftohmqJ",
-     "name": "Girls Chase Boys",
-     "artist": "Ingrid Michaelson",
-     "album": "Lights Out",
-     "image": "https://i.scdn.co/image/ab67616d00001e02ac90d708dd4cf294d5d8784e"
-    },
-    {
      "id": "4HadYIhNfy7evMUI5W6wEc",
      "name": "Reykjavik",
      "artist": "Joachim Pastor",
      "album": "Reykjavik",
      "image": "https://i.scdn.co/image/ab67616d00001e022e4389a130d66f1f968384b8"
+    },
+    {
+     "id": "3tInTDUq8wdIMw5ftohmqJ",
+     "name": "Girls Chase Boys",
+     "artist": "Ingrid Michaelson",
+     "album": "Lights Out",
+     "image": "https://i.scdn.co/image/ab67616d00001e02ac90d708dd4cf294d5d8784e"
     },
     {
      "id": "2pUpNOgJBIBCcjyQZQ00qU",
@@ -431,6 +431,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02d2398a64e4801a8feab7643a"
     },
     {
+     "id": "2pHsLGKTqMii4oBr9RD8WK",
+     "name": "These Years",
+     "artist": "Lainey Lou",
+     "album": "Melody Lane",
+     "image": "https://i.scdn.co/image/ab67616d00001e02a27ad7bd1ca04c8fb3c728ec"
+    },
+    {
      "id": "3EYYv3zFCpA195On1McQ9c",
      "name": "Guitar Sound",
      "artist": "Ronald Jenkees",
@@ -480,11 +487,11 @@
      "image": "https://i.scdn.co/image/ab67616d00001e022b6426976b98690b35b21ded"
     },
     {
-     "id": "2pHsLGKTqMii4oBr9RD8WK",
-     "name": "These Years",
-     "artist": "Lainey Lou",
-     "album": "Melody Lane",
-     "image": "https://i.scdn.co/image/ab67616d00001e02a27ad7bd1ca04c8fb3c728ec"
+     "id": "7vX0fhfEtOvvpY0yzF8Kkv",
+     "name": "Gemini - Original Mix",
+     "artist": "Andrew Lang",
+     "album": "Sagittarius",
+     "image": "https://i.scdn.co/image/ab67616d00001e02af1757c56e9e63d2d8a3f471"
     },
     {
      "id": "6HpchlfDUQzjRYYQCvTWUH",
@@ -508,13 +515,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e0214b7b2a920a41166d53ddd49"
     },
     {
-     "id": "7vX0fhfEtOvvpY0yzF8Kkv",
-     "name": "Gemini - Original Mix",
-     "artist": "Andrew Lang",
-     "album": "Sagittarius",
-     "image": "https://i.scdn.co/image/ab67616d00001e02af1757c56e9e63d2d8a3f471"
-    },
-    {
      "id": "2fuCquhmrzHpu5xcA1ci9x",
      "name": "Under Pressure - Remastered 2011",
      "artist": "Queen, David Bowie",
@@ -527,6 +527,13 @@
      "artist": "Ed Sheeran",
      "album": "x (Deluxe Edition)",
      "image": "https://i.scdn.co/image/ab67616d00001e0213b3e37318a0c247b550bccd"
+    },
+    {
+     "id": "2NQHd85LwDL14UEQe7vr47",
+     "name": "Tango Bello",
+     "artist": "Céline Roscheck",
+     "album": "Electro String",
+     "image": "https://i.scdn.co/image/ab67616d00001e02f465cd18aba259cc330504f7"
     },
     {
      "id": "3rmo8F54jFF8OgYsqTxm5d",
@@ -564,18 +571,18 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02f2a45f258f01bbd1a0e77bbc"
     },
     {
-     "id": "2NQHd85LwDL14UEQe7vr47",
-     "name": "Tango Bello",
-     "artist": "Céline Roscheck",
-     "album": "Electro String",
-     "image": "https://i.scdn.co/image/ab67616d00001e02f465cd18aba259cc330504f7"
-    },
-    {
      "id": "6LLegbVHksZ5kDC2whN1Da",
      "name": "Adventure Time",
      "artist": "Philter",
      "album": "The Blossom Chronicles",
      "image": "https://i.scdn.co/image/ab67616d00001e02b93587221b1ce0c85a02297e"
+    },
+    {
+     "id": "7aOGFnnVDivtRO1PrYhx64",
+     "name": "Crush",
+     "artist": "Jennifer Paige",
+     "album": "Jennifer Paige",
+     "image": "https://i.scdn.co/image/ab67616d00001e02cfb17ab07f0d548c5e80cc17"
     },
     {
      "id": "5YTtTbqxUzJHD3CpbNHerP",
@@ -597,13 +604,6 @@
      "artist": "OneRepublic",
      "album": "Native",
      "image": "https://i.scdn.co/image/ab67616d00001e029e2f95ae77cf436017ada9cb"
-    },
-    {
-     "id": "1I8tHoNBFTuoJAlh4hfVVE",
-     "name": "Firestone",
-     "artist": "Kygo, Conrad Sewell",
-     "album": "Cloud Nine",
-     "image": "https://i.scdn.co/image/ab67616d00001e027247979b8bc6027bf97043ef"
     }
    ]
   },
@@ -1231,19 +1231,14 @@
      "image": "https://i.scdn.co/image/ab6761610000f1783202f1bcacc6d8f581f32ffd"
     },
     {
-     "id": "23fqKkggKUBHNkbKtXEls4",
-     "name": "Kygo",
-     "image": "https://i.scdn.co/image/ab6761610000f178e5ea1aa1404629c12ad86658"
-    },
-    {
      "id": "4gzpq5DPGxSnKTe4SA8HAU",
      "name": "Coldplay",
      "image": "https://i.scdn.co/image/ab6761610000f1781ba8fc5f5c73e7e9313cc6eb"
     },
     {
-     "id": "21mKp7DqtSNHhCAU2ugvUw",
-     "name": "ODESZA",
-     "image": "https://i.scdn.co/image/ab6761610000f1789f4a0cbfcc9b274344681ccb"
+     "id": "6M2wZ9GZgrQXHCFfjv46we",
+     "name": "Dua Lipa",
+     "image": "https://i.scdn.co/image/ab6761610000f1780c68f6c95232e716f0abee8d"
     },
     {
      "id": "3OKg7YbOIatODzkRIbLJR4",
@@ -1256,14 +1251,14 @@
      "image": "https://i.scdn.co/image/ab6761610000f178d55c95ad400aed87da52daec"
     },
     {
-     "id": "6M2wZ9GZgrQXHCFfjv46we",
-     "name": "Dua Lipa",
-     "image": "https://i.scdn.co/image/ab6761610000f1780c68f6c95232e716f0abee8d"
-    },
-    {
      "id": "7CajNmpbOovFoOoasH2HaY",
      "name": "Calvin Harris",
      "image": "https://i.scdn.co/image/ab6761610000f1788ebba5e60113b48de8c11f6b"
+    },
+    {
+     "id": "23fqKkggKUBHNkbKtXEls4",
+     "name": "Kygo",
+     "image": "https://i.scdn.co/image/ab6761610000f178e5ea1aa1404629c12ad86658"
     },
     {
      "id": "1vCWHaC5f2uS3yhpwWbIA6",
@@ -1296,6 +1291,11 @@
      "image": "https://i.scdn.co/image/ab6761610000f178eefa05f0b8fcafd4beb19d31"
     },
     {
+     "id": "5cj0lLjcoR7YOSnhnX0Po5",
+     "name": "Doja Cat",
+     "image": "https://i.scdn.co/image/ab6761610000f1788a0644455ebfa7d3976f5101"
+    },
+    {
      "id": "7f5Zgnp2spUuuzKplmRkt7",
      "name": "Lost Frequencies",
      "image": "https://i.scdn.co/image/ab6761610000f178983c9d4a7428701043498acd"
@@ -1321,11 +1321,6 @@
      "image": "https://i.scdn.co/image/ab6761610000f178aadc18cac8d48124357c38e6"
     },
     {
-     "id": "1L9i6qZYIGQedgM9QLSyzb",
-     "name": "Klingande",
-     "image": "https://i.scdn.co/image/ab6761610000f17873c449aba718961b100e170d"
-    },
-    {
      "id": "1f3NYrlm9GpXxMz8XZGEP5",
      "name": "Axero",
      "image": "https://i.scdn.co/image/ab6761610000f178c3f0ab5f9cba94862e72542a"
@@ -1349,11 +1344,6 @@
      "id": "4sTQVOfp9vEMCemLw50sbu",
      "name": "Galantis",
      "image": "https://i.scdn.co/image/ab6761610000f178ee55f043ab47eba644af4d22"
-    },
-    {
-     "id": "5cj0lLjcoR7YOSnhnX0Po5",
-     "name": "Doja Cat",
-     "image": "https://i.scdn.co/image/ab6761610000f1788a0644455ebfa7d3976f5101"
     },
     {
      "id": "5pKCCKE2ajJHZ9KAiaK11H",
@@ -1390,13 +1380,6 @@
      "artist": "Lene Marlin",
      "album": "Playing My Game",
      "image": "https://i.scdn.co/image/ab67616d00001e0261a3e78466aa946e46284e93"
-    },
-    {
-     "id": "4HadYIhNfy7evMUI5W6wEc",
-     "name": "Reykjavik",
-     "artist": "Joachim Pastor",
-     "album": "Reykjavik",
-     "image": "https://i.scdn.co/image/ab67616d00001e022e4389a130d66f1f968384b8"
     },
     {
      "id": "698ItKASDavgwZ3WjaWjtz",
@@ -1462,6 +1445,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e022160c02bc56f192df0f4986b"
     },
     {
+     "id": "4HadYIhNfy7evMUI5W6wEc",
+     "name": "Reykjavik",
+     "artist": "Joachim Pastor",
+     "album": "Reykjavik",
+     "image": "https://i.scdn.co/image/ab67616d00001e022e4389a130d66f1f968384b8"
+    },
+    {
      "id": "4rF8NUKPApmyBW9BuMTNng",
      "name": "Numb",
      "artist": "Linkin Park",
@@ -1490,11 +1480,11 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02f465cd18aba259cc330504f7"
     },
     {
-     "id": "2CPqh63wRVscbceKcPxwvv",
-     "name": "The Ocean (feat. Shy Martin)",
-     "artist": "Mike Perry, shy martin",
-     "album": "The Ocean (feat. Shy Martin)",
-     "image": "https://i.scdn.co/image/ab67616d00001e027f401862bfe87b552a75308d"
+     "id": "6YXWauQKn5nQVhcC4KVplQ",
+     "name": "Crush",
+     "artist": "Jennifer Paige",
+     "album": "Jennifer Paige",
+     "image": "https://i.scdn.co/image/ab67616d00001e0205b4604eeac9ef036ca18a6e"
     },
     {
      "id": "7gUpO6td4OOnu0Lf9vhcIV",
@@ -1504,11 +1494,11 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02a992179a520d2eb38fa41e64"
     },
     {
-     "id": "6YXWauQKn5nQVhcC4KVplQ",
-     "name": "Crush",
-     "artist": "Jennifer Paige",
-     "album": "Jennifer Paige",
-     "image": "https://i.scdn.co/image/ab67616d00001e0205b4604eeac9ef036ca18a6e"
+     "id": "2CPqh63wRVscbceKcPxwvv",
+     "name": "The Ocean (feat. Shy Martin)",
+     "artist": "Mike Perry, shy martin",
+     "album": "The Ocean (feat. Shy Martin)",
+     "image": "https://i.scdn.co/image/ab67616d00001e027f401862bfe87b552a75308d"
     },
     {
      "id": "3eOeuofLjOgjOCs7eWuvZ0",
@@ -1523,13 +1513,6 @@
      "artist": "Bastille",
      "album": "Bad Blood",
      "image": "https://i.scdn.co/image/ab67616d00001e02b89cf022db28fa31376e0ed8"
-    },
-    {
-     "id": "1I8tHoNBFTuoJAlh4hfVVE",
-     "name": "Firestone",
-     "artist": "Kygo, Conrad Sewell",
-     "album": "Cloud Nine",
-     "image": "https://i.scdn.co/image/ab67616d00001e027247979b8bc6027bf97043ef"
     },
     {
      "id": "45HJ9im7zP9xUC8HXhA4uw",
@@ -1581,13 +1564,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e0220ad8aa561006ba6a3d7f7bd"
     },
     {
-     "id": "1SN1vSPsr4V4tIUTR3s8YW",
-     "name": "Fast Car",
-     "artist": "Jonas Blue, Dakota",
-     "album": "Blue",
-     "image": "https://i.scdn.co/image/ab67616d00001e025b6bcc59c3562a6f362344c6"
-    },
-    {
      "id": "2BiKGhUTfePSHv6Fe8BSCg",
      "name": "Jack",
      "artist": "HVOB",
@@ -1637,13 +1613,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02f9e94cdcd43abe52e9e1c4c3"
     },
     {
-     "id": "4zLBcDtvYNVtF9fnG6lme3",
-     "name": "Sun Goes Down (feat. Jasmine Thompson) - Radio Mix",
-     "artist": "Robin Schulz, Jasmine Thompson",
-     "album": "Prayer",
-     "image": "https://i.scdn.co/image/ab67616d00001e02ec67f6776573462a1ad9ee2d"
-    },
-    {
      "id": "5kM7YqycZIBg24TY9mWsZH",
      "name": "Can't Go for That - Extended Mix",
      "artist": "giacca., Flores [US]",
@@ -1686,6 +1655,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02f2a45f258f01bbd1a0e77bbc"
     },
     {
+     "id": "1I8tHoNBFTuoJAlh4hfVVE",
+     "name": "Firestone",
+     "artist": "Kygo, Conrad Sewell",
+     "album": "Cloud Nine",
+     "image": "https://i.scdn.co/image/ab67616d00001e027247979b8bc6027bf97043ef"
+    },
+    {
      "id": "3sxVdsEhh5ywHPzhhw20wa",
      "name": "Body",
      "artist": "Loud Luxury, Brando",
@@ -1726,6 +1702,20 @@
      "artist": "Eagles",
      "album": "Hotel California (2013 Remaster)",
      "image": "https://i.scdn.co/image/ab67616d00001e02c466c802f2996435b617380e"
+    },
+    {
+     "id": "0AmtCO7OGWwOM4bmBcpFWL",
+     "name": "Masked Heroes",
+     "artist": "Vexento",
+     "album": "Masked Heroes",
+     "image": "https://i.scdn.co/image/ab67616d00001e02c8dae32c895b4027e0d2babd"
+    },
+    {
+     "id": "0YPDp1KIxVLTdh3vnvk6wd",
+     "name": "C'mon C'mon",
+     "artist": "The Von Bondies",
+     "album": "Pawn Shoppe Heart",
+     "image": "https://i.scdn.co/image/ab67616d00001e02b6e7a71effc5eee34843ec12"
     }
    ]
   }
