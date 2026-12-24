@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T14:00:15Z",
+ "updated_at": "2026-12-24T00:00:11Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -650,14 +650,14 @@
      "image": "https://i.scdn.co/image/ab6761610000f1788a0644455ebfa7d3976f5101"
     },
     {
-     "id": "2elBjNSdBE2Y3f0j1mjrql",
-     "name": "Jay Chou",
-     "image": "https://i.scdn.co/image/ab6761610000f17887fbbe9ed03fbb500595e720"
-    },
-    {
      "id": "6M2wZ9GZgrQXHCFfjv46we",
      "name": "Dua Lipa",
      "image": "https://i.scdn.co/image/ab6761610000f1780c68f6c95232e716f0abee8d"
+    },
+    {
+     "id": "2elBjNSdBE2Y3f0j1mjrql",
+     "name": "Jay Chou",
+     "image": "https://i.scdn.co/image/ab6761610000f17887fbbe9ed03fbb500595e720"
     },
     {
      "id": "1km0aro5NJuoX5dE0Mub5C",
@@ -911,18 +911,18 @@
      "image": "https://i.scdn.co/image/ab67616d00001e027f401862bfe87b552a75308d"
     },
     {
-     "id": "6fNhZRFEkBfgW39W3wKARJ",
-     "name": "Pompeii",
-     "artist": "Bastille",
-     "album": "Bad Blood",
-     "image": "https://i.scdn.co/image/ab67616d00001e02b89cf022db28fa31376e0ed8"
-    },
-    {
      "id": "698ItKASDavgwZ3WjaWjtz",
      "name": "Faded",
      "artist": "Alan Walker",
      "album": "Different World",
      "image": "https://i.scdn.co/image/ab67616d00001e02a108e07c661f9fc54de9c43a"
+    },
+    {
+     "id": "6fNhZRFEkBfgW39W3wKARJ",
+     "name": "Pompeii",
+     "artist": "Bastille",
+     "album": "Bad Blood",
+     "image": "https://i.scdn.co/image/ab67616d00001e02b89cf022db28fa31376e0ed8"
     },
     {
      "id": "2pLl68yFK89fcAk7uxF51R",
@@ -981,13 +981,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e020d2bdfb25648a42ba50b9c41"
     },
     {
-     "id": "3eOeuofLjOgjOCs7eWuvZ0",
-     "name": "Cool Kids",
-     "artist": "Echosmith",
-     "album": "Talking Dreams",
-     "image": "https://i.scdn.co/image/ab67616d00001e02b098cbfb14e8cc251451ca19"
-    },
-    {
      "id": "47BBI51FKFwOMlIiX6m8ya",
      "name": "I Want It That Way",
      "artist": "Backstreet Boys",
@@ -1016,6 +1009,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e023a2cc6c5cdd9f07a95efa51b"
     },
     {
+     "id": "3eOeuofLjOgjOCs7eWuvZ0",
+     "name": "Cool Kids",
+     "artist": "Echosmith",
+     "album": "Talking Dreams",
+     "image": "https://i.scdn.co/image/ab67616d00001e02b098cbfb14e8cc251451ca19"
+    },
+    {
      "id": "2NQHd85LwDL14UEQe7vr47",
      "name": "Tango Bello",
      "artist": "Céline Roscheck",
@@ -1023,18 +1023,18 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02f465cd18aba259cc330504f7"
     },
     {
-     "id": "1KMv5lt9b8vGtO408QM8tr",
-     "name": "Adventure of a Lifetime",
-     "artist": "Coldplay",
-     "album": "A Head Full of Dreams Tour Edition",
-     "image": "https://i.scdn.co/image/ab67616d00001e0220ad8aa561006ba6a3d7f7bd"
-    },
-    {
      "id": "6YXWauQKn5nQVhcC4KVplQ",
      "name": "Crush",
      "artist": "Jennifer Paige",
      "album": "Jennifer Paige",
      "image": "https://i.scdn.co/image/ab67616d00001e0205b4604eeac9ef036ca18a6e"
+    },
+    {
+     "id": "1KMv5lt9b8vGtO408QM8tr",
+     "name": "Adventure of a Lifetime",
+     "artist": "Coldplay",
+     "album": "A Head Full of Dreams Tour Edition",
+     "image": "https://i.scdn.co/image/ab67616d00001e0220ad8aa561006ba6a3d7f7bd"
     },
     {
      "id": "6UqRGwjwYL0stXbaodTxwo",
@@ -1508,18 +1508,18 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02b098cbfb14e8cc251451ca19"
     },
     {
-     "id": "6fNhZRFEkBfgW39W3wKARJ",
-     "name": "Pompeii",
-     "artist": "Bastille",
-     "album": "Bad Blood",
-     "image": "https://i.scdn.co/image/ab67616d00001e02b89cf022db28fa31376e0ed8"
-    },
-    {
      "id": "45HJ9im7zP9xUC8HXhA4uw",
      "name": "Hit Me - Original Mix",
      "artist": "Lika Morgan",
      "album": "Hit Me",
      "image": "https://i.scdn.co/image/ab67616d00001e02c23a55f0acc315ee664d1237"
+    },
+    {
+     "id": "6fNhZRFEkBfgW39W3wKARJ",
+     "name": "Pompeii",
+     "artist": "Bastille",
+     "album": "Bad Blood",
+     "image": "https://i.scdn.co/image/ab67616d00001e02b89cf022db28fa31376e0ed8"
     },
     {
      "id": "4bzBPrGYD3fQfAadLgIiwT",
