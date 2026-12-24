@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T05:00:11Z",
+ "updated_at": "2026-12-24T14:00:13Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -263,6 +263,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02512cd44d21eacbfeda4affe2"
     },
     {
+     "id": "41NzE22njxaczRSqCjoN55",
+     "name": "Young, Wild \u0026 Free",
+     "artist": "Axero",
+     "album": "Young, Wild \u0026 Free",
+     "image": "https://i.scdn.co/image/ab67616d00001e024076a1825a2f23dbef82303a"
+    },
+    {
      "id": "7xqCJCrlpRSIHDDJsLeT0U",
      "name": "A Little More",
      "artist": "Ed Sheeran",
@@ -275,13 +282,6 @@
      "artist": "Bastille",
      "album": "Bad Blood",
      "image": "https://i.scdn.co/image/ab67616d00001e02b89cf022db28fa31376e0ed8"
-    },
-    {
-     "id": "41NzE22njxaczRSqCjoN55",
-     "name": "Young, Wild \u0026 Free",
-     "artist": "Axero",
-     "album": "Young, Wild \u0026 Free",
-     "image": "https://i.scdn.co/image/ab67616d00001e024076a1825a2f23dbef82303a"
     },
     {
      "id": "13P5rwmk2EsoFRIz9UCeh9",
@@ -305,6 +305,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e029bb2441b6b192266eb47106f"
     },
     {
+     "id": "4HadYIhNfy7evMUI5W6wEc",
+     "name": "Reykjavik",
+     "artist": "Joachim Pastor",
+     "album": "Reykjavik",
+     "image": "https://i.scdn.co/image/ab67616d00001e022e4389a130d66f1f968384b8"
+    },
+    {
      "id": "6UqRGwjwYL0stXbaodTxwo",
      "name": "Seve - Radio Edit",
      "artist": "Tez Cadey",
@@ -317,13 +324,6 @@
      "artist": "Bruno Mars",
      "album": "The Grenade Sessions",
      "image": "https://i.scdn.co/image/ab67616d00001e026424db824abd14306db0da44"
-    },
-    {
-     "id": "4HadYIhNfy7evMUI5W6wEc",
-     "name": "Reykjavik",
-     "artist": "Joachim Pastor",
-     "album": "Reykjavik",
-     "image": "https://i.scdn.co/image/ab67616d00001e022e4389a130d66f1f968384b8"
     },
     {
      "id": "3tInTDUq8wdIMw5ftohmqJ",
@@ -389,6 +389,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e027f401862bfe87b552a75308d"
     },
     {
+     "id": "7gHs73wELdeycvS48JfIos",
+     "name": "Faded",
+     "artist": "Alan Walker",
+     "album": "Faded",
+     "image": "https://i.scdn.co/image/ab67616d00001e02c4d00cac55ae1b4598c9bc90"
+    },
+    {
      "id": "7qiZfU4dY1lWllzX7mPBI3",
      "name": "Shape of You",
      "artist": "Ed Sheeran",
@@ -401,20 +408,6 @@
      "artist": "ZHU",
      "album": "THE NIGHTDAY",
      "image": "https://i.scdn.co/image/ab67616d00001e0230e314ad00bee99cf64c9b88"
-    },
-    {
-     "id": "7gHs73wELdeycvS48JfIos",
-     "name": "Faded",
-     "artist": "Alan Walker",
-     "album": "Faded",
-     "image": "https://i.scdn.co/image/ab67616d00001e02c4d00cac55ae1b4598c9bc90"
-    },
-    {
-     "id": "3LvkvzJ2jN7s8P8MMQCeKL",
-     "name": "Indian Summer",
-     "artist": "Stereophonics",
-     "album": "Graffiti On The Train (Deluxe)",
-     "image": "https://i.scdn.co/image/ab67616d00001e02906aa2e9f33528a8222e0636"
     },
     {
      "id": "0OAfv038kxh9xLGjJ7fRLi",
@@ -443,6 +436,13 @@
      "artist": "Ronald Jenkees",
      "album": "Disorganized Fun",
      "image": "https://i.scdn.co/image/ab67616d00001e02a2fa9a86596483fb4b9ee2fa"
+    },
+    {
+     "id": "3LvkvzJ2jN7s8P8MMQCeKL",
+     "name": "Indian Summer",
+     "artist": "Stereophonics",
+     "album": "Graffiti On The Train (Deluxe)",
+     "image": "https://i.scdn.co/image/ab67616d00001e02906aa2e9f33528a8222e0636"
     },
     {
      "id": "0DCjHnHogCFxuqrOZr6Bev",
@@ -494,13 +494,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02af1757c56e9e63d2d8a3f471"
     },
     {
-     "id": "6HpchlfDUQzjRYYQCvTWUH",
-     "name": "New Years End",
-     "artist": "God Is An Astronaut",
-     "album": "Far from Refuge (2011 Remastered Edition)",
-     "image": "https://i.scdn.co/image/ab67616d00001e02b58eca99da746a9a4dd019db"
-    },
-    {
      "id": "11EX5yhxr9Ihl3IN1asrfK",
      "name": "Need You Now",
      "artist": "Lady A",
@@ -508,11 +501,25 @@
      "image": "https://i.scdn.co/image/ab67616d00001e023a2cc6c5cdd9f07a95efa51b"
     },
     {
+     "id": "6HpchlfDUQzjRYYQCvTWUH",
+     "name": "New Years End",
+     "artist": "God Is An Astronaut",
+     "album": "Far from Refuge (2011 Remastered Edition)",
+     "image": "https://i.scdn.co/image/ab67616d00001e02b58eca99da746a9a4dd019db"
+    },
+    {
      "id": "3DarAbFujv6eYNliUTyqtz",
      "name": "Kiss Me More (feat. SZA)",
      "artist": "Doja Cat, SZA",
      "album": "Planet Her",
      "image": "https://i.scdn.co/image/ab67616d00001e0214b7b2a920a41166d53ddd49"
+    },
+    {
+     "id": "2NQHd85LwDL14UEQe7vr47",
+     "name": "Tango Bello",
+     "artist": "Céline Roscheck",
+     "album": "Electro String",
+     "image": "https://i.scdn.co/image/ab67616d00001e02f465cd18aba259cc330504f7"
     },
     {
      "id": "2fuCquhmrzHpu5xcA1ci9x",
@@ -527,13 +534,6 @@
      "artist": "Ed Sheeran",
      "album": "x (Deluxe Edition)",
      "image": "https://i.scdn.co/image/ab67616d00001e0213b3e37318a0c247b550bccd"
-    },
-    {
-     "id": "2NQHd85LwDL14UEQe7vr47",
-     "name": "Tango Bello",
-     "artist": "Céline Roscheck",
-     "album": "Electro String",
-     "image": "https://i.scdn.co/image/ab67616d00001e02f465cd18aba259cc330504f7"
     },
     {
      "id": "3rmo8F54jFF8OgYsqTxm5d",
@@ -571,18 +571,18 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02f2a45f258f01bbd1a0e77bbc"
     },
     {
-     "id": "6LLegbVHksZ5kDC2whN1Da",
-     "name": "Adventure Time",
-     "artist": "Philter",
-     "album": "The Blossom Chronicles",
-     "image": "https://i.scdn.co/image/ab67616d00001e02b93587221b1ce0c85a02297e"
-    },
-    {
      "id": "7aOGFnnVDivtRO1PrYhx64",
      "name": "Crush",
      "artist": "Jennifer Paige",
      "album": "Jennifer Paige",
      "image": "https://i.scdn.co/image/ab67616d00001e02cfb17ab07f0d548c5e80cc17"
+    },
+    {
+     "id": "6LLegbVHksZ5kDC2whN1Da",
+     "name": "Adventure Time",
+     "artist": "Philter",
+     "album": "The Blossom Chronicles",
+     "image": "https://i.scdn.co/image/ab67616d00001e02b93587221b1ce0c85a02297e"
     },
     {
      "id": "5YTtTbqxUzJHD3CpbNHerP",
@@ -1389,6 +1389,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02a108e07c661f9fc54de9c43a"
     },
     {
+     "id": "4rF8NUKPApmyBW9BuMTNng",
+     "name": "Numb",
+     "artist": "Linkin Park",
+     "album": "Meteora (Deluxe Edition)",
+     "image": "https://i.scdn.co/image/ab67616d00001e02afe26a9f71c774e87f9f6a38"
+    },
+    {
      "id": "7vX0fhfEtOvvpY0yzF8Kkv",
      "name": "Gemini - Original Mix",
      "artist": "Andrew Lang",
@@ -1450,13 +1457,6 @@
      "artist": "Joachim Pastor",
      "album": "Reykjavik",
      "image": "https://i.scdn.co/image/ab67616d00001e022e4389a130d66f1f968384b8"
-    },
-    {
-     "id": "4rF8NUKPApmyBW9BuMTNng",
-     "name": "Numb",
-     "artist": "Linkin Park",
-     "album": "Meteora (Deluxe Edition)",
-     "image": "https://i.scdn.co/image/ab67616d00001e02afe26a9f71c774e87f9f6a38"
     },
     {
      "id": "6anGosAX39TdpJGNQH3H9n",
@@ -1543,6 +1543,34 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02da0751d4a35b6af93fb3e01d"
     },
     {
+     "id": "7d8nuFaXw83giDa5ifxjKf",
+     "name": "Let Me Say - Andrey Exx \u0026 Troitski Remix",
+     "artist": "Deepjack, Mr.Nu",
+     "album": "Let Me Say",
+     "image": "https://i.scdn.co/image/ab67616d00001e02dad8f2ad5564de723d8e048c"
+    },
+    {
+     "id": "02rMAu7hazKhd64yb6zgKU",
+     "name": "Hotel California - 2013 Remaster",
+     "artist": "Eagles",
+     "album": "Hotel California (2013 Remaster)",
+     "image": "https://i.scdn.co/image/ab67616d00001e02c466c802f2996435b617380e"
+    },
+    {
+     "id": "0AmtCO7OGWwOM4bmBcpFWL",
+     "name": "Masked Heroes",
+     "artist": "Vexento",
+     "album": "Masked Heroes",
+     "image": "https://i.scdn.co/image/ab67616d00001e02c8dae32c895b4027e0d2babd"
+    },
+    {
+     "id": "14neggXIozTInKOMp9DrfJ",
+     "name": "Wisdom",
+     "artist": "The Guggenheim Grotto",
+     "album": "The Universe Is Laughing",
+     "image": "https://i.scdn.co/image/ab67616d00001e027237ad5cc3a1399f2cba74eb"
+    },
+    {
      "id": "17H70rNv7MFkT4MhhUZVgg",
      "name": "Indian Summer",
      "artist": "Stereophonics",
@@ -1592,6 +1620,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02f06f6d1dc27b1be121e5ae7e"
     },
     {
+     "id": "3A3ASKeoF7yvQGuMRUWKxV",
+     "name": "Windfall",
+     "artist": "TheFatRat",
+     "album": "Unity - 10th Anniversary Compilation",
+     "image": "https://i.scdn.co/image/ab67616d00001e023b3b24d7997db331a6e841d3"
+    },
+    {
      "id": "3wo7kaVPCe4HjYqKdKIzql",
      "name": "Walk Away",
      "artist": "Dia Frampton",
@@ -1613,6 +1648,20 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02f9e94cdcd43abe52e9e1c4c3"
     },
     {
+     "id": "4VVARDzoIGq5AazpmNU8rh",
+     "name": "The Rime",
+     "artist": "SCSI-9",
+     "album": "Easy As Down",
+     "image": "https://i.scdn.co/image/ab67616d00001e02e38231df328fda320c4b3c5a"
+    },
+    {
+     "id": "5TCSMWZow9lzc7jr8WscVD",
+     "name": "I Was a Fool",
+     "artist": "Tegan and Sara",
+     "album": "Heartthrob",
+     "image": "https://i.scdn.co/image/ab67616d00001e0217fb5fbacce2b1a0acabce29"
+    },
+    {
      "id": "5kM7YqycZIBg24TY9mWsZH",
      "name": "Can't Go for That - Extended Mix",
      "artist": "giacca., Flores [US]",
@@ -1627,11 +1676,32 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02293b610f775059e19fb68264"
     },
     {
+     "id": "5vj59ONIVbyhcrI8ZSwoRo",
+     "name": "Sofia",
+     "artist": "Alvaro Soler",
+     "album": "Eterno Agosto",
+     "image": "https://i.scdn.co/image/ab67616d00001e02b64dae8a500b06da4b5216a5"
+    },
+    {
      "id": "6HpchlfDUQzjRYYQCvTWUH",
      "name": "New Years End",
      "artist": "God Is An Astronaut",
      "album": "Far from Refuge (2011 Remastered Edition)",
      "image": "https://i.scdn.co/image/ab67616d00001e02b58eca99da746a9a4dd019db"
+    },
+    {
+     "id": "6U86n7RpmLMlEbPqpOxTXt",
+     "name": "The Making of It All",
+     "artist": "Francois Maugame",
+     "album": "Like a Summer Breeze (Finest Bar Lounge Music)",
+     "image": "https://i.scdn.co/image/ab67616d00001e02ee382f320a79dd2909cea0f8"
+    },
+    {
+     "id": "7CotyU8EcChJlqOFnxPPmI",
+     "name": "Can't Hide",
+     "artist": "Whethan, Ashe",
+     "album": "Can't Hide",
+     "image": "https://i.scdn.co/image/ab67616d00001e021c27a8bec3c239e048c79be4"
     },
     {
      "id": "7EQGXaVSyEDsCWKmUcfpLk",
@@ -1646,76 +1716,6 @@
      "artist": "7and5",
      "album": "Oceans",
      "image": "https://i.scdn.co/image/ab67616d00001e025042f193df4d70f08a7ba30a"
-    },
-    {
-     "id": "7om9AA7nbASF0vzS2u5cDz",
-     "name": "Turnin'",
-     "artist": "Young Rising Sons",
-     "album": "Young Rising Sons",
-     "image": "https://i.scdn.co/image/ab67616d00001e02f2a45f258f01bbd1a0e77bbc"
-    },
-    {
-     "id": "1I8tHoNBFTuoJAlh4hfVVE",
-     "name": "Firestone",
-     "artist": "Kygo, Conrad Sewell",
-     "album": "Cloud Nine",
-     "image": "https://i.scdn.co/image/ab67616d00001e027247979b8bc6027bf97043ef"
-    },
-    {
-     "id": "3sxVdsEhh5ywHPzhhw20wa",
-     "name": "Body",
-     "artist": "Loud Luxury, Brando",
-     "album": "Body",
-     "image": "https://i.scdn.co/image/ab6742d3000052b756436cb78efa7562cfdcafa3"
-    },
-    {
-     "id": "5YTtTbqxUzJHD3CpbNHerP",
-     "name": "Brighter Than The Sun",
-     "artist": "Colbie Caillat",
-     "album": "All Of You",
-     "image": "https://i.scdn.co/image/ab67616d00001e023baae0836a5b6ee9d649ed14"
-    },
-    {
-     "id": "7d8nuFaXw83giDa5ifxjKf",
-     "name": "Let Me Say - Andrey Exx \u0026 Troitski Remix",
-     "artist": "Deepjack, Mr.Nu",
-     "album": "Let Me Say",
-     "image": "https://i.scdn.co/image/ab67616d00001e02dad8f2ad5564de723d8e048c"
-    },
-    {
-     "id": "0gjA6a2SaJjC4dsNQlU8gK",
-     "name": "Good Life - 2026 Remastered",
-     "artist": "OneRepublic",
-     "album": "Waking Up (2026 Remastered)",
-     "image": "https://i.scdn.co/image/ab67616d00001e026823e3a4f0a685140701fcf2"
-    },
-    {
-     "id": "1eOJAiCKFuMda0fPRvjcuc",
-     "name": "Hold My Hand",
-     "artist": "Jess Glynne",
-     "album": "I Cry When I Laugh",
-     "image": "https://i.scdn.co/image/ab67616d00001e0239588f221861ee72b40b755c"
-    },
-    {
-     "id": "02rMAu7hazKhd64yb6zgKU",
-     "name": "Hotel California - 2013 Remaster",
-     "artist": "Eagles",
-     "album": "Hotel California (2013 Remaster)",
-     "image": "https://i.scdn.co/image/ab67616d00001e02c466c802f2996435b617380e"
-    },
-    {
-     "id": "0AmtCO7OGWwOM4bmBcpFWL",
-     "name": "Masked Heroes",
-     "artist": "Vexento",
-     "album": "Masked Heroes",
-     "image": "https://i.scdn.co/image/ab67616d00001e02c8dae32c895b4027e0d2babd"
-    },
-    {
-     "id": "0YPDp1KIxVLTdh3vnvk6wd",
-     "name": "C'mon C'mon",
-     "artist": "The Von Bondies",
-     "album": "Pawn Shoppe Heart",
-     "image": "https://i.scdn.co/image/ab67616d00001e02b6e7a71effc5eee34843ec12"
     }
    ]
   }
