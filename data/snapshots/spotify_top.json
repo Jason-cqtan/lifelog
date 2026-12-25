@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T14:00:13Z",
+ "updated_at": "2026-12-25T00:00:10Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -680,6 +680,11 @@
      "image": "https://i.scdn.co/image/ab6761610000f17889d3ba07127dd8c954bcb70f"
     },
     {
+     "id": "3OKg7YbOIatODzkRIbLJR4",
+     "name": "TheFatRat",
+     "image": "https://i.scdn.co/image/ab6761610000f178c64c5f001dc3957cf5651460"
+    },
+    {
      "id": "21mKp7DqtSNHhCAU2ugvUw",
      "name": "ODESZA",
      "image": "https://i.scdn.co/image/ab6761610000f1789f4a0cbfcc9b274344681ccb"
@@ -688,11 +693,6 @@
      "id": "5XMnJOQbE6OuOvcV8fn3Wg",
      "name": "Dave Wang",
      "image": "https://i.scdn.co/image/ab6761610000f1789ffb964ffbd8af492f1d6471"
-    },
-    {
-     "id": "3OKg7YbOIatODzkRIbLJR4",
-     "name": "TheFatRat",
-     "image": "https://i.scdn.co/image/ab6761610000f178c64c5f001dc3957cf5651460"
     },
     {
      "id": "4gzpq5DPGxSnKTe4SA8HAU",
@@ -897,6 +897,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02a992179a520d2eb38fa41e64"
     },
     {
+     "id": "698ItKASDavgwZ3WjaWjtz",
+     "name": "Faded",
+     "artist": "Alan Walker",
+     "album": "Different World",
+     "image": "https://i.scdn.co/image/ab67616d00001e02a108e07c661f9fc54de9c43a"
+    },
+    {
      "id": "4Tg47JDi502dD0eh4gajWf",
      "name": "昨夜书",
      "artist": "许嵩",
@@ -911,18 +918,18 @@
      "image": "https://i.scdn.co/image/ab67616d00001e027f401862bfe87b552a75308d"
     },
     {
-     "id": "698ItKASDavgwZ3WjaWjtz",
-     "name": "Faded",
-     "artist": "Alan Walker",
-     "album": "Different World",
-     "image": "https://i.scdn.co/image/ab67616d00001e02a108e07c661f9fc54de9c43a"
-    },
-    {
      "id": "6fNhZRFEkBfgW39W3wKARJ",
      "name": "Pompeii",
      "artist": "Bastille",
      "album": "Bad Blood",
      "image": "https://i.scdn.co/image/ab67616d00001e02b89cf022db28fa31376e0ed8"
+    },
+    {
+     "id": "4rF8NUKPApmyBW9BuMTNng",
+     "name": "Numb",
+     "artist": "Linkin Park",
+     "album": "Meteora (Deluxe Edition)",
+     "image": "https://i.scdn.co/image/ab67616d00001e02afe26a9f71c774e87f9f6a38"
     },
     {
      "id": "2pLl68yFK89fcAk7uxF51R",
@@ -965,13 +972,6 @@
      "artist": "Ronald Jenkees",
      "album": "Disorganized Fun",
      "image": "https://i.scdn.co/image/ab67616d00001e02a2fa9a86596483fb4b9ee2fa"
-    },
-    {
-     "id": "4rF8NUKPApmyBW9BuMTNng",
-     "name": "Numb",
-     "artist": "Linkin Park",
-     "album": "Meteora (Deluxe Edition)",
-     "image": "https://i.scdn.co/image/ab67616d00001e02afe26a9f71c774e87f9f6a38"
     },
     {
      "id": "1X9Ls8KwnujxdPwqNuq7Sf",
@@ -1114,6 +1114,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e029f89b8390933e9ccb3673c89"
     },
     {
+     "id": "45HJ9im7zP9xUC8HXhA4uw",
+     "name": "Hit Me - Original Mix",
+     "artist": "Lika Morgan",
+     "album": "Hit Me",
+     "image": "https://i.scdn.co/image/ab67616d00001e02c23a55f0acc315ee664d1237"
+    },
+    {
      "id": "4dTVgHZFPlaq9nPbLVVLSG",
      "name": "Closer",
      "artist": "Tegan and Sara",
@@ -1203,13 +1210,6 @@
      "artist": "Zhang Zhen Yue",
      "album": "OK",
      "image": "https://i.scdn.co/image/ab67616d00001e02f06f6d1dc27b1be121e5ae7e"
-    },
-    {
-     "id": "37sINbJZcFdHFAsVNsPq1i",
-     "name": "Superheroes",
-     "artist": "The Script",
-     "album": "No Sound Without Silence",
-     "image": "https://i.scdn.co/image/ab67616d00001e0259d2079e141301ab89b6cbc5"
     }
    ]
   },
