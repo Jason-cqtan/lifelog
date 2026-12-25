@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T05:00:12Z",
+ "updated_at": "2026-12-25T14:00:17Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -375,6 +375,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e0253f5ed36d76a59ef9d13806d"
     },
     {
+     "id": "7gHs73wELdeycvS48JfIos",
+     "name": "Faded",
+     "artist": "Alan Walker",
+     "album": "Faded",
+     "image": "https://i.scdn.co/image/ab67616d00001e02c4d00cac55ae1b4598c9bc90"
+    },
+    {
      "id": "4Tg47JDi502dD0eh4gajWf",
      "name": "昨夜书",
      "artist": "许嵩",
@@ -389,13 +396,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e027f401862bfe87b552a75308d"
     },
     {
-     "id": "7gHs73wELdeycvS48JfIos",
-     "name": "Faded",
-     "artist": "Alan Walker",
-     "album": "Faded",
-     "image": "https://i.scdn.co/image/ab67616d00001e02c4d00cac55ae1b4598c9bc90"
-    },
-    {
      "id": "7qiZfU4dY1lWllzX7mPBI3",
      "name": "Shape of You",
      "artist": "Ed Sheeran",
@@ -408,6 +408,13 @@
      "artist": "ZHU",
      "album": "THE NIGHTDAY",
      "image": "https://i.scdn.co/image/ab67616d00001e0230e314ad00bee99cf64c9b88"
+    },
+    {
+     "id": "2nLtzopw4rPReszdYBJU6h",
+     "name": "Numb",
+     "artist": "Linkin Park",
+     "album": "Meteora",
+     "image": "https://i.scdn.co/image/ab67616d00001e025f1f51d14e8bea89484ecd1b"
     },
     {
      "id": "0OAfv038kxh9xLGjJ7fRLi",
@@ -457,13 +464,6 @@
      "artist": "The Vamps",
      "album": "Meet The Vamps",
      "image": "https://i.scdn.co/image/ab67616d00001e029f89b8390933e9ccb3673c89"
-    },
-    {
-     "id": "2nLtzopw4rPReszdYBJU6h",
-     "name": "Numb",
-     "artist": "Linkin Park",
-     "album": "Meteora",
-     "image": "https://i.scdn.co/image/ab67616d00001e025f1f51d14e8bea89484ecd1b"
     },
     {
      "id": "47BBI51FKFwOMlIiX6m8ya",
@@ -1331,16 +1331,6 @@
      "image": "https://i.scdn.co/image/ab6761610000f178869ddcc058c5ff2a459ad8d5"
     },
     {
-     "id": "4ScCswdRlyA23odg9thgIO",
-     "name": "Jess Glynne",
-     "image": "https://i.scdn.co/image/ab6761610000f178954fa7ee5108a613c3f27edc"
-    },
-    {
-     "id": "4WN5naL3ofxrVBgFpguzKo",
-     "name": "Rudimental",
-     "image": "https://i.scdn.co/image/ab6761610000f178f74070a7e4a3e7743f68b058"
-    },
-    {
      "id": "4sTQVOfp9vEMCemLw50sbu",
      "name": "Galantis",
      "image": "https://i.scdn.co/image/ab6761610000f178ee55f043ab47eba644af4d22"
@@ -1375,6 +1365,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e024076a1825a2f23dbef82303a"
     },
     {
+     "id": "698ItKASDavgwZ3WjaWjtz",
+     "name": "Faded",
+     "artist": "Alan Walker",
+     "album": "Different World",
+     "image": "https://i.scdn.co/image/ab67616d00001e02a108e07c661f9fc54de9c43a"
+    },
+    {
      "id": "2pLl68yFK89fcAk7uxF51R",
      "name": "Unforgivable Sinner",
      "artist": "Lene Marlin",
@@ -1382,11 +1379,11 @@
      "image": "https://i.scdn.co/image/ab67616d00001e0261a3e78466aa946e46284e93"
     },
     {
-     "id": "698ItKASDavgwZ3WjaWjtz",
-     "name": "Faded",
-     "artist": "Alan Walker",
-     "album": "Different World",
-     "image": "https://i.scdn.co/image/ab67616d00001e02a108e07c661f9fc54de9c43a"
+     "id": "3EYYv3zFCpA195On1McQ9c",
+     "name": "Guitar Sound",
+     "artist": "Ronald Jenkees",
+     "album": "Disorganized Fun",
+     "image": "https://i.scdn.co/image/ab67616d00001e02a2fa9a86596483fb4b9ee2fa"
     },
     {
      "id": "4rF8NUKPApmyBW9BuMTNng",
@@ -1436,13 +1433,6 @@
      "artist": "Lainey Lou",
      "album": "Melody Lane",
      "image": "https://i.scdn.co/image/ab67616d00001e02a27ad7bd1ca04c8fb3c728ec"
-    },
-    {
-     "id": "3EYYv3zFCpA195On1McQ9c",
-     "name": "Guitar Sound",
-     "artist": "Ronald Jenkees",
-     "album": "Disorganized Fun",
-     "image": "https://i.scdn.co/image/ab67616d00001e02a2fa9a86596483fb4b9ee2fa"
     },
     {
      "id": "47BBI51FKFwOMlIiX6m8ya",
@@ -1522,6 +1512,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02b89cf022db28fa31376e0ed8"
     },
     {
+     "id": "2ixsaeFioXJmMgkkbd4uj1",
+     "name": "Budapest",
+     "artist": "George Ezra",
+     "album": "Wanted on Voyage (Expanded Edition)",
+     "image": "https://i.scdn.co/image/ab67616d00001e023a60095e50104070cc89ed9f"
+    },
+    {
      "id": "4bzBPrGYD3fQfAadLgIiwT",
      "name": "Let Her Go",
      "artist": "Passenger",
@@ -1541,6 +1538,13 @@
      "artist": "Tez Cadey",
      "album": "Seve (Radio Edit)",
      "image": "https://i.scdn.co/image/ab67616d00001e02da0751d4a35b6af93fb3e01d"
+    },
+    {
+     "id": "7wBrglFVTNCcW6IhdgBkm1",
+     "name": "Paradise",
+     "artist": "Coldplay",
+     "album": "Mylo Xyloto",
+     "image": "https://i.scdn.co/image/ab67616d00001e022e62096e4daf8cd0d29fda48"
     },
     {
      "id": "7d8nuFaXw83giDa5ifxjKf",
@@ -1702,20 +1706,6 @@
      "artist": "Whethan, Ashe",
      "album": "Can't Hide",
      "image": "https://i.scdn.co/image/ab67616d00001e021c27a8bec3c239e048c79be4"
-    },
-    {
-     "id": "7EQGXaVSyEDsCWKmUcfpLk",
-     "name": "Die Young",
-     "artist": "Kesha",
-     "album": "Warrior (Expanded Edition)",
-     "image": "https://i.scdn.co/image/ab67616d00001e02edcab0fe7cf29d17751dad18"
-    },
-    {
-     "id": "7bNACqrVn2mAs6YzYlx262",
-     "name": "Equality7-2521",
-     "artist": "7and5",
-     "album": "Oceans",
-     "image": "https://i.scdn.co/image/ab67616d00001e025042f193df4d70f08a7ba30a"
     }
    ]
   }
