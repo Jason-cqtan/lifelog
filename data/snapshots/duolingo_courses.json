@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-27T05:00:11Z",
+ "updated_at": "2026-12-27T14:00:10Z",
  "tracked_since": "2026-10-24T11:42:54Z",
- "total_xp": 700932,
+ "total_xp": 700957,
  "current_course": "CHESS_CH",
  "courses": [
   {
@@ -38,7 +38,7 @@
    "id": "OTHER",
    "title": "",
    "language": "",
-   "xp": 307990
+   "xp": 308015
   }
  ]
 }
