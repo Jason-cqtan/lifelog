@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T14:00:09Z",
+ "updated_at": "2026-12-27T00:00:13Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -46,7 +46,7 @@
     {
      "id": "5cj0lLjcoR7YOSnhnX0Po5",
      "name": "Doja Cat",
-     "image": "https://i.scdn.co/image/ab6761610000f1788a0644455ebfa7d3976f5101"
+     "image": "https://i.scdn.co/image/ab6761610000f17802614b953f403f2f1b23fdf9"
     },
     {
      "id": "23fqKkggKUBHNkbKtXEls4",
@@ -647,7 +647,7 @@
     {
      "id": "5cj0lLjcoR7YOSnhnX0Po5",
      "name": "Doja Cat",
-     "image": "https://i.scdn.co/image/ab6761610000f1788a0644455ebfa7d3976f5101"
+     "image": "https://i.scdn.co/image/ab6761610000f17802614b953f403f2f1b23fdf9"
     },
     {
      "id": "6M2wZ9GZgrQXHCFfjv46we",
@@ -918,13 +918,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e027f401862bfe87b552a75308d"
     },
     {
-     "id": "6fNhZRFEkBfgW39W3wKARJ",
-     "name": "Pompeii",
-     "artist": "Bastille",
-     "album": "Bad Blood",
-     "image": "https://i.scdn.co/image/ab67616d00001e02b89cf022db28fa31376e0ed8"
-    },
-    {
      "id": "3EYYv3zFCpA195On1McQ9c",
      "name": "Guitar Sound",
      "artist": "Ronald Jenkees",
@@ -951,6 +944,13 @@
      "artist": "Joyce Jonathan",
      "album": "Une place pour moi",
      "image": "https://i.scdn.co/image/ab67616d00001e02d2398a64e4801a8feab7643a"
+    },
+    {
+     "id": "6fNhZRFEkBfgW39W3wKARJ",
+     "name": "Pompeii",
+     "artist": "Bastille",
+     "album": "Bad Blood",
+     "image": "https://i.scdn.co/image/ab67616d00001e02b89cf022db28fa31376e0ed8"
     },
     {
      "id": "0DCjHnHogCFxuqrOZr6Bev",
@@ -1009,18 +1009,18 @@
      "image": "https://i.scdn.co/image/ab67616d00001e023a2cc6c5cdd9f07a95efa51b"
     },
     {
-     "id": "3eOeuofLjOgjOCs7eWuvZ0",
-     "name": "Cool Kids",
-     "artist": "Echosmith",
-     "album": "Talking Dreams",
-     "image": "https://i.scdn.co/image/ab67616d00001e02b098cbfb14e8cc251451ca19"
-    },
-    {
      "id": "2NQHd85LwDL14UEQe7vr47",
      "name": "Tango Bello",
      "artist": "Céline Roscheck",
      "album": "Electro String",
      "image": "https://i.scdn.co/image/ab67616d00001e02f465cd18aba259cc330504f7"
+    },
+    {
+     "id": "3eOeuofLjOgjOCs7eWuvZ0",
+     "name": "Cool Kids",
+     "artist": "Echosmith",
+     "album": "Talking Dreams",
+     "image": "https://i.scdn.co/image/ab67616d00001e02b098cbfb14e8cc251451ca19"
     },
     {
      "id": "6YXWauQKn5nQVhcC4KVplQ",
@@ -1288,7 +1288,7 @@
     {
      "id": "5cj0lLjcoR7YOSnhnX0Po5",
      "name": "Doja Cat",
-     "image": "https://i.scdn.co/image/ab6761610000f1788a0644455ebfa7d3976f5101"
+     "image": "https://i.scdn.co/image/ab6761610000f17802614b953f403f2f1b23fdf9"
     },
     {
      "id": "7f5Zgnp2spUuuzKplmRkt7",
