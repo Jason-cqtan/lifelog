@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T00:00:13Z",
+ "updated_at": "2026-12-27T05:00:11Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -1472,11 +1472,25 @@
      "image": "https://i.scdn.co/image/ab67616d00001e0205b4604eeac9ef036ca18a6e"
     },
     {
+     "id": "2CPqh63wRVscbceKcPxwvv",
+     "name": "The Ocean (feat. Shy Martin)",
+     "artist": "Mike Perry, shy martin",
+     "album": "The Ocean (feat. Shy Martin)",
+     "image": "https://i.scdn.co/image/ab67616d00001e027f401862bfe87b552a75308d"
+    },
+    {
      "id": "45HJ9im7zP9xUC8HXhA4uw",
      "name": "Hit Me - Original Mix",
      "artist": "Lika Morgan",
      "album": "Hit Me",
      "image": "https://i.scdn.co/image/ab67616d00001e02c23a55f0acc315ee664d1237"
+    },
+    {
+     "id": "3eOeuofLjOgjOCs7eWuvZ0",
+     "name": "Cool Kids",
+     "artist": "Echosmith",
+     "album": "Talking Dreams",
+     "image": "https://i.scdn.co/image/ab67616d00001e02b098cbfb14e8cc251451ca19"
     },
     {
      "id": "7gUpO6td4OOnu0Lf9vhcIV",
@@ -1486,18 +1500,18 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02a992179a520d2eb38fa41e64"
     },
     {
-     "id": "2CPqh63wRVscbceKcPxwvv",
-     "name": "The Ocean (feat. Shy Martin)",
-     "artist": "Mike Perry, shy martin",
-     "album": "The Ocean (feat. Shy Martin)",
-     "image": "https://i.scdn.co/image/ab67616d00001e027f401862bfe87b552a75308d"
+     "id": "6fNhZRFEkBfgW39W3wKARJ",
+     "name": "Pompeii",
+     "artist": "Bastille",
+     "album": "Bad Blood",
+     "image": "https://i.scdn.co/image/ab67616d00001e02b89cf022db28fa31376e0ed8"
     },
     {
-     "id": "3eOeuofLjOgjOCs7eWuvZ0",
-     "name": "Cool Kids",
-     "artist": "Echosmith",
-     "album": "Talking Dreams",
-     "image": "https://i.scdn.co/image/ab67616d00001e02b098cbfb14e8cc251451ca19"
+     "id": "1KMv5lt9b8vGtO408QM8tr",
+     "name": "Adventure of a Lifetime",
+     "artist": "Coldplay",
+     "album": "A Head Full of Dreams Tour Edition",
+     "image": "https://i.scdn.co/image/ab67616d00001e0220ad8aa561006ba6a3d7f7bd"
     },
     {
      "id": "2ixsaeFioXJmMgkkbd4uj1",
@@ -1512,13 +1526,6 @@
      "artist": "Joker Xue",
      "album": "初学者",
      "image": "https://i.scdn.co/image/ab67616d00001e02b561e8f785c92e136f37cd08"
-    },
-    {
-     "id": "6fNhZRFEkBfgW39W3wKARJ",
-     "name": "Pompeii",
-     "artist": "Bastille",
-     "album": "Bad Blood",
-     "image": "https://i.scdn.co/image/ab67616d00001e02b89cf022db28fa31376e0ed8"
     },
     {
      "id": "7wBrglFVTNCcW6IhdgBkm1",
@@ -1549,6 +1556,20 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02c8dae32c895b4027e0d2babd"
     },
     {
+     "id": "0YPDp1KIxVLTdh3vnvk6wd",
+     "name": "C'mon C'mon",
+     "artist": "The Von Bondies",
+     "album": "Pawn Shoppe Heart",
+     "image": "https://i.scdn.co/image/ab67616d00001e02b6e7a71effc5eee34843ec12"
+    },
+    {
+     "id": "0gjA6a2SaJjC4dsNQlU8gK",
+     "name": "Good Life - 2026 Remastered",
+     "artist": "OneRepublic",
+     "album": "Waking Up (2026 Remastered)",
+     "image": "https://i.scdn.co/image/ab67616d00001e026823e3a4f0a685140701fcf2"
+    },
+    {
      "id": "14neggXIozTInKOMp9DrfJ",
      "name": "Wisdom",
      "artist": "The Guggenheim Grotto",
@@ -1556,11 +1577,32 @@
      "image": "https://i.scdn.co/image/ab67616d00001e027237ad5cc3a1399f2cba74eb"
     },
     {
-     "id": "1KMv5lt9b8vGtO408QM8tr",
-     "name": "Adventure of a Lifetime",
-     "artist": "Coldplay",
-     "album": "A Head Full of Dreams Tour Edition",
-     "image": "https://i.scdn.co/image/ab67616d00001e0220ad8aa561006ba6a3d7f7bd"
+     "id": "1I8tHoNBFTuoJAlh4hfVVE",
+     "name": "Firestone",
+     "artist": "Kygo, Conrad Sewell",
+     "album": "Cloud Nine",
+     "image": "https://i.scdn.co/image/ab67616d00001e027247979b8bc6027bf97043ef"
+    },
+    {
+     "id": "1SN1vSPsr4V4tIUTR3s8YW",
+     "name": "Fast Car",
+     "artist": "Jonas Blue, Dakota",
+     "album": "Blue",
+     "image": "https://i.scdn.co/image/ab67616d00001e025b6bcc59c3562a6f362344c6"
+    },
+    {
+     "id": "1eOJAiCKFuMda0fPRvjcuc",
+     "name": "Hold My Hand",
+     "artist": "Jess Glynne",
+     "album": "I Cry When I Laugh",
+     "image": "https://i.scdn.co/image/ab67616d00001e0239588f221861ee72b40b755c"
+    },
+    {
+     "id": "2tpWsVSb9UEmDRxAl1zhX1",
+     "name": "Counting Stars",
+     "artist": "OneRepublic",
+     "album": "Native",
+     "image": "https://i.scdn.co/image/ab67616d00001e029e2f95ae77cf436017ada9cb"
     },
     {
      "id": "2wxSjPX7frBeeTaoqvhU10",
@@ -1568,6 +1610,13 @@
      "artist": "Zhang Zhen Yue",
      "album": "OK",
      "image": "https://i.scdn.co/image/ab67616d00001e02f06f6d1dc27b1be121e5ae7e"
+    },
+    {
+     "id": "37sINbJZcFdHFAsVNsPq1i",
+     "name": "Superheroes",
+     "artist": "The Script",
+     "album": "No Sound Without Silence",
+     "image": "https://i.scdn.co/image/ab67616d00001e0259d2079e141301ab89b6cbc5"
     },
     {
      "id": "3A3ASKeoF7yvQGuMRUWKxV",
@@ -1605,6 +1654,27 @@
      "image": "https://i.scdn.co/image/ab67616d00001e022753d9786604e09ebdbf0244"
     },
     {
+     "id": "4dTVgHZFPlaq9nPbLVVLSG",
+     "name": "Closer",
+     "artist": "Tegan and Sara",
+     "album": "Heartthrob",
+     "image": "https://i.scdn.co/image/ab67616d00001e0217fb5fbacce2b1a0acabce29"
+    },
+    {
+     "id": "4zLBcDtvYNVtF9fnG6lme3",
+     "name": "Sun Goes Down (feat. Jasmine Thompson) - Radio Mix",
+     "artist": "Robin Schulz, Jasmine Thompson",
+     "album": "Prayer",
+     "image": "https://i.scdn.co/image/ab67616d00001e02ec67f6776573462a1ad9ee2d"
+    },
+    {
+     "id": "5JVbvCHX10U2pLa5DEqGav",
+     "name": "Safe and Sound",
+     "artist": "Capital Cities",
+     "album": "In A Tidal Wave of Mystery",
+     "image": "https://i.scdn.co/image/ab67616d00001e02b03e92f4e7dcd9db3a06c869"
+    },
+    {
      "id": "5TCSMWZow9lzc7jr8WscVD",
      "name": "I Was a Fool",
      "artist": "Tegan and Sara",
@@ -1631,76 +1701,6 @@
      "artist": "Francois Maugame",
      "album": "Like a Summer Breeze (Finest Bar Lounge Music)",
      "image": "https://i.scdn.co/image/ab67616d00001e02ee382f320a79dd2909cea0f8"
-    },
-    {
-     "id": "6UqRGwjwYL0stXbaodTxwo",
-     "name": "Seve - Radio Edit",
-     "artist": "Tez Cadey",
-     "album": "Seve (Radio Edit)",
-     "image": "https://i.scdn.co/image/ab67616d00001e02da0751d4a35b6af93fb3e01d"
-    },
-    {
-     "id": "7CotyU8EcChJlqOFnxPPmI",
-     "name": "Can't Hide",
-     "artist": "Whethan, Ashe",
-     "album": "Can't Hide",
-     "image": "https://i.scdn.co/image/ab67616d00001e021c27a8bec3c239e048c79be4"
-    },
-    {
-     "id": "7bNACqrVn2mAs6YzYlx262",
-     "name": "Equality7-2521",
-     "artist": "7and5",
-     "album": "Oceans",
-     "image": "https://i.scdn.co/image/ab67616d00001e025042f193df4d70f08a7ba30a"
-    },
-    {
-     "id": "7om9AA7nbASF0vzS2u5cDz",
-     "name": "Turnin'",
-     "artist": "Young Rising Sons",
-     "album": "Young Rising Sons",
-     "image": "https://i.scdn.co/image/ab67616d00001e02f2a45f258f01bbd1a0e77bbc"
-    },
-    {
-     "id": "5YTtTbqxUzJHD3CpbNHerP",
-     "name": "Brighter Than The Sun",
-     "artist": "Colbie Caillat",
-     "album": "All Of You",
-     "image": "https://i.scdn.co/image/ab67616d00001e023baae0836a5b6ee9d649ed14"
-    },
-    {
-     "id": "0DwClY2t9YAWHBROMIgrXb",
-     "name": "Ho Hey",
-     "artist": "The Lumineers",
-     "album": "The Lumineers",
-     "image": "https://i.scdn.co/image/ab67616d00001e02f350c13195ce048876b5fea4"
-    },
-    {
-     "id": "0YPDp1KIxVLTdh3vnvk6wd",
-     "name": "C'mon C'mon",
-     "artist": "The Von Bondies",
-     "album": "Pawn Shoppe Heart",
-     "image": "https://i.scdn.co/image/ab67616d00001e02b6e7a71effc5eee34843ec12"
-    },
-    {
-     "id": "0fsEFwLSJTSHSawhe864Cp",
-     "name": "Shots - Broiler Remix",
-     "artist": "Imagine Dragons, Broiler",
-     "album": "Smoke + Mirrors (Deluxe)",
-     "image": "https://i.scdn.co/image/ab67616d00001e02fc4fd5caca9f1dc4a3b0460a"
-    },
-    {
-     "id": "0gjA6a2SaJjC4dsNQlU8gK",
-     "name": "Good Life - 2026 Remastered",
-     "artist": "OneRepublic",
-     "album": "Waking Up (2026 Remastered)",
-     "image": "https://i.scdn.co/image/ab67616d00001e026823e3a4f0a685140701fcf2"
-    },
-    {
-     "id": "17H70rNv7MFkT4MhhUZVgg",
-     "name": "Indian Summer",
-     "artist": "Stereophonics",
-     "album": "Graffiti On The Train",
-     "image": "https://i.scdn.co/image/ab67616d00001e02a8c28a1fff58bcbb94b22242"
     }
    ]
   }
