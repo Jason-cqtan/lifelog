@@ -1,10 +1,11 @@
 import { useEffect, useMemo, useState } from 'react'
 import { CATEGORIES, SPORT_LABEL, type Activity } from '../types'
 import { useI18n } from '../i18n'
-import { fmtNum } from '../lib/format'
 
 const COLOR: Record<string, string> = Object.fromEntries(CATEGORIES.filter((c) => c.sport).map((c) => [c.sport!, c.color]))
 const pad = (n: number) => String(n).padStart(2, '0')
+/** always two decimals, so a day, its tooltip and the month total read the same */
+const fmtKm = (meters: number) => (meters / 1000).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })
 
 /**
  * One month of the selected year. Days with activities show their distance in
@@ -48,7 +49,7 @@ export function MonthCalendar({
     return byDay
   }, [activities, prefix])
   const monthActs = [...days.values()].flat()
-  const monthKm = monthActs.reduce((s, a) => s + a.distance_m, 0) / 1000
+  const monthMeters = monthActs.reduce((s, a) => s + a.distance_m, 0)
 
   const first = new Date(year, month, 1)
   const lead = (first.getDay() + 6) % 7 // Monday-first
@@ -71,16 +72,19 @@ export function MonthCalendar({
         </div>
       </header>
       <div className="cal-sub">
-        <span>{t.calSummary(monthActs.length, fmtNum(monthKm))}</span>
+        <span>{t.calSummary(monthActs.length, fmtKm(monthMeters))}</span>
         <span className="cal-jump">
           {isThisYear && (
             <button onClick={() => setMonth(now.getMonth())} disabled={month === now.getMonth()}>
               {t.thisMonth}
             </button>
           )}
-          <button onClick={() => setMonth(latestMonth)} disabled={month === latestMonth}>
-            {t.latestActivity}
-          </button>
+          {/* the same jump as "this month" when the latest activity is in it */}
+          {!(isThisYear && latestMonth === now.getMonth()) && (
+            <button onClick={() => setMonth(latestMonth)} disabled={month === latestMonth}>
+              {t.latestActivity}
+            </button>
+          )}
         </span>
       </div>
       <div className="cal-grid" role="grid">
@@ -94,7 +98,7 @@ export function MonthCalendar({
           const date = `${prefix}-${pad(d)}`
           const acts = days.get(date)
           if (!acts) return <div key={date} className="cal-day">{d}</div>
-          const km = acts.reduce((s, a) => s + a.distance_m, 0) / 1000
+          const meters = acts.reduce((s, a) => s + a.distance_m, 0)
           // the day's main sport (most distance) picks the color
           const main = [...acts].sort((a, b) => b.distance_m - a.distance_m)[0].type
           const color = COLOR[main] ?? 'var(--text-secondary)'
@@ -104,10 +108,10 @@ export function MonthCalendar({
               className={selected === date ? 'cal-day has on' : 'cal-day has'}
               style={{ ['--day' as string]: color }}
               onClick={() => onPick(selected === date ? null : date)}
-              title={acts.map((a) => `${SPORT_LABEL[lang][a.type]} ${fmtNum(a.distance_m / 1000, 2)} km`).join('\n')}
+              title={acts.map((a) => `${SPORT_LABEL[lang][a.type]} ${fmtKm(a.distance_m)} km`).join('\n')}
             >
               <span>{d}</span>
-              <small>{km > 0 ? `${km.toFixed(1)}k` : '·'}</small>
+              <small>{meters > 0 ? `${fmtKm(meters)}k` : '·'}</small>
             </button>
           )
         })}
