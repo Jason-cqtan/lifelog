@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T05:00:25Z",
+ "updated_at": "2026-12-29T14:00:24Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -675,6 +675,11 @@
      "image": "https://i.scdn.co/image/ab6761610000f1788ebba5e60113b48de8c11f6b"
     },
     {
+     "id": "3OKg7YbOIatODzkRIbLJR4",
+     "name": "TheFatRat",
+     "image": "https://i.scdn.co/image/ab6761610000f178c64c5f001dc3957cf5651460"
+    },
+    {
      "id": "4gzpq5DPGxSnKTe4SA8HAU",
      "name": "Coldplay",
      "image": "https://i.scdn.co/image/ab6761610000f1781ba8fc5f5c73e7e9313cc6eb"
@@ -683,11 +688,6 @@
      "id": "1Xyo4u8uXC1ZmMpatF05PJ",
      "name": "The Weeknd",
      "image": "https://i.scdn.co/image/ab6761610000f17889d3ba07127dd8c954bcb70f"
-    },
-    {
-     "id": "3OKg7YbOIatODzkRIbLJR4",
-     "name": "TheFatRat",
-     "image": "https://i.scdn.co/image/ab6761610000f178c64c5f001dc3957cf5651460"
     },
     {
      "id": "21mKp7DqtSNHhCAU2ugvUw",
@@ -713,6 +713,11 @@
      "id": "20wkVLutqVOYrc0kxFs7rA",
      "name": "Daniel Caesar",
      "image": "https://i.scdn.co/image/ab6761610000f178e4d94f7cbebb17504c25d419"
+    },
+    {
+     "id": "7vk5e3vY1uw9plTHJAMwjN",
+     "name": "Alan Walker",
+     "image": "https://i.scdn.co/image/ab6761610000f178a122432d9108491dcc9e127a"
     },
     {
      "id": "0SIXZXJCAhNU8sxK0qm7hn",
@@ -778,11 +783,6 @@
      "id": "4BAWVaDoA2CpEdUetoYKgZ",
      "name": "Capo Productions",
      "image": "https://i.scdn.co/image/ab67616d00001e020d2bdfb25648a42ba50b9c41"
-    },
-    {
-     "id": "7vk5e3vY1uw9plTHJAMwjN",
-     "name": "Alan Walker",
-     "image": "https://i.scdn.co/image/ab6761610000f178a122432d9108491dcc9e127a"
     },
     {
      "id": "1feoGrmmD8QmNqtK2Gdwy8",
@@ -904,6 +904,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02a108e07c661f9fc54de9c43a"
     },
     {
+     "id": "2pLl68yFK89fcAk7uxF51R",
+     "name": "Unforgivable Sinner",
+     "artist": "Lene Marlin",
+     "album": "Playing My Game",
+     "image": "https://i.scdn.co/image/ab67616d00001e0261a3e78466aa946e46284e93"
+    },
+    {
      "id": "7gUpO6td4OOnu0Lf9vhcIV",
      "name": "Lights - Single Version",
      "artist": "Ellie Goulding",
@@ -923,13 +930,6 @@
      "artist": "Linkin Park",
      "album": "Meteora (Deluxe Edition)",
      "image": "https://i.scdn.co/image/ab67616d00001e02afe26a9f71c774e87f9f6a38"
-    },
-    {
-     "id": "2pLl68yFK89fcAk7uxF51R",
-     "name": "Unforgivable Sinner",
-     "artist": "Lene Marlin",
-     "album": "Playing My Game",
-     "image": "https://i.scdn.co/image/ab67616d00001e0261a3e78466aa946e46284e93"
     },
     {
      "id": "6cQay9EHT7Rc2iLxBrOhIh",
@@ -1086,6 +1086,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02373857bc42fa2719cde34881"
     },
     {
+     "id": "45HJ9im7zP9xUC8HXhA4uw",
+     "name": "Hit Me - Original Mix",
+     "artist": "Lika Morgan",
+     "album": "Hit Me",
+     "image": "https://i.scdn.co/image/ab67616d00001e02c23a55f0acc315ee664d1237"
+    },
+    {
      "id": "6UqRGwjwYL0stXbaodTxwo",
      "name": "Seve - Radio Edit",
      "artist": "Tez Cadey",
@@ -1126,13 +1133,6 @@
      "artist": "The Vamps",
      "album": "Meet The Vamps",
      "image": "https://i.scdn.co/image/ab67616d00001e029f89b8390933e9ccb3673c89"
-    },
-    {
-     "id": "45HJ9im7zP9xUC8HXhA4uw",
-     "name": "Hit Me - Original Mix",
-     "artist": "Lika Morgan",
-     "album": "Hit Me",
-     "image": "https://i.scdn.co/image/ab67616d00001e02c23a55f0acc315ee664d1237"
     },
     {
      "id": "4dTVgHZFPlaq9nPbLVVLSG",
@@ -1226,19 +1226,29 @@
      "image": "https://i.scdn.co/image/ab6761610000f17887fbbe9ed03fbb500595e720"
     },
     {
-     "id": "5Pwc4xIPtQLFEnJriah9YJ",
-     "name": "OneRepublic",
-     "image": "https://i.scdn.co/image/ab6761610000f1783202f1bcacc6d8f581f32ffd"
-    },
-    {
      "id": "4gzpq5DPGxSnKTe4SA8HAU",
      "name": "Coldplay",
      "image": "https://i.scdn.co/image/ab6761610000f1781ba8fc5f5c73e7e9313cc6eb"
     },
     {
+     "id": "5Pwc4xIPtQLFEnJriah9YJ",
+     "name": "OneRepublic",
+     "image": "https://i.scdn.co/image/ab6761610000f1783202f1bcacc6d8f581f32ffd"
+    },
+    {
+     "id": "7vk5e3vY1uw9plTHJAMwjN",
+     "name": "Alan Walker",
+     "image": "https://i.scdn.co/image/ab6761610000f178a122432d9108491dcc9e127a"
+    },
+    {
      "id": "6M2wZ9GZgrQXHCFfjv46we",
      "name": "Dua Lipa",
      "image": "https://i.scdn.co/image/ab6761610000f1780c68f6c95232e716f0abee8d"
+    },
+    {
+     "id": "7CajNmpbOovFoOoasH2HaY",
+     "name": "Calvin Harris",
+     "image": "https://i.scdn.co/image/ab6761610000f1788ebba5e60113b48de8c11f6b"
     },
     {
      "id": "23fqKkggKUBHNkbKtXEls4",
@@ -1256,24 +1266,24 @@
      "image": "https://i.scdn.co/image/ab6761610000f1784567279fac84a0375c3d819b"
     },
     {
-     "id": "6eUKZXaKkcviH0Ku9w2n3V",
-     "name": "Ed Sheeran",
-     "image": "https://i.scdn.co/image/ab6761610000f178d55c95ad400aed87da52daec"
-    },
-    {
-     "id": "7CajNmpbOovFoOoasH2HaY",
-     "name": "Calvin Harris",
-     "image": "https://i.scdn.co/image/ab6761610000f1788ebba5e60113b48de8c11f6b"
-    },
-    {
      "id": "1vCWHaC5f2uS3yhpwWbIA6",
      "name": "Avicii",
      "image": "https://i.scdn.co/image/ab6761610000f178ae07171f989fb39736674113"
     },
     {
+     "id": "6eUKZXaKkcviH0Ku9w2n3V",
+     "name": "Ed Sheeran",
+     "image": "https://i.scdn.co/image/ab6761610000f178d55c95ad400aed87da52daec"
+    },
+    {
      "id": "2qxJFvFYMEDqd7ui6kSAcq",
      "name": "Zedd",
      "image": "https://i.scdn.co/image/ab6761610000f178eefa05f0b8fcafd4beb19d31"
+    },
+    {
+     "id": "7f5Zgnp2spUuuzKplmRkt7",
+     "name": "Lost Frequencies",
+     "image": "https://i.scdn.co/image/ab6761610000f178983c9d4a7428701043498acd"
     },
     {
      "id": "04gDigrS5kc9YWfZHwBETP",
@@ -1326,11 +1336,6 @@
      "image": "https://i.scdn.co/image/ab6761610000f178f995542c4f68f8ae4f05b5f6"
     },
     {
-     "id": "7f5Zgnp2spUuuzKplmRkt7",
-     "name": "Lost Frequencies",
-     "image": "https://i.scdn.co/image/ab6761610000f178983c9d4a7428701043498acd"
-    },
-    {
      "id": "4NHQUGzhtTLFvgF5SZesLK",
      "name": "Tove Lo",
      "image": "https://i.scdn.co/image/ab6761610000f178052316e437e3525c9f9b473b"
@@ -1345,18 +1350,18 @@
      "image": "https://i.scdn.co/image/ab67616d00001e024076a1825a2f23dbef82303a"
     },
     {
-     "id": "2pLl68yFK89fcAk7uxF51R",
-     "name": "Unforgivable Sinner",
-     "artist": "Lene Marlin",
-     "album": "Playing My Game",
-     "image": "https://i.scdn.co/image/ab67616d00001e0261a3e78466aa946e46284e93"
-    },
-    {
      "id": "698ItKASDavgwZ3WjaWjtz",
      "name": "Faded",
      "artist": "Alan Walker",
      "album": "Different World",
      "image": "https://i.scdn.co/image/ab67616d00001e02a108e07c661f9fc54de9c43a"
+    },
+    {
+     "id": "2pLl68yFK89fcAk7uxF51R",
+     "name": "Unforgivable Sinner",
+     "artist": "Lene Marlin",
+     "album": "Playing My Game",
+     "image": "https://i.scdn.co/image/ab67616d00001e0261a3e78466aa946e46284e93"
     },
     {
      "id": "3EYYv3zFCpA195On1McQ9c",
@@ -1401,13 +1406,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e020d2bdfb25648a42ba50b9c41"
     },
     {
-     "id": "2NQHd85LwDL14UEQe7vr47",
-     "name": "Tango Bello",
-     "artist": "Céline Roscheck",
-     "album": "Electro String",
-     "image": "https://i.scdn.co/image/ab67616d00001e02f465cd18aba259cc330504f7"
-    },
-    {
      "id": "2kqAtjOtQPAR0OiYUJR43k",
      "name": "Can We Dance",
      "artist": "The Vamps",
@@ -1448,6 +1446,13 @@
      "artist": "Joyce Jonathan",
      "album": "Une place pour moi",
      "image": "https://i.scdn.co/image/ab67616d00001e02d2398a64e4801a8feab7643a"
+    },
+    {
+     "id": "2NQHd85LwDL14UEQe7vr47",
+     "name": "Tango Bello",
+     "artist": "Céline Roscheck",
+     "album": "Electro String",
+     "image": "https://i.scdn.co/image/ab67616d00001e02f465cd18aba259cc330504f7"
     },
     {
      "id": "6YXWauQKn5nQVhcC4KVplQ",
