@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T14:00:10Z",
+ "updated_at": "2026-12-29T00:00:13Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -34,14 +34,14 @@
      "image": "https://i.scdn.co/image/ab6761610000f178b8b78d22300f49ee0c8bacdb"
     },
     {
-     "id": "3OKg7YbOIatODzkRIbLJR4",
-     "name": "TheFatRat",
-     "image": "https://i.scdn.co/image/ab6761610000f178c64c5f001dc3957cf5651460"
-    },
-    {
      "id": "5Pwc4xIPtQLFEnJriah9YJ",
      "name": "OneRepublic",
      "image": "https://i.scdn.co/image/ab6761610000f1783202f1bcacc6d8f581f32ffd"
+    },
+    {
+     "id": "3OKg7YbOIatODzkRIbLJR4",
+     "name": "TheFatRat",
+     "image": "https://i.scdn.co/image/ab6761610000f178c64c5f001dc3957cf5651460"
     },
     {
      "id": "2hgxWUG24w1cFLBlPSEVcV",
@@ -194,11 +194,6 @@
      "image": "https://i.scdn.co/image/ab6761610000f178ee3123e593174208f9754fab"
     },
     {
-     "id": "0X2BH1fck6amBIoJhDVmmJ",
-     "name": "Ellie Goulding",
-     "image": "https://i.scdn.co/image/ab6761610000f1785c461001b3489a0a523f63ee"
-    },
-    {
      "id": "6MDME20pz9RveH9rEXvrOM",
      "name": "Clean Bandit",
      "image": "https://i.scdn.co/image/ab6761610000f178f995542c4f68f8ae4f05b5f6"
@@ -217,6 +212,11 @@
      "id": "3eVa5w3URK5duf6eyVDbu9",
      "name": "ROSÉ",
      "image": "https://i.scdn.co/image/ab6761610000f1783939f5ec8323cf370fc9e99e"
+    },
+    {
+     "id": "0X2BH1fck6amBIoJhDVmmJ",
+     "name": "Ellie Goulding",
+     "image": "https://i.scdn.co/image/ab6761610000f1785c461001b3489a0a523f63ee"
     },
     {
      "id": "3aIDSTKS9yH745GUQBxDcS",
@@ -319,6 +319,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e027f401862bfe87b552a75308d"
     },
     {
+     "id": "7gHs73wELdeycvS48JfIos",
+     "name": "Faded",
+     "artist": "Alan Walker",
+     "album": "Faded",
+     "image": "https://i.scdn.co/image/ab67616d00001e02c4d00cac55ae1b4598c9bc90"
+    },
+    {
      "id": "6UqRGwjwYL0stXbaodTxwo",
      "name": "Seve - Radio Edit",
      "artist": "Tez Cadey",
@@ -338,13 +345,6 @@
      "artist": "Ingrid Michaelson",
      "album": "Lights Out",
      "image": "https://i.scdn.co/image/ab67616d00001e02ac90d708dd4cf294d5d8784e"
-    },
-    {
-     "id": "7gHs73wELdeycvS48JfIos",
-     "name": "Faded",
-     "artist": "Alan Walker",
-     "album": "Faded",
-     "image": "https://i.scdn.co/image/ab67616d00001e02c4d00cac55ae1b4598c9bc90"
     },
     {
      "id": "2pUpNOgJBIBCcjyQZQ00qU",
@@ -382,25 +382,18 @@
      "image": "https://i.scdn.co/image/ab67616d00001e0244fd7df5558aa1f6cbed17a2"
     },
     {
-     "id": "2BiKGhUTfePSHv6Fe8BSCg",
-     "name": "Jack",
-     "artist": "HVOB",
-     "album": "HVOB",
-     "image": "https://i.scdn.co/image/ab67616d00001e0253f5ed36d76a59ef9d13806d"
-    },
-    {
-     "id": "4Tg47JDi502dD0eh4gajWf",
-     "name": "昨夜书",
-     "artist": "许嵩",
-     "album": "经典咏流传第四季 第9期",
-     "image": "https://i.scdn.co/image/ab67616d00001e02f1b39a9ad04b471a169a73fa"
-    },
-    {
      "id": "3EYYv3zFCpA195On1McQ9c",
      "name": "Guitar Sound",
      "artist": "Ronald Jenkees",
      "album": "Disorganized Fun",
      "image": "https://i.scdn.co/image/ab67616d00001e02a2fa9a86596483fb4b9ee2fa"
+    },
+    {
+     "id": "2BiKGhUTfePSHv6Fe8BSCg",
+     "name": "Jack",
+     "artist": "HVOB",
+     "album": "HVOB",
+     "image": "https://i.scdn.co/image/ab67616d00001e0253f5ed36d76a59ef9d13806d"
     },
     {
      "id": "2nLtzopw4rPReszdYBJU6h",
@@ -424,11 +417,11 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02d2398a64e4801a8feab7643a"
     },
     {
-     "id": "7qiZfU4dY1lWllzX7mPBI3",
-     "name": "Shape of You",
-     "artist": "Ed Sheeran",
-     "album": "÷ (Deluxe)",
-     "image": "https://i.scdn.co/image/ab67616d00001e02ba5db46f4b838ef6027e6f96"
+     "id": "4Tg47JDi502dD0eh4gajWf",
+     "name": "昨夜书",
+     "artist": "许嵩",
+     "album": "经典咏流传第四季 第9期",
+     "image": "https://i.scdn.co/image/ab67616d00001e02f1b39a9ad04b471a169a73fa"
     },
     {
      "id": "2pHsLGKTqMii4oBr9RD8WK",
@@ -443,13 +436,6 @@
      "artist": "Campsite Dream",
      "album": "Save Tonight",
      "image": "https://i.scdn.co/image/ab67616d00001e026c51b2bb25269020d1a91d47"
-    },
-    {
-     "id": "0zL9dieoCcjBWV01y73Cj1",
-     "name": "Faded",
-     "artist": "ZHU",
-     "album": "THE NIGHTDAY",
-     "image": "https://i.scdn.co/image/ab67616d00001e0230e314ad00bee99cf64c9b88"
     },
     {
      "id": "2kqAtjOtQPAR0OiYUJR43k",
@@ -487,11 +473,18 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02af1757c56e9e63d2d8a3f471"
     },
     {
-     "id": "3LvkvzJ2jN7s8P8MMQCeKL",
-     "name": "Indian Summer",
-     "artist": "Stereophonics",
-     "album": "Graffiti On The Train (Deluxe)",
-     "image": "https://i.scdn.co/image/ab67616d00001e02906aa2e9f33528a8222e0636"
+     "id": "7qiZfU4dY1lWllzX7mPBI3",
+     "name": "Shape of You",
+     "artist": "Ed Sheeran",
+     "album": "÷ (Deluxe)",
+     "image": "https://i.scdn.co/image/ab67616d00001e02ba5db46f4b838ef6027e6f96"
+    },
+    {
+     "id": "0zL9dieoCcjBWV01y73Cj1",
+     "name": "Faded",
+     "artist": "ZHU",
+     "album": "THE NIGHTDAY",
+     "image": "https://i.scdn.co/image/ab67616d00001e0230e314ad00bee99cf64c9b88"
     },
     {
      "id": "11EX5yhxr9Ihl3IN1asrfK",
@@ -499,6 +492,13 @@
      "artist": "Lady A",
      "album": "Need You Now",
      "image": "https://i.scdn.co/image/ab67616d00001e023a2cc6c5cdd9f07a95efa51b"
+    },
+    {
+     "id": "3LvkvzJ2jN7s8P8MMQCeKL",
+     "name": "Indian Summer",
+     "artist": "Stereophonics",
+     "album": "Graffiti On The Train (Deluxe)",
+     "image": "https://i.scdn.co/image/ab67616d00001e02906aa2e9f33528a8222e0636"
     },
     {
      "id": "2NQHd85LwDL14UEQe7vr47",
