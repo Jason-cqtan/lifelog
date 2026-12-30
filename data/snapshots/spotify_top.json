@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T05:00:24Z",
+ "updated_at": "2026-12-30T14:00:25Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -645,11 +645,6 @@
      "image": "https://i.scdn.co/image/ab6761610000f17866a909756400366c24bf1568"
     },
     {
-     "id": "5cj0lLjcoR7YOSnhnX0Po5",
-     "name": "Doja Cat",
-     "image": "https://i.scdn.co/image/ab6761610000f17802614b953f403f2f1b23fdf9"
-    },
-    {
      "id": "6M2wZ9GZgrQXHCFfjv46we",
      "name": "Dua Lipa",
      "image": "https://i.scdn.co/image/ab6761610000f1780c68f6c95232e716f0abee8d"
@@ -668,6 +663,11 @@
      "id": "7mShFo2eYgVBQFZBCilhtl",
      "name": "Leah Dou",
      "image": "https://i.scdn.co/image/ab6761610000f1780f50807360beac5d44016b0c"
+    },
+    {
+     "id": "5cj0lLjcoR7YOSnhnX0Po5",
+     "name": "Doja Cat",
+     "image": "https://i.scdn.co/image/ab6761610000f17802614b953f403f2f1b23fdf9"
     },
     {
      "id": "7CajNmpbOovFoOoasH2HaY",
@@ -876,13 +876,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02b07c28bb3192bdfb585fb438"
     },
     {
-     "id": "3ojwY8dyubHnLsoHdRUpo4",
-     "name": "雅俗共賞",
-     "artist": "許嵩",
-     "album": "青年晚報",
-     "image": "https://i.scdn.co/image/ab67616d00001e029bb2441b6b192266eb47106f"
-    },
-    {
      "id": "4HadYIhNfy7evMUI5W6wEc",
      "name": "Reykjavik",
      "artist": "Joachim Pastor",
@@ -890,11 +883,11 @@
      "image": "https://i.scdn.co/image/ab67616d00001e022e4389a130d66f1f968384b8"
     },
     {
-     "id": "2CPqh63wRVscbceKcPxwvv",
-     "name": "The Ocean (feat. Shy Martin)",
-     "artist": "Mike Perry, shy martin",
-     "album": "The Ocean (feat. Shy Martin)",
-     "image": "https://i.scdn.co/image/ab67616d00001e027f401862bfe87b552a75308d"
+     "id": "3ojwY8dyubHnLsoHdRUpo4",
+     "name": "雅俗共賞",
+     "artist": "許嵩",
+     "album": "青年晚報",
+     "image": "https://i.scdn.co/image/ab67616d00001e029bb2441b6b192266eb47106f"
     },
     {
      "id": "698ItKASDavgwZ3WjaWjtz",
@@ -904,18 +897,18 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02a108e07c661f9fc54de9c43a"
     },
     {
+     "id": "2CPqh63wRVscbceKcPxwvv",
+     "name": "The Ocean (feat. Shy Martin)",
+     "artist": "Mike Perry, shy martin",
+     "album": "The Ocean (feat. Shy Martin)",
+     "image": "https://i.scdn.co/image/ab67616d00001e027f401862bfe87b552a75308d"
+    },
+    {
      "id": "2pLl68yFK89fcAk7uxF51R",
      "name": "Unforgivable Sinner",
      "artist": "Lene Marlin",
      "album": "Playing My Game",
      "image": "https://i.scdn.co/image/ab67616d00001e0261a3e78466aa946e46284e93"
-    },
-    {
-     "id": "7gUpO6td4OOnu0Lf9vhcIV",
-     "name": "Lights - Single Version",
-     "artist": "Ellie Goulding",
-     "album": "Lights",
-     "image": "https://i.scdn.co/image/ab67616d00001e02a992179a520d2eb38fa41e64"
     },
     {
      "id": "3EYYv3zFCpA195On1McQ9c",
@@ -939,18 +932,11 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02d2398a64e4801a8feab7643a"
     },
     {
-     "id": "6fNhZRFEkBfgW39W3wKARJ",
-     "name": "Pompeii",
-     "artist": "Bastille",
-     "album": "Bad Blood",
-     "image": "https://i.scdn.co/image/ab67616d00001e02b89cf022db28fa31376e0ed8"
-    },
-    {
-     "id": "4Tg47JDi502dD0eh4gajWf",
-     "name": "昨夜书",
-     "artist": "许嵩",
-     "album": "经典咏流传第四季 第9期",
-     "image": "https://i.scdn.co/image/ab67616d00001e02f1b39a9ad04b471a169a73fa"
+     "id": "7gUpO6td4OOnu0Lf9vhcIV",
+     "name": "Lights - Single Version",
+     "artist": "Ellie Goulding",
+     "album": "Lights",
+     "image": "https://i.scdn.co/image/ab67616d00001e02a992179a520d2eb38fa41e64"
     },
     {
      "id": "0DCjHnHogCFxuqrOZr6Bev",
@@ -995,11 +981,25 @@
      "image": "https://i.scdn.co/image/ab67616d00001e022b6426976b98690b35b21ded"
     },
     {
+     "id": "6fNhZRFEkBfgW39W3wKARJ",
+     "name": "Pompeii",
+     "artist": "Bastille",
+     "album": "Bad Blood",
+     "image": "https://i.scdn.co/image/ab67616d00001e02b89cf022db28fa31376e0ed8"
+    },
+    {
      "id": "7vX0fhfEtOvvpY0yzF8Kkv",
      "name": "Gemini - Original Mix",
      "artist": "Andrew Lang",
      "album": "Sagittarius",
      "image": "https://i.scdn.co/image/ab67616d00001e02af1757c56e9e63d2d8a3f471"
+    },
+    {
+     "id": "4Tg47JDi502dD0eh4gajWf",
+     "name": "昨夜书",
+     "artist": "许嵩",
+     "album": "经典咏流传第四季 第9期",
+     "image": "https://i.scdn.co/image/ab67616d00001e02f1b39a9ad04b471a169a73fa"
     },
     {
      "id": "11EX5yhxr9Ihl3IN1asrfK",
@@ -1009,18 +1009,18 @@
      "image": "https://i.scdn.co/image/ab67616d00001e023a2cc6c5cdd9f07a95efa51b"
     },
     {
-     "id": "3eOeuofLjOgjOCs7eWuvZ0",
-     "name": "Cool Kids",
-     "artist": "Echosmith",
-     "album": "Talking Dreams",
-     "image": "https://i.scdn.co/image/ab67616d00001e02b098cbfb14e8cc251451ca19"
-    },
-    {
      "id": "2NQHd85LwDL14UEQe7vr47",
      "name": "Tango Bello",
      "artist": "Céline Roscheck",
      "album": "Electro String",
      "image": "https://i.scdn.co/image/ab67616d00001e02f465cd18aba259cc330504f7"
+    },
+    {
+     "id": "3eOeuofLjOgjOCs7eWuvZ0",
+     "name": "Cool Kids",
+     "artist": "Echosmith",
+     "album": "Talking Dreams",
+     "image": "https://i.scdn.co/image/ab67616d00001e02b098cbfb14e8cc251451ca19"
     },
     {
      "id": "6YXWauQKn5nQVhcC4KVplQ",
@@ -1281,11 +1281,6 @@
      "image": "https://i.scdn.co/image/ab6761610000f178eefa05f0b8fcafd4beb19d31"
     },
     {
-     "id": "7f5Zgnp2spUuuzKplmRkt7",
-     "name": "Lost Frequencies",
-     "image": "https://i.scdn.co/image/ab6761610000f178983c9d4a7428701043498acd"
-    },
-    {
      "id": "04gDigrS5kc9YWfZHwBETP",
      "name": "Maroon 5",
      "image": "https://i.scdn.co/image/ab6761610000f178f8349dfb619a7f842242de77"
@@ -1334,6 +1329,11 @@
      "id": "6MDME20pz9RveH9rEXvrOM",
      "name": "Clean Bandit",
      "image": "https://i.scdn.co/image/ab6761610000f178f995542c4f68f8ae4f05b5f6"
+    },
+    {
+     "id": "7f5Zgnp2spUuuzKplmRkt7",
+     "name": "Lost Frequencies",
+     "image": "https://i.scdn.co/image/ab6761610000f178983c9d4a7428701043498acd"
     },
     {
      "id": "4NHQUGzhtTLFvgF5SZesLK",
@@ -1406,6 +1406,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e020d2bdfb25648a42ba50b9c41"
     },
     {
+     "id": "2NQHd85LwDL14UEQe7vr47",
+     "name": "Tango Bello",
+     "artist": "Céline Roscheck",
+     "album": "Electro String",
+     "image": "https://i.scdn.co/image/ab67616d00001e02f465cd18aba259cc330504f7"
+    },
+    {
      "id": "2kqAtjOtQPAR0OiYUJR43k",
      "name": "Can We Dance",
      "artist": "The Vamps",
@@ -1448,13 +1455,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02d2398a64e4801a8feab7643a"
     },
     {
-     "id": "2NQHd85LwDL14UEQe7vr47",
-     "name": "Tango Bello",
-     "artist": "Céline Roscheck",
-     "album": "Electro String",
-     "image": "https://i.scdn.co/image/ab67616d00001e02f465cd18aba259cc330504f7"
-    },
-    {
      "id": "6YXWauQKn5nQVhcC4KVplQ",
      "name": "Crush",
      "artist": "Jennifer Paige",
@@ -1483,11 +1483,11 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02b098cbfb14e8cc251451ca19"
     },
     {
-     "id": "5aTsxlQlq0vIedDWZoqMWN",
+     "id": "7gUpO6td4OOnu0Lf9vhcIV",
      "name": "Lights - Single Version",
      "artist": "Ellie Goulding",
-     "album": "Bright Lights (Lights Re-pack / Bonus Version)",
-     "image": "https://i.scdn.co/image/ab67616d00001e02512cd44d21eacbfeda4affe2"
+     "album": "Lights",
+     "image": "https://i.scdn.co/image/ab67616d00001e02a992179a520d2eb38fa41e64"
     },
     {
      "id": "7wBrglFVTNCcW6IhdgBkm1",
@@ -1658,13 +1658,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e0259d2079e141301ab89b6cbc5"
     },
     {
-     "id": "5YTtTbqxUzJHD3CpbNHerP",
-     "name": "Brighter Than The Sun",
-     "artist": "Colbie Caillat",
-     "album": "All Of You",
-     "image": "https://i.scdn.co/image/ab67616d00001e023baae0836a5b6ee9d649ed14"
-    },
-    {
      "id": "0DwClY2t9YAWHBROMIgrXb",
      "name": "Ho Hey",
      "artist": "The Lumineers",
@@ -1691,6 +1684,13 @@
      "artist": "Stereophonics",
      "album": "Graffiti On The Train",
      "image": "https://i.scdn.co/image/ab67616d00001e02a8c28a1fff58bcbb94b22242"
+    },
+    {
+     "id": "1EOWf8bsePF6QtiDUAclrJ",
+     "name": "Catch a Grenade - The Hooligans Remix",
+     "artist": "Bruno Mars",
+     "album": "The Grenade Sessions",
+     "image": "https://i.scdn.co/image/ab67616d00001e026424db824abd14306db0da44"
     }
    ]
   }
