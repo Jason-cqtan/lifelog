@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T05:00:25Z",
+ "updated_at": "2026-12-31T14:00:24Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -932,13 +932,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02d2398a64e4801a8feab7643a"
     },
     {
-     "id": "7gUpO6td4OOnu0Lf9vhcIV",
-     "name": "Lights - Single Version",
-     "artist": "Ellie Goulding",
-     "album": "Lights",
-     "image": "https://i.scdn.co/image/ab67616d00001e02a992179a520d2eb38fa41e64"
-    },
-    {
      "id": "0DCjHnHogCFxuqrOZr6Bev",
      "name": "Save Tonight",
      "artist": "Campsite Dream",
@@ -981,11 +974,11 @@
      "image": "https://i.scdn.co/image/ab67616d00001e022b6426976b98690b35b21ded"
     },
     {
-     "id": "6fNhZRFEkBfgW39W3wKARJ",
-     "name": "Pompeii",
-     "artist": "Bastille",
-     "album": "Bad Blood",
-     "image": "https://i.scdn.co/image/ab67616d00001e02b89cf022db28fa31376e0ed8"
+     "id": "7gUpO6td4OOnu0Lf9vhcIV",
+     "name": "Lights - Single Version",
+     "artist": "Ellie Goulding",
+     "album": "Lights",
+     "image": "https://i.scdn.co/image/ab67616d00001e02a992179a520d2eb38fa41e64"
     },
     {
      "id": "7vX0fhfEtOvvpY0yzF8Kkv",
@@ -995,18 +988,25 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02af1757c56e9e63d2d8a3f471"
     },
     {
-     "id": "4Tg47JDi502dD0eh4gajWf",
-     "name": "昨夜书",
-     "artist": "许嵩",
-     "album": "经典咏流传第四季 第9期",
-     "image": "https://i.scdn.co/image/ab67616d00001e02f1b39a9ad04b471a169a73fa"
-    },
-    {
      "id": "11EX5yhxr9Ihl3IN1asrfK",
      "name": "Need You Now",
      "artist": "Lady A",
      "album": "Need You Now",
      "image": "https://i.scdn.co/image/ab67616d00001e023a2cc6c5cdd9f07a95efa51b"
+    },
+    {
+     "id": "6fNhZRFEkBfgW39W3wKARJ",
+     "name": "Pompeii",
+     "artist": "Bastille",
+     "album": "Bad Blood",
+     "image": "https://i.scdn.co/image/ab67616d00001e02b89cf022db28fa31376e0ed8"
+    },
+    {
+     "id": "4Tg47JDi502dD0eh4gajWf",
+     "name": "昨夜书",
+     "artist": "许嵩",
+     "album": "经典咏流传第四季 第9期",
+     "image": "https://i.scdn.co/image/ab67616d00001e02f1b39a9ad04b471a169a73fa"
     },
     {
      "id": "2NQHd85LwDL14UEQe7vr47",
@@ -1042,6 +1042,13 @@
      "artist": "Kygo, Conrad Sewell",
      "album": "Cloud Nine",
      "image": "https://i.scdn.co/image/ab67616d00001e027247979b8bc6027bf97043ef"
+    },
+    {
+     "id": "45HJ9im7zP9xUC8HXhA4uw",
+     "name": "Hit Me - Original Mix",
+     "artist": "Lika Morgan",
+     "album": "Hit Me",
+     "image": "https://i.scdn.co/image/ab67616d00001e02c23a55f0acc315ee664d1237"
     },
     {
      "id": "1SN1vSPsr4V4tIUTR3s8YW",
@@ -1084,13 +1091,6 @@
      "artist": "GROUPLOVE",
      "album": "Never Trust a Happy Song",
      "image": "https://i.scdn.co/image/ab67616d00001e02373857bc42fa2719cde34881"
-    },
-    {
-     "id": "45HJ9im7zP9xUC8HXhA4uw",
-     "name": "Hit Me - Original Mix",
-     "artist": "Lika Morgan",
-     "album": "Hit Me",
-     "image": "https://i.scdn.co/image/ab67616d00001e02c23a55f0acc315ee664d1237"
     },
     {
      "id": "6UqRGwjwYL0stXbaodTxwo",
@@ -1480,18 +1480,18 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02c8dae32c895b4027e0d2babd"
     },
     {
+     "id": "5aTsxlQlq0vIedDWZoqMWN",
+     "name": "Lights - Single Version",
+     "artist": "Ellie Goulding",
+     "album": "Bright Lights (Lights Re-pack / Bonus Version)",
+     "image": "https://i.scdn.co/image/ab67616d00001e02512cd44d21eacbfeda4affe2"
+    },
+    {
      "id": "7CotyU8EcChJlqOFnxPPmI",
      "name": "Can't Hide",
      "artist": "Whethan, Ashe",
      "album": "Can't Hide",
      "image": "https://i.scdn.co/image/ab67616d00001e021c27a8bec3c239e048c79be4"
-    },
-    {
-     "id": "7gUpO6td4OOnu0Lf9vhcIV",
-     "name": "Lights - Single Version",
-     "artist": "Ellie Goulding",
-     "album": "Lights",
-     "image": "https://i.scdn.co/image/ab67616d00001e02a992179a520d2eb38fa41e64"
     },
     {
      "id": "7wBrglFVTNCcW6IhdgBkm1",
