@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T00:00:25Z",
+ "updated_at": "2026-12-31T05:00:25Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -1271,11 +1271,6 @@
      "image": "https://i.scdn.co/image/ab6761610000f178ae07171f989fb39736674113"
     },
     {
-     "id": "6eUKZXaKkcviH0Ku9w2n3V",
-     "name": "Ed Sheeran",
-     "image": "https://i.scdn.co/image/ab6761610000f178d55c95ad400aed87da52daec"
-    },
-    {
      "id": "2qxJFvFYMEDqd7ui6kSAcq",
      "name": "Zedd",
      "image": "https://i.scdn.co/image/ab6761610000f178eefa05f0b8fcafd4beb19d31"
@@ -1324,11 +1319,6 @@
      "id": "5pKCCKE2ajJHZ9KAiaK11H",
      "name": "Rihanna",
      "image": "https://i.scdn.co/image/ab6761610000f178cb565a8e684e3be458d329ac"
-    },
-    {
-     "id": "6MDME20pz9RveH9rEXvrOM",
-     "name": "Clean Bandit",
-     "image": "https://i.scdn.co/image/ab6761610000f178f995542c4f68f8ae4f05b5f6"
     },
     {
      "id": "7f5Zgnp2spUuuzKplmRkt7",
@@ -1434,13 +1424,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e022160c02bc56f192df0f4986b"
     },
     {
-     "id": "4HadYIhNfy7evMUI5W6wEc",
-     "name": "Reykjavik",
-     "artist": "Joachim Pastor",
-     "album": "Reykjavik",
-     "image": "https://i.scdn.co/image/ab67616d00001e022e4389a130d66f1f968384b8"
-    },
-    {
      "id": "6anGosAX39TdpJGNQH3H9n",
      "name": "Xenogenesis",
      "artist": "TheFatRat",
@@ -1453,6 +1436,13 @@
      "artist": "Joyce Jonathan",
      "album": "Une place pour moi",
      "image": "https://i.scdn.co/image/ab67616d00001e02d2398a64e4801a8feab7643a"
+    },
+    {
+     "id": "4HadYIhNfy7evMUI5W6wEc",
+     "name": "Reykjavik",
+     "artist": "Joachim Pastor",
+     "album": "Reykjavik",
+     "image": "https://i.scdn.co/image/ab67616d00001e022e4389a130d66f1f968384b8"
     },
     {
      "id": "6YXWauQKn5nQVhcC4KVplQ",
@@ -1483,6 +1473,20 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02b098cbfb14e8cc251451ca19"
     },
     {
+     "id": "0AmtCO7OGWwOM4bmBcpFWL",
+     "name": "Masked Heroes",
+     "artist": "Vexento",
+     "album": "Masked Heroes",
+     "image": "https://i.scdn.co/image/ab67616d00001e02c8dae32c895b4027e0d2babd"
+    },
+    {
+     "id": "7CotyU8EcChJlqOFnxPPmI",
+     "name": "Can't Hide",
+     "artist": "Whethan, Ashe",
+     "album": "Can't Hide",
+     "image": "https://i.scdn.co/image/ab67616d00001e021c27a8bec3c239e048c79be4"
+    },
+    {
      "id": "7gUpO6td4OOnu0Lf9vhcIV",
      "name": "Lights - Single Version",
      "artist": "Ellie Goulding",
@@ -1497,13 +1501,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e022e62096e4daf8cd0d29fda48"
     },
     {
-     "id": "7d8nuFaXw83giDa5ifxjKf",
-     "name": "Let Me Say - Andrey Exx \u0026 Troitski Remix",
-     "artist": "Deepjack, Mr.Nu",
-     "album": "Let Me Say",
-     "image": "https://i.scdn.co/image/ab67616d00001e02dad8f2ad5564de723d8e048c"
-    },
-    {
      "id": "02rMAu7hazKhd64yb6zgKU",
      "name": "Hotel California - 2013 Remaster",
      "artist": "Eagles",
@@ -1511,11 +1508,11 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02c466c802f2996435b617380e"
     },
     {
-     "id": "0AmtCO7OGWwOM4bmBcpFWL",
-     "name": "Masked Heroes",
-     "artist": "Vexento",
-     "album": "Masked Heroes",
-     "image": "https://i.scdn.co/image/ab67616d00001e02c8dae32c895b4027e0d2babd"
+     "id": "7d8nuFaXw83giDa5ifxjKf",
+     "name": "Let Me Say - Andrey Exx \u0026 Troitski Remix",
+     "artist": "Deepjack, Mr.Nu",
+     "album": "Let Me Say",
+     "image": "https://i.scdn.co/image/ab67616d00001e02dad8f2ad5564de723d8e048c"
     },
     {
      "id": "14neggXIozTInKOMp9DrfJ",
@@ -1579,13 +1576,6 @@
      "artist": "Bastille",
      "album": "Bad Blood",
      "image": "https://i.scdn.co/image/ab67616d00001e02b89cf022db28fa31376e0ed8"
-    },
-    {
-     "id": "7CotyU8EcChJlqOFnxPPmI",
-     "name": "Can't Hide",
-     "artist": "Whethan, Ashe",
-     "album": "Can't Hide",
-     "image": "https://i.scdn.co/image/ab67616d00001e021c27a8bec3c239e048c79be4"
     },
     {
      "id": "7jMHa752w5Wvpe3PzC1zJD",
