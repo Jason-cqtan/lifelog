@@ -204,6 +204,13 @@ func ExportSite(st *store.Store, www, compress string, logger *log.Logger) error
 	} else {
 		os.Remove(filepath.Join(www, export.RoutesFile))
 	}
+	// routes.enc is never precompressed (ciphertext doesn't shrink), but Caddy
+	// would serve a leftover copy instead of the new file
+	for _, ext := range []string{".br", ".zst", ".gz"} {
+		if err := os.Remove(filepath.Join(www, export.RoutesFile+ext)); err != nil && !os.IsNotExist(err) {
+			return err
+		}
+	}
 	for _, ext := range []string{".br", ".zst", ".gz", ""} {
 		from := filepath.Join(next, "data.json"+ext)
 		if _, err := os.Stat(from); err != nil {
