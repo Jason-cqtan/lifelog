@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T14:00:24Z",
+ "updated_at": "2027-01-01T00:00:25Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -1107,6 +1107,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e026823e3a4f0a685140701fcf2"
     },
     {
+     "id": "3PfIrDoz19wz7qK7tYeu62",
+     "name": "Don't Start Now",
+     "artist": "Dua Lipa",
+     "album": "Future Nostalgia",
+     "image": "https://i.scdn.co/image/ab67616d00001e02c88bae7846e62a8ba59ee0bd"
+    },
+    {
      "id": "4zLBcDtvYNVtF9fnG6lme3",
      "name": "Sun Goes Down (feat. Jasmine Thompson) - Radio Mix",
      "artist": "Robin Schulz, Jasmine Thompson",
@@ -1203,13 +1210,6 @@
      "artist": "許嵩",
      "album": "自定義",
      "image": "https://i.scdn.co/image/ab67616d00001e02190d0f6366aee5bace080984"
-    },
-    {
-     "id": "7nDQMtLxu94xtlTR8bEqjU",
-     "name": "Faded",
-     "artist": "ZHU",
-     "album": "Faded",
-     "image": "https://i.scdn.co/image/ab67616d00001e027b730a450d048646b7472425"
     }
    ]
   },
@@ -1236,14 +1236,14 @@
      "image": "https://i.scdn.co/image/ab6761610000f1783202f1bcacc6d8f581f32ffd"
     },
     {
-     "id": "7vk5e3vY1uw9plTHJAMwjN",
-     "name": "Alan Walker",
-     "image": "https://i.scdn.co/image/ab6761610000f178a122432d9108491dcc9e127a"
-    },
-    {
      "id": "6M2wZ9GZgrQXHCFfjv46we",
      "name": "Dua Lipa",
      "image": "https://i.scdn.co/image/ab6761610000f1780c68f6c95232e716f0abee8d"
+    },
+    {
+     "id": "7vk5e3vY1uw9plTHJAMwjN",
+     "name": "Alan Walker",
+     "image": "https://i.scdn.co/image/ab6761610000f178a122432d9108491dcc9e127a"
     },
     {
      "id": "7CajNmpbOovFoOoasH2HaY",
@@ -1459,18 +1459,18 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02c23a55f0acc315ee664d1237"
     },
     {
+     "id": "3PfIrDoz19wz7qK7tYeu62",
+     "name": "Don't Start Now",
+     "artist": "Dua Lipa",
+     "album": "Future Nostalgia",
+     "image": "https://i.scdn.co/image/ab67616d00001e02c88bae7846e62a8ba59ee0bd"
+    },
+    {
      "id": "2CPqh63wRVscbceKcPxwvv",
      "name": "The Ocean (feat. Shy Martin)",
      "artist": "Mike Perry, shy martin",
      "album": "The Ocean (feat. Shy Martin)",
      "image": "https://i.scdn.co/image/ab67616d00001e027f401862bfe87b552a75308d"
-    },
-    {
-     "id": "3eOeuofLjOgjOCs7eWuvZ0",
-     "name": "Cool Kids",
-     "artist": "Echosmith",
-     "album": "Talking Dreams",
-     "image": "https://i.scdn.co/image/ab67616d00001e02b098cbfb14e8cc251451ca19"
     },
     {
      "id": "0AmtCO7OGWwOM4bmBcpFWL",
@@ -1480,11 +1480,11 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02c8dae32c895b4027e0d2babd"
     },
     {
-     "id": "5aTsxlQlq0vIedDWZoqMWN",
-     "name": "Lights - Single Version",
-     "artist": "Ellie Goulding",
-     "album": "Bright Lights (Lights Re-pack / Bonus Version)",
-     "image": "https://i.scdn.co/image/ab67616d00001e02512cd44d21eacbfeda4affe2"
+     "id": "3eOeuofLjOgjOCs7eWuvZ0",
+     "name": "Cool Kids",
+     "artist": "Echosmith",
+     "album": "Talking Dreams",
+     "image": "https://i.scdn.co/image/ab67616d00001e02b098cbfb14e8cc251451ca19"
     },
     {
      "id": "7CotyU8EcChJlqOFnxPPmI",
@@ -1571,13 +1571,6 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02ee382f320a79dd2909cea0f8"
     },
     {
-     "id": "6fNhZRFEkBfgW39W3wKARJ",
-     "name": "Pompeii",
-     "artist": "Bastille",
-     "album": "Bad Blood",
-     "image": "https://i.scdn.co/image/ab67616d00001e02b89cf022db28fa31376e0ed8"
-    },
-    {
      "id": "7jMHa752w5Wvpe3PzC1zJD",
      "name": "Secrets - 2026 Remastered",
      "artist": "OneRepublic",
@@ -1627,18 +1620,25 @@
      "image": "https://i.scdn.co/image/ab67616d00001e0226b31e4cf272575273cbcf11"
     },
     {
-     "id": "4bzBPrGYD3fQfAadLgIiwT",
-     "name": "Let Her Go",
-     "artist": "Passenger",
-     "album": "All the Little Lights",
-     "image": "https://i.scdn.co/image/ab67616d00001e022753d9786604e09ebdbf0244"
-    },
-    {
      "id": "4zLBcDtvYNVtF9fnG6lme3",
      "name": "Sun Goes Down (feat. Jasmine Thompson) - Radio Mix",
      "artist": "Robin Schulz, Jasmine Thompson",
      "album": "Prayer",
      "image": "https://i.scdn.co/image/ab67616d00001e02ec67f6776573462a1ad9ee2d"
+    },
+    {
+     "id": "5aTsxlQlq0vIedDWZoqMWN",
+     "name": "Lights - Single Version",
+     "artist": "Ellie Goulding",
+     "album": "Bright Lights (Lights Re-pack / Bonus Version)",
+     "image": "https://i.scdn.co/image/ab67616d00001e02512cd44d21eacbfeda4affe2"
+    },
+    {
+     "id": "6fNhZRFEkBfgW39W3wKARJ",
+     "name": "Pompeii",
+     "artist": "Bastille",
+     "album": "Bad Blood",
+     "image": "https://i.scdn.co/image/ab67616d00001e02b89cf022db28fa31376e0ed8"
     },
     {
      "id": "37sINbJZcFdHFAsVNsPq1i",
@@ -1669,18 +1669,18 @@
      "image": "https://i.scdn.co/image/ab67616d00001e026823e3a4f0a685140701fcf2"
     },
     {
-     "id": "17H70rNv7MFkT4MhhUZVgg",
-     "name": "Indian Summer",
-     "artist": "Stereophonics",
-     "album": "Graffiti On The Train",
-     "image": "https://i.scdn.co/image/ab67616d00001e02a8c28a1fff58bcbb94b22242"
+     "id": "1eOJAiCKFuMda0fPRvjcuc",
+     "name": "Hold My Hand",
+     "artist": "Jess Glynne",
+     "album": "I Cry When I Laugh",
+     "image": "https://i.scdn.co/image/ab67616d00001e0239588f221861ee72b40b755c"
     },
     {
-     "id": "1EOWf8bsePF6QtiDUAclrJ",
-     "name": "Catch a Grenade - The Hooligans Remix",
-     "artist": "Bruno Mars",
-     "album": "The Grenade Sessions",
-     "image": "https://i.scdn.co/image/ab67616d00001e026424db824abd14306db0da44"
+     "id": "2i3macXSo0ZjkTaH8CYn18",
+     "name": "Neptune Illusion",
+     "artist": "Dennis Kuo",
+     "album": "Study Music Project: Music for the Mind",
+     "image": "https://i.scdn.co/image/ab67616d00001e021feaf272a098c93ac44da271"
     }
    ]
   }
