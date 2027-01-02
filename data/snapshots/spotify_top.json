@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T05:00:20Z",
+ "updated_at": "2027-01-02T14:00:23Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -1221,6 +1221,11 @@
      "image": "https://i.scdn.co/image/ab6761610000f17866a909756400366c24bf1568"
     },
     {
+     "id": "6M2wZ9GZgrQXHCFfjv46we",
+     "name": "Dua Lipa",
+     "image": "https://i.scdn.co/image/ab6761610000f1780c68f6c95232e716f0abee8d"
+    },
+    {
      "id": "2elBjNSdBE2Y3f0j1mjrql",
      "name": "Jay Chou",
      "image": "https://i.scdn.co/image/ab6761610000f17887fbbe9ed03fbb500595e720"
@@ -1239,11 +1244,6 @@
      "id": "23fqKkggKUBHNkbKtXEls4",
      "name": "Kygo",
      "image": "https://i.scdn.co/image/ab6761610000f178e5ea1aa1404629c12ad86658"
-    },
-    {
-     "id": "6M2wZ9GZgrQXHCFfjv46we",
-     "name": "Dua Lipa",
-     "image": "https://i.scdn.co/image/ab6761610000f1780c68f6c95232e716f0abee8d"
     },
     {
      "id": "7vk5e3vY1uw9plTHJAMwjN",
@@ -1294,11 +1294,6 @@
      "id": "0qmPs7q4bykvrS8NMZk7ud",
      "name": "Penny Tai",
      "image": "https://i.scdn.co/image/ab6761610000f178436ac1bb13ccbb62598d9dda"
-    },
-    {
-     "id": "1HY2Jd0NmPuamShAr6KMms",
-     "name": "Lady Gaga",
-     "image": "https://i.scdn.co/image/ab6761610000f178aadc18cac8d48124357c38e6"
     },
     {
      "id": "1L9i6qZYIGQedgM9QLSyzb",
