@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T00:00:20Z",
+ "updated_at": "2027-01-02T05:00:20Z",
  "ranges": {
   "long_term": {
    "artists": [
@@ -39,6 +39,11 @@
      "image": "https://i.scdn.co/image/ab6761610000f178b8b78d22300f49ee0c8bacdb"
     },
     {
+     "id": "23fqKkggKUBHNkbKtXEls4",
+     "name": "Kygo",
+     "image": "https://i.scdn.co/image/ab6761610000f178e5ea1aa1404629c12ad86658"
+    },
+    {
      "id": "3OKg7YbOIatODzkRIbLJR4",
      "name": "TheFatRat",
      "image": "https://i.scdn.co/image/ab6761610000f178c64c5f001dc3957cf5651460"
@@ -52,11 +57,6 @@
      "id": "5cj0lLjcoR7YOSnhnX0Po5",
      "name": "Doja Cat",
      "image": "https://i.scdn.co/image/ab6761610000f17802614b953f403f2f1b23fdf9"
-    },
-    {
-     "id": "23fqKkggKUBHNkbKtXEls4",
-     "name": "Kygo",
-     "image": "https://i.scdn.co/image/ab6761610000f178e5ea1aa1404629c12ad86658"
     },
     {
      "id": "0PxqaZXFW167XSUiha9eEi",
@@ -139,14 +139,14 @@
      "image": "https://i.scdn.co/image/ab6761610000f1789f4a0cbfcc9b274344681ccb"
     },
     {
-     "id": "6noxsCszBEEK04kCehugOp",
-     "name": "A-Mei Chang",
-     "image": "https://i.scdn.co/image/ab6761610000f1781b44d5d4d2e564f28f4046cf"
-    },
-    {
      "id": "376pcuw4IgWBMOUwCr8kIm",
      "name": "Tanya Chua",
      "image": "https://i.scdn.co/image/ab6761610000f1786a0678a926bd4812fb8a4099"
+    },
+    {
+     "id": "6noxsCszBEEK04kCehugOp",
+     "name": "A-Mei Chang",
+     "image": "https://i.scdn.co/image/ab6761610000f1781b44d5d4d2e564f28f4046cf"
     },
     {
      "id": "4BAWVaDoA2CpEdUetoYKgZ",
@@ -522,6 +522,13 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02b58eca99da746a9a4dd019db"
     },
     {
+     "id": "69uxyAqqPIsUyTO8txoP2M",
+     "name": "Adventure of a Lifetime",
+     "artist": "Coldplay",
+     "album": "A Head Full of Dreams",
+     "image": "https://i.scdn.co/image/ab67616d00001e028ff7c3580d429c8212b9a3b6"
+    },
+    {
      "id": "3DarAbFujv6eYNliUTyqtz",
      "name": "Kiss Me More (feat. SZA)",
      "artist": "Doja Cat, SZA",
@@ -534,13 +541,6 @@
      "artist": "Kygo, Conrad Sewell",
      "album": "Cloud Nine",
      "image": "https://i.scdn.co/image/ab67616d00001e027247979b8bc6027bf97043ef"
-    },
-    {
-     "id": "69uxyAqqPIsUyTO8txoP2M",
-     "name": "Adventure of a Lifetime",
-     "artist": "Coldplay",
-     "album": "A Head Full of Dreams",
-     "image": "https://i.scdn.co/image/ab67616d00001e028ff7c3580d429c8212b9a3b6"
     },
     {
      "id": "2fuCquhmrzHpu5xcA1ci9x",
@@ -564,6 +564,20 @@
      "image": "https://i.scdn.co/image/ab67616d00001e02dc806722f6802a8ea9953c89"
     },
     {
+     "id": "0qt5f5EL92o8Snzopsv0en",
+     "name": "Geronimo",
+     "artist": "Sheppard",
+     "album": "Bombs Away",
+     "image": "https://i.scdn.co/image/ab67616d00001e028a99868b5a57469de83fb9ba"
+    },
+    {
+     "id": "2tpWsVSb9UEmDRxAl1zhX1",
+     "name": "Counting Stars",
+     "artist": "OneRepublic",
+     "album": "Native",
+     "image": "https://i.scdn.co/image/ab67616d00001e029e2f95ae77cf436017ada9cb"
+    },
+    {
      "id": "2mCF8L0brIs88eH6Kf2h9p",
      "name": "Fast Car",
      "artist": "Jonas Blue, Dakota",
@@ -578,32 +592,18 @@
      "image": "https://i.scdn.co/image/ab67616d00001e0213b3e37318a0c247b550bccd"
     },
     {
+     "id": "7ti4qMC7xYQeh1uRzj5XuM",
+     "name": "Pumpin Blood",
+     "artist": "NONONO",
+     "album": "We Are Only What We Feel",
+     "image": "https://i.scdn.co/image/ab67616d00001e02ca9961814136d4bd7acfd811"
+    },
+    {
      "id": "1eOJAiCKFuMda0fPRvjcuc",
      "name": "Hold My Hand",
      "artist": "Jess Glynne",
      "album": "I Cry When I Laugh",
      "image": "https://i.scdn.co/image/ab67616d00001e0239588f221861ee72b40b755c"
-    },
-    {
-     "id": "0tgnTzjIkj8mVVEh0SNH0t",
-     "name": "Secrets",
-     "artist": "OneRepublic",
-     "album": "Waking Up (International Deluxe Version)",
-     "image": "https://i.scdn.co/image/ab67616d00001e025a6a08795790ccc600cc94a8"
-    },
-    {
-     "id": "45HJ9im7zP9xUC8HXhA4uw",
-     "name": "Hit Me - Original Mix",
-     "artist": "Lika Morgan",
-     "album": "Hit Me",
-     "image": "https://i.scdn.co/image/ab67616d00001e02c23a55f0acc315ee664d1237"
-    },
-    {
-     "id": "7bNACqrVn2mAs6YzYlx262",
-     "name": "Equality7-2521",
-     "artist": "7and5",
-     "album": "Oceans",
-     "image": "https://i.scdn.co/image/ab67616d00001e025042f193df4d70f08a7ba30a"
     }
    ]
   },
